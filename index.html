@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="실제 기술 이슈에서 배우는 백엔드 CS와 시스템 설계. 매주 한 편, 20분의 개발자 사고 훈련."><title>Daily Backend Insight</title><style>
 :root{color-scheme:light;--bg:#f6f7f9;--surface:#fff;--ink:#182632;--muted:#617180;--line:#dce3e9;--accent:#116d60;--soft:#e5f3ee;--nav:#152c36;--shadow:0 8px 30px #18263208}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.75 system-ui,-apple-system,BlinkMacSystemFont,'Malgun Gothic',sans-serif;word-break:keep-all}body.dark{color-scheme:dark;--bg:#111b22;--surface:#1c2932;--ink:#edf2f6;--muted:#a9bac7;--line:#34454f;--accent:#7cddc2;--soft:#233e3b;--nav:#0e181e;--shadow:none}button,input,textarea{font:inherit}button,a,input,textarea{outline-offset:4px}button{cursor:pointer}a{color:var(--accent)}.wrap{max-width:1130px;margin:auto;padding:0 28px}.top{background:var(--nav);color:#fff}.top .wrap{display:flex;justify-content:space-between;align-items:center;min-height:68px;gap:12px}.brand{display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none;font-weight:750;letter-spacing:-.4px}.logo{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:#2e7569;color:#fff;font:700 18px monospace}.top button{background:transparent;color:#fff;border:1px solid #ffffff35;border-radius:8px;padding:6px 11px}.hero{background:var(--nav);color:#f5fbfb;padding:36px 0 56px}.hero .wrap{display:grid;grid-template-columns:1.7fr 1fr;gap:36px;align-items:end}.kicker{font-size:12px;letter-spacing:2px;font-weight:750;color:#9fddcd}.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.22;letter-spacing:-2px;margin:12px 0 16px}.hero p{color:#c6d6dc;margin:0;max-width:580px}.hero-meta{border-left:1px solid #ffffff30;padding-left:25px;display:flex;gap:26px;align-items:center}.hero-meta b{font-size:33px;line-height:1.2;display:block;color:#fff}.hero-meta small{color:#c6d6dc}.main{padding-top:30px;padding-bottom:45px}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:18px}.sectionhead h2{font-size:25px;letter-spacing:-.7px;margin:0}.sectionhead p{margin:0;color:var(--muted);font-size:13px}.search{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:17px}.search input{flex:1;min-width:200px;padding:12px 16px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:9px}.smallbtn,.pill{background:var(--surface);color:var(--muted);border:1px solid var(--line);border-radius:8px;padding:8px 13px}.pill{border-radius:24px;font-size:13px}.pill.active,.smallbtn.active{background:var(--soft);color:var(--accent);border-color:var(--accent);font-weight:700}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.tile{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:23px;min-height:252px;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}.tile:hover{transform:translateY(-3px);border-color:var(--accent)}.tiletop{display:flex;align-items:center;justify-content:space-between;gap:8px}.tag{font-size:12px;font-weight:700;color:var(--accent);background:var(--soft);border-radius:5px;padding:3px 8px;display:inline-block}.num{font:600 12px monospace;color:var(--muted)}.tile h3{margin:15px 0 7px;font-size:20px;letter-spacing:-.6px;line-height:1.45}.tile h3 a{text-decoration:none;color:var(--ink)}.tile h3 a:hover{color:var(--accent)}.tile p{margin:0 0 18px;color:var(--muted);font-size:14px}.tilebottom{margin-top:auto;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:12px;font-size:12px;color:var(--muted)}.star{border:none;background:none;color:var(--muted);font-size:22px;padding:0 4px}.star.saved{color:#c99842}.article{max-width:850px;margin:auto}.back{display:inline-block;margin-bottom:22px;text-decoration:none;font-weight:650}.article-head{border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:26px}.article h1{font-size:clamp(27px,4vw,42px);line-height:1.35;letter-spacing:-1.4px;margin:12px 0}.article .lead{font-size:18px;color:var(--muted)}.meta{font-size:13px;color:var(--muted)}.article section{background:var(--surface);border:1px solid var(--line);padding:25px 29px;border-radius:12px;margin:16px 0;box-shadow:var(--shadow)}.article h2{font-size:20px;margin:0 0 14px;letter-spacing:-.4px}.article h3{font-size:16px;margin:0 0 4px}.article p{margin:0 0 10px}.concept{padding:14px 0;border-bottom:1px solid var(--line)}.concept:last-child{border-bottom:0;padding-bottom:0}.concept p{margin:0}.question{border-top:1px solid var(--line);padding:18px 0 0;margin-top:18px}.question label{display:block;font-weight:650;margin-bottom:9px}.question textarea{width:100%;resize:vertical;min-height:100px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:11px}.article-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.primary{background:var(--accent);color:var(--surface);border:0;padding:10px 16px;border-radius:8px;font-weight:650}.foot{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:12px}.empty{padding:50px;text-align:center;color:var(--muted);grid-column:1/-1}.notice{font-size:12px;color:var(--muted);margin:20px 0}.source{display:block;margin:7px 0;overflow-wrap:anywhere}.status{min-height:22px;color:var(--accent);font-size:13px}.hidden{display:none!important}@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.hero .wrap{grid-template-columns:1fr;gap:24px}.hero-meta{border-left:0;padding-left:0}}@media(max-width:550px){.wrap{padding:0 17px}.grid{grid-template-columns:1fr}.hero{padding:25px 0 35px}.hero h1{letter-spacing:-1px}.tile{min-height:205px;padding:19px}.article section{padding:20px}.sectionhead{align-items:start;flex-direction:column;gap:3px}.brand{font-size:14px}.hero-meta b{font-size:27px}}
-.article{max-width:920px}.article section{padding:30px 34px}.article p{line-height:1.9;font-size:16px;margin:0 0 16px;overflow-wrap:anywhere}.article h2{font-size:23px;margin-bottom:22px}.article h3{font-size:18px;margin:14px 0 8px;line-height:1.5}.article .concept{padding:18px 0}.article .concept p{margin-bottom:12px}.article .concept p:last-child{margin-bottom:0}.sectionnav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}.sectionnav button{font-size:12px;background:var(--surface);color:var(--accent);border:1px solid var(--line);padding:7px 11px;border-radius:7px}.flowpanel{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:16px;margin:18px 0}.flowpanel h3{font-size:13px;margin:0 0 11px;color:var(--muted)}.flowsteps{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap}.flowstep{flex:1;min-width:110px;display:grid;place-items:center;text-align:center;padding:10px 8px;background:var(--surface);border:1px solid var(--line);border-radius:8px;font-size:13px;font-weight:650}.flowarrow{align-self:center;color:var(--accent);font-size:17px}.question label{font-size:16px;line-height:1.8}.article .meta{font-size:13px}.article section{scroll-margin-top:20px}@media(max-width:550px){.article section{padding:20px}.article p{font-size:15px}.flowsteps{flex-direction:column;gap:5px}.flowstep{min-height:42px}.flowarrow{transform:rotate(90deg)}}.original-meta{color:var(--muted);font-size:14px}.original-note{padding:13px 16px;border-left:3px solid var(--muted);background:var(--surface);color:var(--muted);font-size:13px;line-height:1.7;margin:12px 0 20px}.original-block h3{margin-top:25px;font-size:21px;letter-spacing:-.5px}.original-block .noteheading{margin-top:0}.original-block ol,.original-block ul{padding-left:25px;line-height:1.9}.original-block li{margin-bottom:7px}.original-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 24px}.original-stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px}.original-stat small{display:block;color:var(--muted)}.original-stat strong{display:block;font-size:clamp(24px,4vw,35px);line-height:1.3;margin-top:8px}.tablewrap{overflow-x:auto;margin:15px 0 22px}.original-table{border-collapse:collapse;width:100%;font-size:14px;text-align:left;min-width:370px}.original-table th,.original-table td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}.original-table th{background:var(--bg);font-weight:700}.original-block pre{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:16px;overflow-x:auto;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}.original-callout{margin:16px 0;padding:15px 17px;border-left:3px solid var(--accent);background:var(--soft);border-radius:0 8px 8px 0;white-space:pre-line}.original-formula{font-size:20px;text-align:center;padding:20px;font-weight:650;background:var(--bg);border-radius:8px;margin:15px 0}.simbox{border:1px solid var(--line);border-radius:12px;padding:20px;margin:22px 0}.simbox h3{margin-top:0}.simbox label{display:flex;justify-content:space-between;gap:12px;font-weight:650;margin-top:14px}.simbox input[type=range]{width:100%;accent-color:var(--accent);margin:12px 0}.simbox select{padding:8px 12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:7px}.simbar{height:15px;background:var(--line);border-radius:8px;overflow:hidden;margin:10px 0}.simbar>div{height:100%;background:var(--accent);transition:width .1s}.simbox .original-stats{margin:14px 0}.simstatus{font-size:14px;font-weight:700;margin:10px 0}.simcaption{font-size:13px!important;color:var(--muted)}@media(max-width:550px){.original-stat{padding:12px}.original-table th,.original-table td{padding:9px}.simbox{padding:15px}.original-block h3{font-size:19px}}.orig-timeline{list-style:none;padding:0 0 0 12px!important;margin:16px 0 25px;border-left:2px solid var(--line)}.orig-timeline li{position:relative;padding:0 0 18px 15px}.orig-timeline li:before{content:'';position:absolute;left:-18px;top:6px;width:10px;height:10px;background:var(--accent);border-radius:50%}.orig-timeline li small,.orig-timeline li strong{display:block}.orig-timeline li small{font-size:13px;color:var(--muted);margin-bottom:3px}.orig-timeline li p{margin:5px 0 0}.agentchart svg{display:block;width:100%;height:auto}.agentpoints{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;text-align:center;font-variant-numeric:tabular-nums}.agentpoints small,.agentpoints strong{display:block;overflow-wrap:anywhere}.agentpoints small{color:var(--muted)}.agentpoints strong{font-size:13px}.original-intro{margin:18px 0!important}.original-block p code{padding:2px 5px;background:var(--bg);border-radius:4px;font-size:.9em}.original-stat strong{overflow-wrap:anywhere}.poolcells{display:flex;flex-direction:column;gap:5px}.pooldots{display:flex;gap:4px;flex-wrap:wrap;justify-content:center}.pooldots i{width:14px;height:14px;border:1px solid var(--accent);background:var(--soft);border-radius:4px}.pooldots i.busy{background:var(--accent)}.statuslist{border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:16px 0}.statusrow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px;border-bottom:1px solid var(--line)}.statusrow:last-child{border:0}.statusrow strong,.statusrow small{display:block}.statusrow small{color:var(--muted)}.statuspill{font-size:12px;font-weight:700;padding:4px 8px;border-radius:5px;white-space:nowrap}.statuspill.ok{color:var(--accent);background:var(--soft)}.statuspill.fail{color:#b45309;background:#fff3df}.statuspill.pending{color:var(--muted);background:var(--bg)}.original-stat.wide{grid-column:1/-1}.studycheck .checkline{display:flex;align-items:flex-start;justify-content:flex-start;font-weight:400;gap:10px;cursor:pointer}.checkline input{accent-color:var(--accent);margin:6px 0 0;width:17px;height:17px;flex-shrink:0}.checkline:has(input:checked) span{color:var(--muted)}.studycheck .simbar{margin-bottom:18px}.privacy-grid,.principle-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.principle-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.principle-grid .flowpanel p{font-size:14px}.architecture{display:grid;gap:8px;text-align:center}.architecture .flowarrow{justify-self:center}.chartlegend{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin-bottom:12px}.chartlegend span{display:flex;align-items:center;gap:6px}.chartlegend i{width:20px;height:3px;background:var(--accent);display:inline-block}.chartlegend .legendnormal{background:var(--muted)}.policy-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(120px,1fr);gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.policy-row small,.policy-row strong{display:block;overflow-wrap:anywhere}.policy-row small{color:var(--muted);font-family:monospace}.policy-row select{width:100%;padding:9px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}.storage-policy .primary{margin-top:16px}.storage-policy .simcaption{margin-top:12px}.simbox details{margin-top:12px}.simbox summary{cursor:pointer;color:var(--muted);font-size:13px}@media(max-width:550px){.principle-grid{grid-template-columns:1fr}.policy-row{gap:8px}.privacy-grid .flowpanel{padding:10px}}.tokenrow{margin:13px 0}.tokenrow small{display:block;color:var(--muted);font-weight:600;margin-bottom:7px}.tokenline{display:flex;gap:6px;flex-wrap:wrap}.tok{padding:9px 10px;border-radius:6px;font-size:12px;font-weight:650;border:1px solid var(--line);overflow-wrap:anywhere}.tok.shared{background:var(--soft);color:var(--accent);border-color:var(--accent)}.tok.fresh{background:var(--bg);color:var(--ink)}.tokenpanel .chartlegend{margin-top:14px}.chartlegend .legendcache{background:var(--accent)}.chartlegend .legendfresh{background:var(--muted)}.cachechosen{border:2px solid var(--accent)!important;background:var(--soft)!important}.attention-equation{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px;font-family:Georgia,serif;font-size:clamp(14px,3.2vw,21px);padding:22px 8px;background:var(--bg);border:1px solid var(--line);border-radius:10px;margin:16px 0}.mathfrac{display:inline-flex;flex-direction:column;align-items:center;text-align:center;min-width:55px}.mathfrac>span:first-child{border-bottom:1px solid currentColor;padding:0 9px 3px}.mathfrac>span:last-child{padding-top:3px}.mathbracket{font-size:2em}.gpu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.gpu-card{padding:13px;min-width:0}.gpu-card h3{font-size:16px;margin-top:0}.metriclabel{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted)}.metriclabel strong{color:var(--ink);white-space:nowrap}.simbar .loadbar{background:var(--muted)}.costcomparison{margin:22px 0}.cache-sim .simbar{margin:8px 0 16px}@media(max-width:650px){.gpu-grid{grid-template-columns:1fr}.gpu-card h3{font-size:17px}.tokenline{gap:5px}.tok{padding:7px 8px}}.large-metric{font-size:clamp(24px,4vw,34px);font-weight:750;line-height:1.3}.simbar .failurebar{background:#b45309}.sequence{display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;margin:12px 0}.sequence>span:nth-child(odd){width:100%;padding:9px 7px;border:1px solid var(--line);background:var(--surface);border-radius:7px;font-size:13px;font-weight:650}.sequence>span:nth-child(even){color:var(--muted);font-size:13px}.partition-line{border-top:1px dashed var(--muted);border-bottom:1px dashed var(--muted);text-align:center;padding:9px;margin:12px 0;font-size:12px;color:var(--muted)}.spaced{margin-top:10px}.sim-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.sim-actions .secondary{padding:9px 12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:7px}.sim-actions button:disabled{opacity:.45;cursor:not-allowed}.leader-sim .gpu-grid{margin-top:12px}.leader-sim .simcaption{margin-top:10px}.sharebar{height:22px;border-radius:6px;display:flex;overflow:hidden;margin:6px 0 13px;background:var(--muted)}.sharebar span{width:7%;background:var(--accent)}.sharebar i{width:93%;background:var(--muted);opacity:.65}.semverparts .flowpanel{text-align:center}.semverparts .large-metric{font-size:40px}.range-options{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.range-options button{flex:1;min-width:70px;padding:10px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font-family:monospace;cursor:pointer}.range-options button.chosen{border-color:var(--accent);background:var(--soft);color:var(--accent);font-weight:750}.version-transition{font-family:monospace;font-size:15px;margin:13px 0}.version-transition strong{color:var(--accent)}.ci-policy .primary{margin-top:16px}.ci-policy .simcaption{margin-top:12px}.flowpanel>svg{display:block;width:100%;height:auto}.checkpoint-stages{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin:15px 0}.checkpoint-stages .flowstep{min-width:0;min-height:75px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;padding:9px 5px}.checkpoint-stages small{font-size:10px;color:var(--muted);min-height:13px}.duplicate-pay .original-stat strong{font-size:clamp(20px,3.5vw,30px)}.worker-capacity .simbar{margin:7px 0 14px}@media(max-width:650px){.checkpoint-stages{grid-template-columns:1fr}.checkpoint-stages .flowstep{min-height:40px;flex-direction:row;justify-content:space-between;padding:9px}.checkpoint-stages small{min-height:0}}</style></head><body><header class="top"><div class="wrap"><a class="brand" href="#"><span class="logo">&gt;_</span> DAILY BACKEND INSIGHT</a><button id="theme" aria-label="화면 테마 변경">◐ 테마</button></div></header><div id="hero" class="hero"><div class="wrap"><div><div class="kicker">READ · THINK · BUILD</div><h1>기술 뉴스에서<br>개발자의 사고로.</h1><p>실제 사건을 이해하고, CS 개념을 연결하고, 나만의 시스템 설계를 고민하는 개발자를 위한 학습 아카이브. 매주 월요일 오전 8시 발행.</p></div><div class="hero-meta"><div><b id="total">9</b><small>인사이트</small></div><div><b>20</b><small>분 / 학습 목표</small></div><div><b>3</b><small>실전 질문 / 글</small></div></div></div></div><main class="wrap main" id="main"><div id="listing"><div class="sectionhead"><div><h2>인사이트 아카이브</h2><p>2026.11.25부터 · 최신순</p></div><p id="count" aria-live="polite"></p></div><div class="search"><input id="query" type="search" placeholder="이슈, 기술, CS 개념 검색..." aria-label="인사이트 검색"><button class="smallbtn" id="savedOnly">☆ 북마크</button></div><div id="filters" class="filters"></div><div id="cards" class="grid"></div><p class="notice">사건 배경부터 CS 동작 원리, 실제 설계 문제까지 함께 공부하세요. 사건 정보와 설명용 가상 사례를 구분하며 각 글에 참고 출처를 제공합니다.</p></div><div id="detail" class="article hidden"></div></main><footer class="foot"><div class="wrap">DAILY BACKEND INSIGHT · 실제 사례 기반 CS 학습 · 개인 노트와 북마크는 현재 브라우저에만 저장됩니다.</div><div class="wrap" style="font-size:12px;margin-top:8px">#001~008은 채팅 원문 보존본으로 복원했습니다. #009는 상세 개정본입니다. 원문 자료의 검증 한계는 각 글의 안내를 참고하세요. 실전 문제는 가상 시나리오입니다.</div></footer><script id="data" type="application/json">[
+.article{max-width:920px}.article section{padding:30px 34px}.article p{line-height:1.9;font-size:16px;margin:0 0 16px;overflow-wrap:anywhere}.article h2{font-size:23px;margin-bottom:22px}.article h3{font-size:18px;margin:14px 0 8px;line-height:1.5}.article .concept{padding:18px 0}.article .concept p{margin-bottom:12px}.article .concept p:last-child{margin-bottom:0}.sectionnav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}.sectionnav button{font-size:12px;background:var(--surface);color:var(--accent);border:1px solid var(--line);padding:7px 11px;border-radius:7px}.flowpanel{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:16px;margin:18px 0}.flowpanel h3{font-size:13px;margin:0 0 11px;color:var(--muted)}.flowsteps{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap}.flowstep{flex:1;min-width:110px;display:grid;place-items:center;text-align:center;padding:10px 8px;background:var(--surface);border:1px solid var(--line);border-radius:8px;font-size:13px;font-weight:650}.flowarrow{align-self:center;color:var(--accent);font-size:17px}.question label{font-size:16px;line-height:1.8}.article .meta{font-size:13px}.article section{scroll-margin-top:20px}@media(max-width:550px){.article section{padding:20px}.article p{font-size:15px}.flowsteps{flex-direction:column;gap:5px}.flowstep{min-height:42px}.flowarrow{transform:rotate(90deg)}}.original-meta{color:var(--muted);font-size:14px}.original-note{padding:13px 16px;border-left:3px solid var(--muted);background:var(--surface);color:var(--muted);font-size:13px;line-height:1.7;margin:12px 0 20px}.original-block h3{margin-top:25px;font-size:21px;letter-spacing:-.5px}.original-block .noteheading{margin-top:0}.original-block ol,.original-block ul{padding-left:25px;line-height:1.9}.original-block li{margin-bottom:7px}.original-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 24px}.original-stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px}.original-stat small{display:block;color:var(--muted)}.original-stat strong{display:block;font-size:clamp(24px,4vw,35px);line-height:1.3;margin-top:8px}.tablewrap{overflow-x:auto;margin:15px 0 22px}.original-table{border-collapse:collapse;width:100%;font-size:14px;text-align:left;min-width:370px}.original-table th,.original-table td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}.original-table th{background:var(--bg);font-weight:700}.original-block pre{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:16px;overflow-x:auto;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}.original-callout{margin:16px 0;padding:15px 17px;border-left:3px solid var(--accent);background:var(--soft);border-radius:0 8px 8px 0;white-space:pre-line}.original-formula{font-size:20px;text-align:center;padding:20px;font-weight:650;background:var(--bg);border-radius:8px;margin:15px 0}.simbox{border:1px solid var(--line);border-radius:12px;padding:20px;margin:22px 0}.simbox h3{margin-top:0}.simbox label{display:flex;justify-content:space-between;gap:12px;font-weight:650;margin-top:14px}.simbox input[type=range]{width:100%;accent-color:var(--accent);margin:12px 0}.simbox select{padding:8px 12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:7px}.simbar{height:15px;background:var(--line);border-radius:8px;overflow:hidden;margin:10px 0}.simbar>div{height:100%;background:var(--accent);transition:width .1s}.simbox .original-stats{margin:14px 0}.simstatus{font-size:14px;font-weight:700;margin:10px 0}.simcaption{font-size:13px!important;color:var(--muted)}@media(max-width:550px){.original-stat{padding:12px}.original-table th,.original-table td{padding:9px}.simbox{padding:15px}.original-block h3{font-size:19px}}.orig-timeline{list-style:none;padding:0 0 0 12px!important;margin:16px 0 25px;border-left:2px solid var(--line)}.orig-timeline li{position:relative;padding:0 0 18px 15px}.orig-timeline li:before{content:'';position:absolute;left:-18px;top:6px;width:10px;height:10px;background:var(--accent);border-radius:50%}.orig-timeline li small,.orig-timeline li strong{display:block}.orig-timeline li small{font-size:13px;color:var(--muted);margin-bottom:3px}.orig-timeline li p{margin:5px 0 0}.agentchart svg{display:block;width:100%;height:auto}.agentpoints{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;text-align:center;font-variant-numeric:tabular-nums}.agentpoints small,.agentpoints strong{display:block;overflow-wrap:anywhere}.agentpoints small{color:var(--muted)}.agentpoints strong{font-size:13px}.original-intro{margin:18px 0!important}.original-block p code{padding:2px 5px;background:var(--bg);border-radius:4px;font-size:.9em}.original-stat strong{overflow-wrap:anywhere}.poolcells{display:flex;flex-direction:column;gap:5px}.pooldots{display:flex;gap:4px;flex-wrap:wrap;justify-content:center}.pooldots i{width:14px;height:14px;border:1px solid var(--accent);background:var(--soft);border-radius:4px}.pooldots i.busy{background:var(--accent)}.statuslist{border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:16px 0}.statusrow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px;border-bottom:1px solid var(--line)}.statusrow:last-child{border:0}.statusrow strong,.statusrow small{display:block}.statusrow small{color:var(--muted)}.statuspill{font-size:12px;font-weight:700;padding:4px 8px;border-radius:5px;white-space:nowrap}.statuspill.ok{color:var(--accent);background:var(--soft)}.statuspill.fail{color:#b45309;background:#fff3df}.statuspill.pending{color:var(--muted);background:var(--bg)}.original-stat.wide{grid-column:1/-1}.studycheck .checkline{display:flex;align-items:flex-start;justify-content:flex-start;font-weight:400;gap:10px;cursor:pointer}.checkline input{accent-color:var(--accent);margin:6px 0 0;width:17px;height:17px;flex-shrink:0}.checkline:has(input:checked) span{color:var(--muted)}.studycheck .simbar{margin-bottom:18px}.privacy-grid,.principle-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.principle-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.principle-grid .flowpanel p{font-size:14px}.architecture{display:grid;gap:8px;text-align:center}.architecture .flowarrow{justify-self:center}.chartlegend{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin-bottom:12px}.chartlegend span{display:flex;align-items:center;gap:6px}.chartlegend i{width:20px;height:3px;background:var(--accent);display:inline-block}.chartlegend .legendnormal{background:var(--muted)}.policy-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(120px,1fr);gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.policy-row small,.policy-row strong{display:block;overflow-wrap:anywhere}.policy-row small{color:var(--muted);font-family:monospace}.policy-row select{width:100%;padding:9px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}.storage-policy .primary{margin-top:16px}.storage-policy .simcaption{margin-top:12px}.simbox details{margin-top:12px}.simbox summary{cursor:pointer;color:var(--muted);font-size:13px}@media(max-width:550px){.principle-grid{grid-template-columns:1fr}.policy-row{gap:8px}.privacy-grid .flowpanel{padding:10px}}.tokenrow{margin:13px 0}.tokenrow small{display:block;color:var(--muted);font-weight:600;margin-bottom:7px}.tokenline{display:flex;gap:6px;flex-wrap:wrap}.tok{padding:9px 10px;border-radius:6px;font-size:12px;font-weight:650;border:1px solid var(--line);overflow-wrap:anywhere}.tok.shared{background:var(--soft);color:var(--accent);border-color:var(--accent)}.tok.fresh{background:var(--bg);color:var(--ink)}.tokenpanel .chartlegend{margin-top:14px}.chartlegend .legendcache{background:var(--accent)}.chartlegend .legendfresh{background:var(--muted)}.cachechosen{border:2px solid var(--accent)!important;background:var(--soft)!important}.attention-equation{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px;font-family:Georgia,serif;font-size:clamp(14px,3.2vw,21px);padding:22px 8px;background:var(--bg);border:1px solid var(--line);border-radius:10px;margin:16px 0}.mathfrac{display:inline-flex;flex-direction:column;align-items:center;text-align:center;min-width:55px}.mathfrac>span:first-child{border-bottom:1px solid currentColor;padding:0 9px 3px}.mathfrac>span:last-child{padding-top:3px}.mathbracket{font-size:2em}.gpu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.gpu-card{padding:13px;min-width:0}.gpu-card h3{font-size:16px;margin-top:0}.metriclabel{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted)}.metriclabel strong{color:var(--ink);white-space:nowrap}.simbar .loadbar{background:var(--muted)}.costcomparison{margin:22px 0}.cache-sim .simbar{margin:8px 0 16px}@media(max-width:650px){.gpu-grid{grid-template-columns:1fr}.gpu-card h3{font-size:17px}.tokenline{gap:5px}.tok{padding:7px 8px}}.large-metric{font-size:clamp(24px,4vw,34px);font-weight:750;line-height:1.3}.simbar .failurebar{background:#b45309}.sequence{display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;margin:12px 0}.sequence>span:nth-child(odd){width:100%;padding:9px 7px;border:1px solid var(--line);background:var(--surface);border-radius:7px;font-size:13px;font-weight:650}.sequence>span:nth-child(even){color:var(--muted);font-size:13px}.partition-line{border-top:1px dashed var(--muted);border-bottom:1px dashed var(--muted);text-align:center;padding:9px;margin:12px 0;font-size:12px;color:var(--muted)}.spaced{margin-top:10px}.sim-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.sim-actions .secondary{padding:9px 12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:7px}.sim-actions button:disabled{opacity:.45;cursor:not-allowed}.leader-sim .gpu-grid{margin-top:12px}.leader-sim .simcaption{margin-top:10px}.sharebar{height:22px;border-radius:6px;display:flex;overflow:hidden;margin:6px 0 13px;background:var(--muted)}.sharebar span{width:7%;background:var(--accent)}.sharebar i{width:93%;background:var(--muted);opacity:.65}.semverparts .flowpanel{text-align:center}.semverparts .large-metric{font-size:40px}.range-options{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.range-options button{flex:1;min-width:70px;padding:10px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font-family:monospace;cursor:pointer}.range-options button.chosen{border-color:var(--accent);background:var(--soft);color:var(--accent);font-weight:750}.version-transition{font-family:monospace;font-size:15px;margin:13px 0}.version-transition strong{color:var(--accent)}.ci-policy .primary{margin-top:16px}.ci-policy .simcaption{margin-top:12px}.flowpanel>svg{display:block;width:100%;height:auto}.checkpoint-stages{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin:15px 0}.checkpoint-stages .flowstep{min-width:0;min-height:75px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;padding:9px 5px}.checkpoint-stages small{font-size:10px;color:var(--muted);min-height:13px}.duplicate-pay .original-stat strong{font-size:clamp(20px,3.5vw,30px)}.worker-capacity .simbar{margin:7px 0 14px}@media(max-width:650px){.checkpoint-stages{grid-template-columns:1fr}.checkpoint-stages .flowstep{min-height:40px;flex-direction:row;justify-content:space-between;padding:9px}.checkpoint-stages small{min-height:0}}.migration-order-row{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.order-index{display:grid;place-items:center;width:26px;height:26px;flex-shrink:0;border-radius:6px;background:var(--bg);font-weight:700;font-size:13px}.order-text{flex:1;font-size:14px;overflow-wrap:anywhere}.order-buttons{display:flex;gap:5px;flex-shrink:0}.order-buttons button{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:6px;width:32px;height:32px;cursor:pointer}.order-buttons button:disabled{opacity:.35;cursor:not-allowed}.migration-perf-row{padding:12px 0;border-bottom:1px solid var(--line)}.migration-perf-row:last-child{border:0}.migration-perf-row>.metriclabel{margin-top:8px}.migration-perf-row .simbar{margin:5px 0 10px}.migration-copy>.original-stat{margin:14px 0}.migration-lag .simbar{margin:8px 0 14px}</style></head><body><header class="top"><div class="wrap"><a class="brand" href="#"><span class="logo">&gt;_</span> DAILY BACKEND INSIGHT</a><button id="theme" aria-label="화면 테마 변경">◐ 테마</button></div></header><div id="hero" class="hero"><div class="wrap"><div><div class="kicker">READ · THINK · BUILD</div><h1>기술 뉴스에서<br>개발자의 사고로.</h1><p>실제 사건을 이해하고, CS 개념을 연결하고, 나만의 시스템 설계를 고민하는 개발자를 위한 학습 아카이브. 매주 월요일 오전 8시 발행.</p></div><div class="hero-meta"><div><b id="total">9</b><small>인사이트</small></div><div><b>20</b><small>분 / 학습 목표</small></div><div><b>3</b><small>실전 질문 / 글</small></div></div></div></div><main class="wrap main" id="main"><div id="listing"><div class="sectionhead"><div><h2>인사이트 아카이브</h2><p>2026.11.25부터 · 최신순</p></div><p id="count" aria-live="polite"></p></div><div class="search"><input id="query" type="search" placeholder="이슈, 기술, CS 개념 검색..." aria-label="인사이트 검색"><button class="smallbtn" id="savedOnly">☆ 북마크</button></div><div id="filters" class="filters"></div><div id="cards" class="grid"></div><p class="notice">사건 배경부터 CS 동작 원리, 실제 설계 문제까지 함께 공부하세요. 사건 정보와 설명용 가상 사례를 구분하며 각 글에 참고 출처를 제공합니다.</p></div><div id="detail" class="article hidden"></div></main><footer class="foot"><div class="wrap">DAILY BACKEND INSIGHT · 실제 사례 기반 CS 학습 · 개인 노트와 북마크는 현재 브라우저에만 저장됩니다.</div><div class="wrap" style="font-size:12px;margin-top:8px">#001~009 전체 9편을 채팅 원문 보존본으로 복원했습니다. 원문 자료의 검증 한계는 각 글의 안내를 참고하세요. 실전 문제는 가상 시나리오입니다.</div></footer><script id="data" type="application/json">[
   {
     "id": 1,
     "date": "2026-11-25",
@@ -6813,8 +6813,8 @@
     "id": 9,
     "date": "2026-12-03",
     "category": "데이터베이스",
-    "title": "PostgreSQL 14 지원 종료와 무중단 이전",
-    "description": "데이터가 계속 변경되는 동안 새로운 DB로 전환할 수 있을까?",
+    "title": "PostgreSQL 14 공식 지원 종료",
+    "description": "서비스의 가용성과 데이터의 무결성을 유지하면서 데이터베이스를 교체하려면 어떻게 해야 할까?",
     "event": "2026.11.12 공식 지원 종료",
     "facts": "【배경】 PostgreSQL은 SQL을 이용해 데이터를 저장하고 조회하는 관계형 데이터베이스 관리 시스템이다. Spring Boot에서는 JDBC 드라이버와 MyBatis 또는 JPA 등을 통해 연결할 수 있다. DB는 단순한 파일이 아니라 SQL 실행, 트랜잭션, 인덱스, 동시성 및 장애 복구를 담당하는 소프트웨어이므로 버전과 보안 업데이트가 존재한다.\n\n【지원 종료의 의미】 PostgreSQL 프로젝트는 메이저 버전마다 정해진 기간 동안 버그 및 보안 취약점 수정 릴리스를 제공한다. 예를 들어 14.24에서 14.25로 이동하는 것은 같은 메이저 버전 안의 수정 업데이트지만 14에서 18로 이동할 때는 데이터 저장 형식, SQL 동작 및 확장 기능과의 호환성까지 확인해야 할 수 있다.\n\n【실제 업데이트】 PostgreSQL 개발팀은 2026년 11월 12일 PostgreSQL 14.25와 함께 다른 지원 버전의 업데이트를 발표했다. 공식 버전 정책에서도 14의 최초 출시일은 2021년 9월 30일, 최종 릴리스 날짜는 2026년 11월 12일이며 더 이상 지원되지 않는 것으로 표시된다. 이 사건은 특정 기업에서 장애가 발생했다는 소식이 아니라 DB 프로젝트의 공식 지원 종료다.\n\n【왜 백엔드에서 어려운가?】 지원이 종료돼도 기존 DB의 실행이 즉시 멈추지는 않는다. 하지만 이후 새 취약점이나 버그에 대한 프로젝트의 공식 수정 릴리스를 기대할 수 없다는 운영 위험이 생긴다. 서비스를 잠깐 멈추고 DB를 교체하면 간단해 보이지만 고객 예약 및 결제 데이터가 계속 변경되는 대규모 시스템에서는 데이터 복사가 끝날 때까지 쓰기를 멈출 수 없을 수 있다.\n\n【가상 사례】 기존 DB에서 데이터를 복사하는 도중 고객이 예약하면 신규 DB에는 그 예약이 아직 없을 수 있다. 동시에 여러 Spring 서버의 연결을 서로 다른 DB로 바꾸면 기존 DB와 신규 DB에 각각 쓰기가 발생할 가능성도 생긴다. 최신 버전을 설치하는 문제보다 서비스 상태를 안전하게 이전하는 문제가 더 어려운 이유다.",
     "analysis": "【확인된 사실】 PostgreSQL 14 공식 지원 종료 날짜와 마지막 버전은 공식 릴리스 및 정책에서 확인된다. 500GB 서비스의 장애나 RAG 성능 저하는 이번 사건에서 실제 발생한 것이 아닌 가상의 문제다.\n\n【개발자 관점】 pg_dump/pg_restore는 논리적으로 데이터를 내보내고 복원하는 방식이며 데이터 크기에 따라 시간이 늘어날 수 있다. pg_upgrade는 메이저 버전 이전 도구지만 전환 중 중단 시간과 호환성 확인이 필요하다. 논리적 복제는 이전 중에도 변경을 따라잡을 수 있으나 스키마와 복제 지연 등을 관리해야 한다. 또한 HikariCP에 기존 DB 연결이 남아 있을 수 있으므로 연결 주소를 변경하는 것만으로 모든 서버가 동시에 전환된다고 가정하면 안 된다.",
@@ -6883,7 +6883,975 @@
           "복구 판단 복잡해짐"
         ]
       }
-    ]
+    ],
+    "original": {
+      "heading": "데일리 백엔드 인사이트 #009",
+      "subtitle": "2026년 12월 3일 목요일 · 데이터베이스 / 버전 관리 / 무중단 마이그레이션",
+      "note": "아래는 사용자가 제공한 채팅 원문의 보존본입니다. 발표 날짜, 버전, 보안 취약점 및 버그 수, 출처 링크는 이번 복원 과정에서 독립적으로 재검증하지 않았습니다. 복사 과정에서 누락된 구조도와 시뮬레이션은 설명용으로 재현했습니다. 실습은 가상의 조건을 사용하며 답안은 현재 브라우저에만 저장됩니다. LLM 평가 기능은 연결하지 않았습니다. 원문 마지막의 예약 작업 일시 중지 알림은 학습 본문이 아니므로 제외했습니다.",
+      "intro": "오늘은 백엔드 서비스를 운영하면서 반드시 한 번쯤 마주하게 되는 데이터베이스 업그레이드 문제를 다뤄보자.\n\n애플리케이션은 정상적으로 동작하고 있지만, 사용 중인 데이터베이스의 공식 지원이 종료된다면 어떻게 해야 할까? 수백만 명의 사용자 데이터가 저장되어 있는 데이터베이스를 단순히 최신 버전으로 교체해도 괜찮을까?\n\n**서비스의 가용성과 데이터의 무결성을 유지하면서 데이터베이스를 교체하려면 어떻게 해야 할까?**\n\n이슈 이해 3분 · CS 학습 7분 · 설계 및 사고 10분",
+      "sections": [
+        {
+          "title": "1. 오늘의 이슈 — PostgreSQL 14 공식 지원 종료",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "2026년 11월 12일 공식 업데이트 및 지원 종료"
+            },
+            {
+              "type": "stats",
+              "items": [
+                [
+                  "이번 업데이트에서 수정한 보안 취약점",
+                  "52개"
+                ],
+                [
+                  "수정한 버그",
+                  "140개 이상"
+                ]
+              ]
+            },
+            {
+              "type": "versionend"
+            },
+            {
+              "type": "p",
+              "text": "2026년 11월 12일 PostgreSQL Global Development Group은 지원 중인 PostgreSQL 버전들의 보안 및 버그 수정 업데이트를 발표했어."
+            },
+            {
+              "type": "p",
+              "text": "동시에 PostgreSQL 14.25를 마지막으로 PostgreSQL 14에 대한 공식 지원을 종료했어. 앞으로 PostgreSQL 프로젝트에서 해당 버전에 대한 새로운 보안 패치와 버그 수정은 제공하지 않아."
+            },
+            {
+              "type": "link",
+              "name": "PostgreSQL",
+              "url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/"
+            },
+            {
+              "type": "h3",
+              "text": "실제 사건의 진행 과정"
+            },
+            {
+              "type": "timeline",
+              "items": [
+                [
+                  "2026년 5월 14일",
+                  "지원 종료 사전 공지",
+                  "PostgreSQL 개발팀이 11월 12일에 PostgreSQL 14의 지원이 종료될 예정이라고 사전 공지했어."
+                ],
+                [
+                  "2026년 11월 12일",
+                  "PostgreSQL 14 공식 지원 종료",
+                  "PostgreSQL 14.25를 마지막으로 공식 지원 종료. 여러 버전에 걸쳐 보안 취약점과 버그를 수정한 업데이트가 발표됐어."
+                ],
+                [
+                  "2026년 11월 19일",
+                  "PostgreSQL 19 정식 버전 출시",
+                  ""
+                ]
+              ]
+            },
+            {
+              "type": "link",
+              "name": "PostgreSQL — 지원 종료 사전 공지",
+              "url": "https://www.postgresql.org/about/news/postgresql-184-1710-1614-1518-and-1423-released-3297/"
+            },
+            {
+              "type": "link",
+              "name": "PostgreSQL — 공식 업데이트",
+              "url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/"
+            },
+            {
+              "type": "link",
+              "name": "PostgreSQL — 뉴스 아카이브",
+              "url": "https://www.postgresql.org/about/newsarchive/-/20261014/"
+            },
+            {
+              "type": "h3",
+              "text": "지원 종료가 되면 데이터베이스가 작동하지 않는 걸까?"
+            },
+            {
+              "type": "p",
+              "text": "그렇지는 않아. 기존에 실행 중인 PostgreSQL 14는 지원 종료 이후에도 계속 사용할 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "문제는 이후 새로운 취약점이나 버그가 발견되더라도 공식적인 수정 업데이트를 기대할 수 없다는 점이야."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "항목",
+                "지원 중",
+                "공식 지원 종료"
+              ],
+              "rows": [
+                [
+                  "데이터베이스 실행",
+                  "가능",
+                  "가능"
+                ],
+                [
+                  "SQL 쿼리 실행",
+                  "가능",
+                  "가능"
+                ],
+                [
+                  "신규 공식 보안 패치",
+                  "제공",
+                  "제공하지 않음"
+                ],
+                [
+                  "신규 공식 버그 수정",
+                  "제공",
+                  "제공하지 않음"
+                ],
+                [
+                  "장기적인 유지보수 위험",
+                  "상대적으로 낮음",
+                  "증가 가능"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "실제로 서비스가 정상 동작하는 것과 장기적으로 안전하게 운영할 수 있는 것은 서로 다른 문제야."
+            },
+            {
+              "type": "p",
+              "text": "이번 사례는 해킹이나 데이터 유출 사고가 아니라 **실제로 발표된 데이터베이스 지원 종료 및 보안 업데이트 사건**이야."
+            }
+          ]
+        },
+        {
+          "title": "2. 오늘 알아야 할 CS 배경지식",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "CS ① Database Migration & Backward Compatibility"
+            },
+            {
+              "type": "p",
+              "text": "**데이터베이스 마이그레이션(Database Migration)**이란 기존 데이터베이스의 데이터, 구조 또는 실행 환경을 새로운 환경으로 이전하는 작업이야."
+            },
+            {
+              "type": "p",
+              "text": "마이그레이션은 단순히 데이터를 복사하는 것만 의미하지 않아."
+            },
+            {
+              "type": "p",
+              "text": "데이터베이스 버전 변경, MySQL에서 PostgreSQL로의 전환, 온프레미스에서 클라우드로의 이전, 테이블 구조 변경 등도 마이그레이션에 해당할 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "데이터베이스 버전 변경 시 애플리케이션과의 호환성도 함께 검토해야 해."
+            },
+            {
+              "type": "p",
+              "text": "여기서 중요한 개념이 하위 호환성(Backward Compatibility)이야. 새로운 버전에서도 기존 버전을 기준으로 작성된 코드나 기능을 사용할 수 있는 특성을 의미해."
+            },
+            {
+              "type": "p",
+              "text": "예를 들어 MyBatis Mapper에 다음과 같은 쿼리가 있다고 가정해 보자."
+            },
+            {
+              "type": "code",
+              "text": "\u003cselect id=\"findMember\" resultType=\"Member\">\n    SELECT *\n    FROM member\n    WHERE member_id = #{memberId}\n\u003c/select>"
+            },
+            {
+              "type": "p",
+              "text": "이처럼 일반적인 SQL은 버전을 변경하더라도 정상적으로 동작할 가능성이 높아."
+            },
+            {
+              "type": "p",
+              "text": "하지만 데이터베이스 버전에 따라 내장 함수, 확장 프로그램, 쿼리 실행 계획, 시스템 카탈로그, JDBC 드라이버 호환성 등이 달라질 수 있어."
+            },
+            {
+              "type": "h3",
+              "text": "Minor Upgrade와 Major Upgrade"
+            },
+            {
+              "type": "table",
+              "headers": [
+                "구분",
+                "Minor Upgrade",
+                "Major Upgrade"
+              ],
+              "rows": [
+                [
+                  "예시",
+                  "14.24 → 14.25",
+                  "14.25 → 18.x"
+                ],
+                [
+                  "주요 목적",
+                  "보안 및 버그 수정",
+                  "기능 및 구조 개선"
+                ],
+                [
+                  "데이터 저장 형식",
+                  "호환 유지",
+                  "변경될 수 있음"
+                ],
+                [
+                  "이전 작업",
+                  "상대적으로 간단",
+                  "별도 마이그레이션 필요"
+                ],
+                [
+                  "호환성 검증",
+                  "필요",
+                  "더욱 중요"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "**이번 사건과의 연결:** PostgreSQL 14의 마지막 마이너 업데이트를 설치하더라도 공식 지원 종료 문제 자체는 해결되지 않아. 장기적으로는 지원 중인 메이저 버전으로 이전하는 문제를 검토해야 해."
+            },
+            {
+              "type": "h3",
+              "text": "CS ② WAL (Write-Ahead Logging)"
+            },
+            {
+              "type": "p",
+              "text": "WAL은 데이터베이스가 변경 내용을 실제 데이터 파일에 반영하기 전에 해당 변경을 복구할 수 있는 로그를 먼저 기록하는 방식이야."
+            },
+            {
+              "type": "p",
+              "text": "데이터베이스의 장애 복구와 복제에서 매우 중요한 개념이지."
+            },
+            {
+              "type": "p",
+              "text": "예를 들어 다음 SQL을 실행한다고 가정해 보자."
+            },
+            {
+              "type": "code",
+              "text": "UPDATE account\nSET balance = balance - 50000\nWHERE account_id = 1;"
+            },
+            {
+              "type": "p",
+              "text": "WAL의 핵심은 변경된 데이터 페이지가 디스크에 기록되기 전에 관련 WAL이 먼저 영속화되어야 한다는 것이야."
+            },
+            {
+              "type": "p",
+              "text": "만약 트랜잭션이 커밋된 직후 서버가 갑자기 종료되었는데 실제 데이터 페이지는 아직 디스크에 반영되지 않았다면 어떻게 될까?"
+            },
+            {
+              "type": "flow",
+              "label": "WAL을 이용한 장애 복구 (설명용 재현)",
+              "items": [
+                "SQL 실행 / 메모리 페이지 변경",
+                "관련 WAL 영속화",
+                "서버 종료 / 재시작",
+                "WAL로 필요한 변경 재현"
+              ]
+            },
+            {
+              "type": "p",
+              "text": "데이터베이스는 재시작 과정에서 WAL을 이용해 필요한 변경 사항을 재현할 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "이러한 과정을 REDO라고 해."
+            },
+            {
+              "type": "p",
+              "text": "최근 공부했던 Spring의 `@Transactional`과도 연결되는 개념이야."
+            },
+            {
+              "type": "code",
+              "text": "@Transactional\npublic void transfer() {\n    accountDao.withdraw(1, 50000);\n    accountDao.deposit(2, 50000);\n}"
+            },
+            {
+              "type": "p",
+              "text": "Spring은 트랜잭션의 시작과 커밋, 롤백 등을 관리하지만, 실제 데이터의 영속성과 장애 복구는 데이터베이스 엔진이 담당해."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "계층",
+                "담당 역할"
+              ],
+              "rows": [
+                [
+                  "Spring Transaction Manager",
+                  "트랜잭션 경계 관리"
+                ],
+                [
+                  "JDBC",
+                  "데이터베이스와 통신"
+                ],
+                [
+                  "PostgreSQL",
+                  "트랜잭션 실행 및 데이터 관리"
+                ],
+                [
+                  "WAL",
+                  "변경 기록과 장애 복구 지원"
+                ],
+                [
+                  "Storage",
+                  "데이터를 물리적으로 저장"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "WAL은 ACID의 네 가지 특성 중 특히 **Durability(지속성)**를 이해하는 데 중요한 기술이야."
+            },
+            {
+              "type": "p",
+              "text": "**이번 사건과의 연결:** 운영 중인 데이터베이스의 변경 사항을 추적할 수 있다는 특성은 데이터 복제와 마이그레이션에서도 활용돼."
+            },
+            {
+              "type": "h3",
+              "text": "CS ③ Database Replication (데이터베이스 복제)"
+            },
+            {
+              "type": "p",
+              "text": "데이터베이스 복제는 한 데이터베이스의 데이터를 다른 데이터베이스에도 유지하는 기술이야."
+            },
+            {
+              "type": "p",
+              "text": "일반적으로 데이터를 변경하는 Primary와 변경 사항을 전달받는 Replica 구조로 구성할 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "PostgreSQL의 복제 방식은 크게 물리적 복제와 논리적 복제로 구분할 수 있어."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "구분",
+                "Physical Replication",
+                "Logical Replication"
+              ],
+              "rows": [
+                [
+                  "복제 단위",
+                  "물리적인 WAL 변경 기록",
+                  "논리적인 데이터 변경"
+                ],
+                [
+                  "복제 범위",
+                  "일반적으로 DB 클러스터 전체",
+                  "선택한 테이블 등"
+                ],
+                [
+                  "메이저 버전 간 복제",
+                  "일반적으로 불가능",
+                  "지원 조건에 따라 가능"
+                ],
+                [
+                  "주요 활용",
+                  "고가용성, 장애 대응",
+                  "데이터 동기화, 버전 이전"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "논리적 복제는 데이터 변경을 논리적으로 해석하여 전달하기 때문에 서로 다른 메이저 버전 사이의 마이그레이션에도 활용할 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "다만 테이블 구조 변경이나 시퀀스 값 등이 기본적으로 모두 자동 복제되는 것은 아니야."
+            },
+            {
+              "type": "h3",
+              "text": "Replication Lag (복제 지연)"
+            },
+            {
+              "type": "p",
+              "text": "Primary에서 변경이 발생한 시점과 Replica에 변경이 반영되는 시점 사이의 차이를 복제 지연이라고 해."
+            },
+            {
+              "type": "sim",
+              "kind": "migrationLag"
+            },
+            {
+              "type": "p",
+              "text": "일정한 변경률과 고정된 복제 지연을 가정한 단순 모델이야. 실제 미반영 건수는 트랜잭션 크기와 복제 처리량 등에 따라 달라져."
+            },
+            {
+              "type": "p",
+              "text": "복제 지연이 3초밖에 되지 않더라도 초당 500건의 변경이 발생한다면 약 1,500건의 변경 사항이 아직 반영되지 않았을 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "이 상태에서 신규 데이터베이스로 연결을 변경하면 어떤 문제가 발생할지 생각해 봐."
+            },
+            {
+              "type": "h3",
+              "text": "CS ④ RPO & RTO"
+            },
+            {
+              "type": "p",
+              "text": "서비스의 장애 복구와 데이터베이스 이전을 설계할 때 중요한 두 가지 지표야."
+            },
+            {
+              "type": "rporto"
+            },
+            {
+              "type": "p",
+              "text": "서비스마다 요구하는 RPO와 RTO는 달라."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "서비스",
+                "가상의 RPO 목표",
+                "가상의 RTO 목표"
+              ],
+              "rows": [
+                [
+                  "영화 추천 서비스",
+                  "1시간",
+                  "30분"
+                ],
+                [
+                  "일반 커뮤니티",
+                  "5분",
+                  "10분"
+                ],
+                [
+                  "교통편 예약 서비스",
+                  "0초",
+                  "1분"
+                ],
+                [
+                  "결제 원장 시스템",
+                  "0초",
+                  "30초"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "위 수치는 실제 업계 표준이 아니라 서비스별 요구사항 차이를 설명하기 위한 예시야."
+            },
+            {
+              "type": "p",
+              "text": "영화 추천 기록이 일부 사라지는 것과 결제 기록이 사라지는 것은 사용자에게 미치는 영향이 다르지."
+            },
+            {
+              "type": "p",
+              "text": "RPO와 RTO는 기술을 선택하기 전에 비즈니스 요구사항을 정의해야 하는 이유이기도 해. 목표를 설정했다고 해서 실제 시스템이 이를 보장하는 것은 아니며 장애 복구 테스트를 통해 검증해야 해."
+            }
+          ]
+        },
+        {
+          "title": "3. 백엔드 개발자 관점에서 이슈 분석",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "데이터베이스 업그레이드 방법 비교"
+            },
+            {
+              "type": "p",
+              "text": "PostgreSQL에는 메이저 버전을 이전하기 위한 여러 방법이 존재해."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "방법",
+                "동작 원리",
+                "기술적 제약"
+              ],
+              "rows": [
+                [
+                  "`pg_dump` / `pg_restore`",
+                  "데이터를 논리적으로 내보낸 후 복원",
+                  "대용량 데이터 복원 시간"
+                ],
+                [
+                  "`pg_upgrade`",
+                  "기존 클러스터를 새 메이저 버전으로 이전",
+                  "이전 중 서비스 중단 및 호환성 검토"
+                ],
+                [
+                  "Logical Replication",
+                  "신규 DB에 초기 데이터를 복사하고 변경 사항을 동기화",
+                  "복제 지연, 스키마, 시퀀스, 전환 시점 관리"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "어떤 방식이 적합한지는 데이터 용량, 허용 중단 시간, 인프라 비용, 운영팀의 역량에 따라 달라져."
+            },
+            {
+              "type": "h3",
+              "text": "Spring Boot의 DB 연결은 어떻게 될까?"
+            },
+            {
+              "type": "p",
+              "text": "Spring Boot에서는 일반적으로 다음과 같은 방식으로 데이터베이스 연결 정보를 설정해."
+            },
+            {
+              "type": "code",
+              "text": "spring.datasource.url=jdbc:postgresql://old-db:5432/service\nspring.datasource.username=app_user\nspring.datasource.password=${DB_PASSWORD}"
+            },
+            {
+              "type": "p",
+              "text": "신규 데이터베이스로 이전한다면 연결 대상도 변경해야 해."
+            },
+            {
+              "type": "code",
+              "text": "spring.datasource.url=jdbc:postgresql://new-db:5432/service"
+            },
+            {
+              "type": "p",
+              "text": "하지만 운영 서버에서는 HikariCP 같은 커넥션 풀을 통해 이미 생성된 데이터베이스 연결을 재사용하고 있어."
+            },
+            {
+              "type": "p",
+              "text": "따라서 연결 주소를 변경한다고 해서 기존 커넥션이 자동으로 모두 신규 DB에 연결되는 것은 아니야."
+            },
+            {
+              "type": "migrationSplit"
+            },
+            {
+              "type": "p",
+              "text": "이렇게 기존 DB와 신규 DB에 각각 쓰기 요청이 발생한다면 데이터의 일관성이 깨질 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "특히 여러 애플리케이션 서버를 운영하고 있다면 데이터베이스 전환은 단순한 설정 파일 변경 이상의 문제야."
+            },
+            {
+              "type": "h3",
+              "text": "확인된 사실과 기술적 추론 구분"
+            },
+            {
+              "type": "table",
+              "headers": [
+                "확인된 사실",
+                "개발자로서 고려할 문제"
+              ],
+              "rows": [
+                [
+                  "PostgreSQL 14 공식 지원 종료",
+                  "장기적인 보안 및 유지보수 위험"
+                ],
+                [
+                  "여러 버전의 보안 취약점 수정",
+                  "업데이트 적용 및 검증 정책"
+                ],
+                [
+                  "PostgreSQL 19 정식 출시",
+                  "이전 대상 버전의 선택"
+                ],
+                [
+                  "메이저 버전 이전 기술 존재",
+                  "서비스 중단 시간과 데이터 정합성"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "실제로 PostgreSQL 14 지원 종료 때문에 특정 기업에서 데이터 유실이나 서비스 장애가 발생했다는 사실을 확인한 것은 아니야. 아래 문제는 해당 사건을 바탕으로 구성한 시스템 설계 훈련이야."
+            }
+          ]
+        },
+        {
+          "title": "4. 나라면 어떻게 해결할까?",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "가상 시나리오 — AI 여행 예약 플랫폼의 데이터베이스 이전"
+            },
+            {
+              "type": "p",
+              "text": "네가 AI 기반 여행 예약 플랫폼의 백엔드 개발자로 근무하고 있다고 가정해 보자."
+            },
+            {
+              "type": "p",
+              "text": "회사는 PostgreSQL 14를 사용하고 있지만 공식 지원이 종료되면서 PostgreSQL 18로 이전하기로 결정했어."
+            },
+            {
+              "type": "migrationArch"
+            },
+            {
+              "type": "h3",
+              "text": "서비스 운영 조건"
+            },
+            {
+              "type": "p",
+              "text": "아래 수치와 아키텍처는 모두 가상의 설정이야."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "항목",
+                "조건"
+              ],
+              "rows": [
+                [
+                  "전체 회원",
+                  "200만 명"
+                ],
+                [
+                  "데이터베이스 용량",
+                  "500GB"
+                ],
+                [
+                  "초당 읽기 요청",
+                  "3,000건"
+                ],
+                [
+                  "초당 데이터 변경",
+                  "500건"
+                ],
+                [
+                  "Spring Boot 서버",
+                  "6대"
+                ],
+                [
+                  "FastAPI 서버",
+                  "4대"
+                ],
+                [
+                  "벡터 검색",
+                  "pgvector 사용"
+                ],
+                [
+                  "허용 쓰기 중단 시간",
+                  "최대 30초"
+                ],
+                [
+                  "예약 및 결제 데이터 손실",
+                  "허용하지 않음"
+                ],
+                [
+                  "신규 DB 추가 운영 기간",
+                  "최대 7일"
+                ]
+              ]
+            },
+            {
+              "type": "h3",
+              "text": "Q1. 어떤 마이그레이션 방식을 선택할 것인가?"
+            },
+            {
+              "type": "p",
+              "text": "현재 데이터베이스에는 500GB의 데이터가 저장되어 있어."
+            },
+            {
+              "type": "p",
+              "text": "신규 데이터베이스로 데이터를 이전할 때 서비스의 쓰기 요청을 최대 30초까지만 중단할 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "아래 계산기를 이용해서 데이터 복사에 필요한 시간을 확인해 봐."
+            },
+            {
+              "type": "sim",
+              "kind": "migrationCopy"
+            },
+            {
+              "type": "p",
+              "text": "1GB = 1,000MB 기준. 인덱스 생성, 복원, 검증, 네트워크 변동 및 복제 부하는 제외한 계산이야."
+            },
+            {
+              "type": "p",
+              "text": "너라면 `pg_dump`, `pg_upgrade`, Logical Replication 중 어떤 방식을 선택할 거야?"
+            },
+            {
+              "type": "p",
+              "text": "데이터를 복사하는 동안 기존 DB에서 새로운 예약과 결제가 계속 발생한다면 그 변경 사항은 어떻게 관리할지도 설명해 봐."
+            },
+            {
+              "type": "h3",
+              "text": "Q2. 신규 데이터베이스로 전환하는 순간의 동시성 문제"
+            },
+            {
+              "type": "p",
+              "text": "데이터 이전이 거의 완료되었고 신규 DB로 전환하려는 상황이야."
+            },
+            {
+              "type": "h3",
+              "text": "가상의 마이그레이션 모니터링 화면"
+            },
+            {
+              "type": "stats",
+              "items": [
+                [
+                  "초기 데이터 복사",
+                  "100%"
+                ],
+                [
+                  "복제 지연",
+                  "2초"
+                ],
+                [
+                  "진행 중인 트랜잭션",
+                  "85건"
+                ],
+                [
+                  "초당 신규 변경",
+                  "500건"
+                ]
+              ]
+            },
+            {
+              "type": "statuslist",
+              "items": [
+                [
+                  "기존 DB 쓰기",
+                  "",
+                  "활성화"
+                ],
+                [
+                  "신규 DB 애플리케이션 쓰기",
+                  "",
+                  "비활성화"
+                ],
+                [
+                  "기존 DB 커넥션 풀",
+                  "300개 연결",
+                  ""
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "현재 상태에서 애플리케이션 서버의 DB 연결 주소를 즉시 변경하면 어떤 문제가 발생할까?"
+            },
+            {
+              "type": "p",
+              "text": "다음 작업들의 실행 순서를 직접 설계해 봐."
+            },
+            {
+              "type": "migrationOrder",
+              "items": [
+                "애플리케이션 DB 연결 전환",
+                "신규 DB의 데이터 검증",
+                "신규 DB 쓰기 요청 활성화",
+                "기존 DB에서 진행 중인 트랜잭션 처리",
+                "기존 DB의 신규 쓰기 요청 제한",
+                "복제 지연 및 최종 변경 반영 확인"
+              ]
+            },
+            {
+              "type": "p",
+              "text": "특히 진행 중인 트랜잭션과 HikariCP에 남아 있는 기존 연결을 어떻게 처리할지 생각해 봐."
+            },
+            {
+              "type": "h3",
+              "text": "Q3. 마이그레이션 이후 장애가 발생한다면?"
+            },
+            {
+              "type": "p",
+              "text": "신규 데이터베이스로 전환하는 데 성공했지만 10분 후 다음과 같은 문제가 발생했어."
+            },
+            {
+              "type": "migrationPerf",
+              "items": [
+                [
+                  "회원 조회",
+                  80,
+                  85
+                ],
+                [
+                  "예약 조회",
+                  120,
+                  180
+                ],
+                [
+                  "결제 처리",
+                  200,
+                  230
+                ],
+                [
+                  "RAG 벡터 검색",
+                  150,
+                  2400
+                ]
+              ]
+            },
+            {
+              "type": "stats",
+              "items": [
+                [
+                  "전환 이후 신규 예약",
+                  "1,200건"
+                ],
+                [
+                  "전환 이후 신규 결제",
+                  "850건"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "p95란 전체 요청 중 95%가 해당 시간 이내에 처리되었다는 의미야."
+            },
+            {
+              "type": "p",
+              "text": "현재 RAG 벡터 검색 API의 p95 응답 시간이 150ms에서 2,400ms로 16배 증가했어."
+            },
+            {
+              "type": "p",
+              "text": "개발팀에서는 기존 PostgreSQL 14로 즉시 돌아가자는 의견이 나왔어."
+            },
+            {
+              "type": "p",
+              "text": "하지만 신규 DB에서 이미 1,200건의 예약과 850건의 결제가 발생했으며, 신규 DB에서 기존 DB로의 역방향 복제는 구성하지 않았어."
+            },
+            {
+              "type": "p",
+              "text": "너라면 어떻게 판단할 거야?"
+            },
+            {
+              "type": "p",
+              "text": "기존 DB로 돌아가는 경우 신규 데이터를 어떻게 처리할지, 신규 DB를 유지하는 경우 성능 문제의 원인을 어떻게 찾을지, 서비스 전체를 중단하지 않고 일부 기능만 제한하는 것이 가능한지도 고민해 봐."
+            },
+            {
+              "type": "p",
+              "text": "특히 Spring의 `@Transactional`을 이용한 트랜잭션 롤백과 운영 데이터베이스의 마이그레이션 롤백이 어떻게 다른지 생각해 보면 좋아."
+            },
+            {
+              "type": "notes",
+              "heading": "문제 해결 노트 (웹사이트 학습 기능)",
+              "intro": "Q1~Q3의 설계와 판단 근거를 작성해 봐.",
+              "labels": [
+                "Q1. 마이그레이션 방식 선택",
+                "Q2. 데이터베이스 전환과 동시성",
+                "Q3. 전환 이후 장애와 롤백"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "5. 출처 및 추가 학습 자료",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "실제 사건 관련 자료"
+            },
+            {
+              "type": "linktable",
+              "headers": [
+                "출처",
+                "발행일 및 내용"
+              ],
+              "rows": [
+                [
+                  "PostgreSQL 공식 보안 업데이트 발표",
+                  "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+                  "2026.11.12 · PostgreSQL 14 지원 종료 및 취약점 수정"
+                ],
+                [
+                  "PostgreSQL 공식 지원 종료 사전 공지",
+                  "https://www.postgresql.org/about/news/postgresql-184-1710-1614-1518-and-1423-released-3297/",
+                  "2026.05.14 · 지원 종료 예정일 안내"
+                ],
+                [
+                  "PostgreSQL 공식 뉴스 아카이브",
+                  "https://www.postgresql.org/about/newsarchive/-/20261014/",
+                  "2026.11.19 정식 출시 안내 확인"
+                ],
+                [
+                  "PostgreSQL Security Information",
+                  "https://www.postgresql.org/support/security/",
+                  "공식 보안 업데이트 정책"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "5월 자료는 최근 3개월 범위를 벗어나지만 사건의 배경을 확인하기 위한 자료로만 사용했어. 이번 학습의 기준 사건은 11월 12일 실제 지원 종료야."
+            },
+            {
+              "type": "p",
+              "text": "이번에는 독립적인 언론 기사보다 PostgreSQL 개발팀의 공식 발표를 중심으로 사실을 검증했어. 별도의 신뢰도 높은 언론 보도는 확보하지 못했으며, 특정 기업의 실제 마이그레이션 피해 사례까지 확인한 것은 아니야."
+            },
+            {
+              "type": "h3",
+              "text": "CS 공식 기술 문서"
+            },
+            {
+              "type": "linktable",
+              "headers": [
+                "자료",
+                "학습 내용"
+              ],
+              "rows": [
+                [
+                  "PostgreSQL — Write-Ahead Logging",
+                  "https://www.postgresql.org/docs/current/wal-intro.html",
+                  "WAL 및 장애 복구 원리"
+                ],
+                [
+                  "PostgreSQL — Logical Replication",
+                  "https://www.postgresql.org/docs/current/logical-replication.html",
+                  "논리적 복제 구조"
+                ],
+                [
+                  "PostgreSQL — Replication Restrictions",
+                  "https://www.postgresql.org/docs/current/logical-replication-restrictions.html",
+                  "논리적 복제의 한계"
+                ],
+                [
+                  "PostgreSQL — Upgrading a Cluster",
+                  "https://www.postgresql.org/docs/current/upgrading.html",
+                  "메이저 버전 업그레이드"
+                ],
+                [
+                  "PostgreSQL — pg_upgrade",
+                  "https://www.postgresql.org/docs/current/pgupgrade.html",
+                  "DB 클러스터 이전 도구"
+                ],
+                [
+                  "PostgreSQL — Versioning Policy",
+                  "https://www.postgresql.org/support/versioning/",
+                  "버전 관리 및 지원 정책"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "6. 오늘의 CS 복습 체크리스트",
+          "blocks": [
+            {
+              "type": "checklist",
+              "heading": "오늘의 학습 달성도",
+              "items": [
+                "Minor Upgrade와 Major Upgrade의 차이를 설명할 수 있다.",
+                "WAL이 데이터베이스의 지속성을 보장하는 원리를 이해했다.",
+                "물리적 복제와 논리적 복제의 차이를 이해했다.",
+                "Replication Lag가 데이터 정합성에 미치는 영향을 설명할 수 있다.",
+                "RPO와 RTO의 차이를 설명할 수 있다.",
+                "트랜잭션 롤백과 데이터베이스 이전 롤백의 차이를 이해했다."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "오늘의 핵심 사고 주제",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**데이터베이스를 이전하는 것보다 어려운 문제는 데이터가 계속 변경되는 상황에서 데이터베이스를 이전하는 것이다.**"
+            },
+            {
+              "type": "p",
+              "text": "지금까지 Spring에서 공부한 트랜잭션은 주로 하나의 데이터베이스 안에서 데이터의 무결성을 유지하는 문제였어."
+            },
+            {
+              "type": "p",
+              "text": "오늘은 그 범위를 확장해서 서로 다른 두 데이터베이스와 여러 애플리케이션 서버 사이에서 데이터의 정합성을 어떻게 유지할 것인지 고민하는 문제야."
+            },
+            {
+              "type": "p",
+              "text": "특히 오늘은 **Q3를 집중적으로 고민해 보는 것을 추천해.** 장애가 발생하면 이전 버전으로 돌아간다는 단순한 대응이 데이터베이스에서는 왜 위험할 수 있는지 이해한다면, 백엔드 시스템 운영에 대한 시야를 넓힐 수 있을 거야."
+            }
+          ]
+        }
+      ]
+    }
   }
 ]</script><script>
 const data=JSON.parse(document.getElementById('data').textContent),$=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -6911,7 +7879,7 @@ function renderOriginalBlock(b,x){
  case 'formula':return '<div class="original-formula">'+E(b.text)+'</div>';
  case 'timeline':return '<ol class="orig-timeline">'+b.items.map(i=>'<li><small>'+E(i[0])+'</small><strong>'+E(i[1])+'</strong><p>'+E(i[2])+'</p></li>').join('')+'</ol>';
  case 'quote':return '<blockquote class="original-callout">'+F(b.text)+'</blockquote>';
- case 'sim':if(b.kind==='checkpoint')return checkpointHtml();if(b.kind==='duplicatePayment')return duplicatePayHtml();if(b.kind==='workerCapacity')return workerCapacityHtml();if(b.kind==='semverRange')return semverRangeHtml();if(b.kind==='leaderElection')return leaderElectionHtml();if(b.kind==='replicationLag')return lagSimHtml();if(b.kind==='promptCache')return promptCacheHtml();if(b.kind==='poolDrain')return poolSimHtml();if(b.kind==='agentCalls')return agentSimHtml();return b.kind==='threads'?'<div class="simbox"><h3>스레드 풀 부하 시뮬레이션</h3><p class="simcaption">슬라이더를 움직이면서 외부 서버의 응답 지연이 미치는 영향을 확인해 봐.</p><label for="simRps">초당 요청 수 <strong id="simRpsValue">500 RPS</strong></label><input id="simRps" type="range" min="50" max="1000" step="10" value="500"><label for="simMs">요청당 스레드 점유 시간 <strong id="simMsValue">700ms</strong></label><input id="simMs" type="range" min="10" max="5000" step="10" value="700"><label for="simPool">최대 스레드 수 <select id="simPool"><option>100</option><option>200</option><option selected>500</option></select></label><div class="original-stats"><div class="original-stat"><small>필요한 동시 처리 스레드</small><strong id="simNeed">350개</strong></div><div class="original-stat"><small>최대 이론적 처리량</small><strong id="simCap">714 RPS</strong></div></div><label>스레드 수요 / 최대 용량 <strong id="simRatio">70%</strong></label><div class="simbar"><div id="simFill" style="width:70%"></div></div><div id="simStatus" class="simstatus" aria-live="polite">이론상 현재 요청량 처리 가능</div></div>':'';
+ case 'sim':if(b.kind==='migrationLag')return migrationLagHtml();if(b.kind==='migrationCopy')return migrationCopyHtml();if(b.kind==='checkpoint')return checkpointHtml();if(b.kind==='duplicatePayment')return duplicatePayHtml();if(b.kind==='workerCapacity')return workerCapacityHtml();if(b.kind==='semverRange')return semverRangeHtml();if(b.kind==='leaderElection')return leaderElectionHtml();if(b.kind==='replicationLag')return lagSimHtml();if(b.kind==='promptCache')return promptCacheHtml();if(b.kind==='poolDrain')return poolSimHtml();if(b.kind==='agentCalls')return agentSimHtml();return b.kind==='threads'?'<div class="simbox"><h3>스레드 풀 부하 시뮬레이션</h3><p class="simcaption">슬라이더를 움직이면서 외부 서버의 응답 지연이 미치는 영향을 확인해 봐.</p><label for="simRps">초당 요청 수 <strong id="simRpsValue">500 RPS</strong></label><input id="simRps" type="range" min="50" max="1000" step="10" value="500"><label for="simMs">요청당 스레드 점유 시간 <strong id="simMsValue">700ms</strong></label><input id="simMs" type="range" min="10" max="5000" step="10" value="700"><label for="simPool">최대 스레드 수 <select id="simPool"><option>100</option><option>200</option><option selected>500</option></select></label><div class="original-stats"><div class="original-stat"><small>필요한 동시 처리 스레드</small><strong id="simNeed">350개</strong></div><div class="original-stat"><small>최대 이론적 처리량</small><strong id="simCap">714 RPS</strong></div></div><label>스레드 수요 / 최대 용량 <strong id="simRatio">70%</strong></label><div class="simbar"><div id="simFill" style="width:70%"></div></div><div id="simStatus" class="simstatus" aria-live="polite">이론상 현재 요청량 처리 가능</div></div>':'';
 
  case 'pooldiagram':return '<div class="flowpanel"><h3>'+E(b.label)+'</h3><div class="flowsteps"><div class="flowstep">애플리케이션<br>Connection 요청</div><span class="flowarrow">→</span><div class="flowstep poolcells"><span>사용 중</span><div class="pooldots">'+Array.from({length:6},()=>'<i class="busy"></i>').join('')+'</div><span>사용 가능</span><div class="pooldots">'+Array.from({length:4},()=>'<i></i>').join('')+'</div></div><span class="flowarrow">→</span><div class="flowstep">Database</div></div></div>';
  case 'stateflow':return '<div class="flowpanel"><h3>'+E(b.label)+'</h3><div class="flowsteps"><div class="flowstep">PENDING</div><span class="flowarrow">→</span><div class="flowstep">RUNNING</div><span class="flowarrow">→</span><div class="flowstep">COMPLETED<br>FAILED<br>CANCELLED</div></div></div>';
@@ -6952,6 +7920,13 @@ function renderOriginalBlock(b,x){
  case 'cipermissions':return '<div class="simbox ci-policy" data-ci="'+x.id+'"><h3>'+E(b.heading)+'</h3><p>'+F(b.intro)+'</p>'+b.fields.map(i=>'<div class="policy-row"><div><strong>'+E(i[0])+'</strong><small>'+E(i[1])+'</small></div><select data-permission="'+E(i[0])+'" aria-label="'+E(i[0])+'"><option value="">선택</option><option>허용</option><option>제한적으로 허용</option><option>차단</option></select></div>').join('')+'<button class="primary" id="copyCiPolicy">권한 설계 평가 요청 복사</button><p class="simcaption">선택 내용은 현재 브라우저에만 저장됩니다. 복사한 요청을 ChatGPT에 붙여넣어 평가받을 수 있어요.</p><div class="status" id="ciPolicyStatus" aria-live="polite"></div></div>';
 
  case 'agentbookingarch':return '<div class="flowpanel"><h3>사고력 훈련을 위해 구성한 가상의 서비스 아키텍처 (웹용 재현)</h3><div class="architecture"><div class="flowstep">사용자 / Vue</div><div class="flowarrow">↓</div><div class="privacy-grid"><div class="flowstep">Spring Boot × 3<br>회원 · 예약 · 작업 상태</div><div class="flowstep">MySQL<br>비즈니스 데이터</div></div><div class="flowarrow">↓ 작업 등록</div><div class="flowstep">Message Queue</div><div class="flowarrow">↓</div><div class="privacy-grid"><div class="flowstep">FastAPI / LangGraph<br>Agent Worker × 5</div><div class="flowstep">Checkpoint Store<br>Agent 실행 상태</div></div><div class="flowarrow">↓</div><div class="privacy-grid"><div class="flowstep">예약 / 결제 API</div><div class="flowstep">브라우저 자동화</div></div></div></div>';
+
+ case 'versionend':return '<div class="flowpanel"><h3>PostgreSQL 14</h3><div class="large-metric">공식 지원 종료</div><p class="simcaption">14.25가 PostgreSQL 14의 마지막 공식 릴리스</p></div>';
+ case 'rporto':return '<div class="privacy-grid"><div class="flowpanel"><div class="large-metric">RPO</div><h3>Recovery Point Objective</h3><strong>복구 시점 목표</strong><p>허용할 수 있는 데이터 손실의 시간 범위</p></div><div class="flowpanel"><div class="large-metric">RTO</div><h3>Recovery Time Objective</h3><strong>복구 시간 목표</strong><p>서비스를 복구하기까지 허용되는 시간</p></div></div><div class="flowpanel"><h3>목표가 RPO 5분, RTO 15분인 경우의 개념적 예시</h3><svg viewBox="0 0 320 106" role="img" aria-label="복구 가능한 시점에서 장애까지 5분, 장애에서 서비스 복구까지 15분"><path d="M25 54 H295" stroke="var(--line)" stroke-width="3"/><path d="M25 54 H92.5" stroke="var(--muted)" stroke-width="7"/><path d="M92.5 54 H295" stroke="var(--accent)" stroke-width="7"/><g fill="currentColor" font-size="10"><text x="25" y="27">RPO 5분</text><text x="175" y="27">RTO 15분</text><text x="25" y="77">복구 가능 시점</text><text x="92.5" y="94" text-anchor="middle">장애</text><text x="295" y="77" text-anchor="end">복구 완료</text></g><g fill="var(--surface)" stroke="var(--accent)" stroke-width="2"><circle cx="25" cy="54" r="4"/><circle cx="92.5" cy="54" r="4"/><circle cx="295" cy="54" r="4"/></g></svg><p class="simcaption">실제 복구 결과가 아니라 목표를 나타낸 개념도야.</p></div>';
+ case 'migrationSplit':return '<div class="flowpanel"><h3>일부 애플리케이션 서버만 신규 DB로 전환됐을 때 발생할 수 있는 가상의 문제 상황</h3><div class="privacy-grid"><div class="flowstep">기존 연결을 유지하는 서버</div><div class="flowstep">신규 연결로 바뀐 서버</div><div class="flowarrow">↓ 쓰기</div><div class="flowarrow">↓ 쓰기</div><div class="flowstep">기존 DB</div><div class="flowstep">신규 DB</div></div><p class="simcaption">두 DB에 각각 쓰기가 발생하면 상태가 달라질 수 있어.</p></div>';
+ case 'migrationArch':return '<div class="flowpanel"><h3>AI 여행 예약 플랫폼의 가상 아키텍처 (설명용 재현)</h3><div class="architecture"><div class="flowstep">사용자 / Vue</div><div class="flowarrow">↓</div><div class="privacy-grid"><div class="flowstep">Spring Boot × 6<br>회원 · 예약 · 결제</div><div class="flowstep">FastAPI × 4<br>AI Agent · RAG</div></div><div class="flowarrow">↓ 기존 연결</div><div class="flowstep">PostgreSQL 14 · pgvector<br>500GB</div><div class="flowarrow">↓ 이전 / 동기화 방식 설계</div><div class="flowstep">PostgreSQL 18 · 신규 DB</div></div></div>';
+ case 'migrationOrder':return '<div class="simbox migration-order" data-order="'+x.id+'"><h3>DB 전환 작업 순서 설계</h3><p>위아래 화살표를 이용해서 작업 순서를 변경해 봐. 추가하거나 수정해야 할 작업이 있다면 함께 고민해 봐.</p><div id="migrationOrderRows"></div><div class="sim-actions"><button class="primary" id="copyMigrationOrder">내 전환 순서 평가 요청 복사</button><button class="secondary" id="resetMigrationOrder">초기화</button></div><p class="simcaption">순서는 현재 브라우저에 저장돼. 평가 요청을 복사해 ChatGPT에 붙여넣어 피드백을 받을 수 있어.</p><div id="migrationOrderStatus" class="status" aria-live="polite"></div><script type="application/json" class="order-values">'+JSON.stringify(b.items).replace(/</g,'\\u003c')+'</script></div>';
+ case 'migrationPerf':return '<div class="simbox"><h3>DB 이전 전후 성능 비교</h3><p class="simcaption">API 응답 시간 p95 (가상 측정값)</p>'+b.items.map(i=>'<div class="migration-perf-row"><strong>'+E(i[0])+'</strong><div class="metriclabel"><span>이전</span><strong>'+i[1].toLocaleString('ko-KR')+'ms</strong></div><div class="simbar"><div class="loadbar" style="width:'+(100*i[1]/2400)+'%"></div></div><div class="metriclabel"><span>이후</span><strong>'+i[2].toLocaleString('ko-KR')+'ms</strong></div><div class="simbar"><div style="width:'+(100*i[2]/2400)+'%"></div></div></div>').join('')+'</div>';
  case 'notes':return '<div class="simbox"><h3 class="noteheading">'+E(b.heading)+'</h3><p>'+F(b.intro)+'</p>'+b.labels.map((q,i)=>{const j=b.indices?.[i]??i;return '<div class="question"><label for="q'+j+'">'+E(q)+'</label><textarea id="q'+j+'" data-q="'+j+'" placeholder="동작 원리와 판단 근거를 적어보세요.">'+E(notes[x.id]?.[j]||'')+'</textarea></div>'}).join('')+'<p class="meta">답안은 현재 브라우저에만 자동 저장됩니다. LLM 연동 전에는 답안을 복사하여 ChatGPT에 붙여넣으면 피드백을 받을 수 있어요.</p><button class="primary" id="copyNotes">내 해결 방안 및 피드백 요청 복사</button><div class="status" id="status" aria-live="polite"></div></div>';
  default:return '';
  }
@@ -6986,7 +7961,13 @@ function duplicatePayHtml(){return '<div class="simbox duplicate-pay"><h3>중복
 function wireDuplicatePay(){if(!$('.duplicate-pay'))return;let count=0;const money=n=>n.toLocaleString('ko-KR')+'원';function draw(){let plain=Math.min(10,count),idem=Math.min(1,count);$('#payPlain').textContent=money(500000-50000*plain);$('#payIdem').textContent=money(500000-50000*idem);$('#payPlainCount').textContent='결제 횟수 '+plain+'회';$('#payIdemCount').textContent='결제 횟수 '+idem+'회';$('#paySend').textContent='동일한 결제 요청 전송 ('+count+'회)';$('#payMessage').textContent=count>10?'중복 방지 없는 계좌는 잔액 부족으로 추가 차감을 거부한다고 가정했어.':'실제 결제 없이 숫자만 변화하는 학습용 모델이야.'}$('#paySend').onclick=()=>{count++;draw()};$('#payReset').onclick=()=>{count=0;draw()};draw()}
 function workerCapacityHtml(){return '<div class="simbox worker-capacity"><h3>Agent 작업 처리량 시뮬레이션</h3><label for="wcWorkers">Worker 수 <strong id="wcWorkersVal">5대</strong></label><input id="wcWorkers" type="range" min="1" max="50" step="1" value="5"><label for="wcTime">평균 작업 처리 시간 <strong id="wcTimeVal">90초</strong></label><input id="wcTime" type="range" min="10" max="300" step="5" value="90"><label for="wcArrival">분당 신규 예약 요청 <strong id="wcArrivalVal">10건</strong></label><input id="wcArrival" type="range" min="0" max="100" step="1" value="10"><div class="costcomparison"><div class="metriclabel"><span>분당 신규 요청</span><strong id="wcIn">10건</strong></div><div class="simbar"><div class="loadbar" id="wcInBar"></div></div><div class="metriclabel"><span>분당 이론적 처리량</span><strong id="wcOut">3.3건</strong></div><div class="simbar"><div id="wcOutBar"></div></div></div><div class="original-stats"><div class="original-stat"><small>Worker 요구 부하율</small><strong id="wcLoad">300%</strong></div><div class="original-stat"><small>30분간 예상 미처리 작업 증가</small><strong id="wcBacklog">200건</strong></div></div><p id="wcStatus" class="simstatus" aria-live="polite"></p></div>'}
 function wireWorkerCapacity(){if(!$('.worker-capacity'))return;const w=$('#wcWorkers'),t=$('#wcTime'),a=$('#wcArrival');function calc(){const workers=+w.value,seconds=+t.value,arrival=+a.value,cap=60*workers/seconds,load=100*arrival/cap,backlog=Math.round(30*Math.max(0,arrival-cap)),max=Math.max(arrival,cap,1);$('#wcWorkersVal').textContent=workers+'대';$('#wcTimeVal').textContent=seconds+'초';$('#wcArrivalVal').textContent=arrival+'건';$('#wcIn').textContent=arrival+'건';$('#wcOut').textContent=cap.toFixed(1)+'건';$('#wcLoad').textContent=Math.round(load)+'%';$('#wcBacklog').textContent=backlog.toLocaleString('ko-KR')+'건';$('#wcInBar').style.width=(100*arrival/max)+'%';$('#wcOutBar').style.width=(100*cap/max)+'%';$('#wcStatus').textContent=arrival>cap?'신규 요청이 처리량보다 많아 대기 작업이 계속 증가하는 상태야.':arrival===cap?'신규 요청량과 이론적 처리량이 같아. 실제 변동에 대비할 여유 용량은 없어.':'이론상 처리량이 신규 요청량보다 많아.'}w.oninput=t.oninput=a.oninput=calc;calc()}
-function wireOriginalSim(){wireAgentSim();wirePoolSim();wireStudyCheck();wireStoragePolicy();wirePromptCache();wireLeaderElection();wireLagSim();wireSemverRange();wireCiPolicy();wireCheckpoint();wireDuplicatePay();wireWorkerCapacity();const r=$('#simRps'),m=$('#simMs'),p=$('#simPool');if(!r||!m||!p)return;function calc(){let rate=+r.value,ms=+m.value,pool=+p.value,need=rate*ms/1000,cap=pool*1000/ms,ratio=100*need/pool;$('#simRpsValue').textContent=rate+' RPS';$('#simMsValue').textContent=ms+'ms';$('#simNeed').textContent=Math.round(need)+'개';$('#simCap').textContent=Math.floor(cap)+' RPS';$('#simRatio').textContent=Math.round(ratio)+'%';$('#simFill').style.width=Math.min(100,ratio)+'%';$('#simFill').style.background=ratio>100?'#b45309':'var(--accent)';$('#simStatus').textContent=ratio>100?'이론상 최대 용량 초과: 대기 또는 실패 가능':ratio===100?'이론상 최대 용량 도달':'이론상 현재 요청량 처리 가능'}r.oninput=m.oninput=p.onchange=calc;calc()}
+
+function migrationLagHtml(){return '<div class="simbox migration-lag"><h3>복제 지연 시뮬레이션</h3><label for="mlRate">초당 변경 건수 <strong id="mlRateVal">500건</strong></label><input id="mlRate" type="range" min="0" max="2000" step="50" value="500"><label for="mlLag">복제 지연 시간 <strong id="mlLagVal">3초</strong></label><input id="mlLag" type="range" min="0" max="30" step="1" value="3"><div class="metriclabel"><span>Primary DB의 최근 30초간 변경 건수</span><strong id="mlPrimary">15,000건</strong></div><div class="simbar"><div class="loadbar" style="width:100%"></div></div><div class="metriclabel"><span>Replica DB 반영 건수</span><strong id="mlReplica">13,500건</strong></div><div class="simbar"><div id="mlReplicaBar" style="width:90%"></div></div><div class="original-stats"><div class="original-stat"><small>복제 완료</small><strong id="mlDone">13,500건</strong></div><div class="original-stat"><small>아직 반영되지 않은 변경</small><strong id="mlPending">1,500건</strong></div></div></div>'}
+function wireMigrationLag(){if(!$('.migration-lag'))return;const r=$('#mlRate'),l=$('#mlLag'),fmt=n=>n.toLocaleString('ko-KR')+'건';function calc(){let rate=+r.value,lag=+l.value,total=rate*30,pending=rate*lag,done=total-pending;$('#mlRateVal').textContent=fmt(rate);$('#mlLagVal').textContent=lag+'초';$('#mlPrimary').textContent=fmt(total);$('#mlReplica').textContent=$('#mlDone').textContent=fmt(done);$('#mlPending').textContent=fmt(pending);$('#mlReplicaBar').style.width=(total?100*done/total:0)+'%'}r.oninput=l.oninput=calc;calc()}
+function migrationCopyHtml(){return '<div class="simbox migration-copy"><h3>데이터베이스 이전 시간 계산기</h3><label for="mcSize">데이터 용량 <strong id="mcSizeVal">500 GB</strong></label><input id="mcSize" type="range" min="10" max="2000" step="10" value="500"><label for="mcSpeed">유효 데이터 복사 속도 <strong id="mcSpeedVal">100 MB/s</strong></label><input id="mcSpeed" type="range" min="10" max="1000" step="10" value="100"><div class="original-stat"><small>이론적 데이터 복사 시간</small><strong id="mcTime">1시간 23분 20초</strong></div><div class="original-stats"><div class="original-stat"><small>허용 쓰기 중단 시간</small><strong>30초</strong></div><div class="original-stat"><small>복사 중 발생 가능한 변경</small><strong id="mcChanges">2,500,000건</strong></div></div><p class="simcaption">초당 500건 변경을 가정한 단순 모델이야.</p></div>'}
+function wireMigrationCopy(){if(!$('.migration-copy'))return;const s=$('#mcSize'),v=$('#mcSpeed');function calc(){let size=+s.value,speed=+v.value,sec=size*1000/speed,t=Math.ceil(sec),hh=Math.floor(t/3600),mm=Math.floor(t%3600/60),ss=t%60;$('#mcSizeVal').textContent=size.toLocaleString('ko-KR')+' GB';$('#mcSpeedVal').textContent=speed.toLocaleString('ko-KR')+' MB/s';$('#mcTime').textContent=(hh?hh+'시간 ':'')+(mm?mm+'분 ':'')+ss+'초';$('#mcChanges').textContent=Math.round(sec*500).toLocaleString('ko-KR')+'건'}s.oninput=v.oninput=calc;calc()}
+function wireMigrationOrder(){const root=$('.migration-order');if(!root)return;const initial=JSON.parse(root.querySelector('.order-values').textContent),key='dbi-migration-order-'+root.dataset.order,stored=load(key,[]);let order=Array.isArray(stored)&&stored.length===initial.length&&new Set(stored).size===initial.length&&stored.every(v=>initial.includes(v))?[...stored]:[...initial];const rows=$('#migrationOrderRows');function draw(){rows.innerHTML=order.map((s,i)=>'<div class="migration-order-row"><span class="order-index">'+(i+1)+'</span><span class="order-text">'+esc(s)+'</span><div class="order-buttons"><button class="secondary" data-up="'+i+'" aria-label="'+esc(s)+' 위로 이동" '+(i===0?'disabled':'')+'>↑</button><button class="secondary" data-down="'+i+'" aria-label="'+esc(s)+' 아래로 이동" '+(i===order.length-1?'disabled':'')+'>↓</button></div></div>').join('');rows.querySelectorAll('[data-up]').forEach(btn=>btn.onclick=()=>move(+btn.dataset.up,-1));rows.querySelectorAll('[data-down]').forEach(btn=>btn.onclick=()=>move(+btn.dataset.down,1));save(key,order)}function move(i,d){let j=i+d;if(j<0||j>=order.length)return;[order[i],order[j]]=[order[j],order[i]];draw();rows.querySelector('[data-'+(d<0?'up':'down')+'="'+j+'"]')?.focus()}$('#resetMigrationOrder').onclick=()=>{order=[...initial];draw();$('#migrationOrderStatus').textContent='원래 순서로 초기화했어요.'};$('#copyMigrationOrder').onclick=()=>{const txt='데일리 백엔드 인사이트 #009 Q2의 데이터베이스 전환 순서야. 초기 복사 100%, 복제 지연 2초, 진행 중 트랜잭션 85건, 초당 변경 500건, 기존 DB 연결 300개, 기존 쓰기 활성화, 신규 쓰기 비활성화, 허용 중단 30초, 예약 및 결제 손실 허용하지 않음. 아래 순서의 장단점, 동시성 및 데이터 정합성 위험, 누락된 작업을 평가해 줘.\n\n'+order.map((s,i)=>(i+1)+'. '+s).join('\n');copy(txt,'전환 순서 평가 요청을 복사했어요.');$('#migrationOrderStatus').textContent='복사한 요청을 ChatGPT에 붙여넣어 주세요.'};draw()}
+function wireOriginalSim(){wireAgentSim();wirePoolSim();wireStudyCheck();wireStoragePolicy();wirePromptCache();wireLeaderElection();wireLagSim();wireSemverRange();wireCiPolicy();wireCheckpoint();wireDuplicatePay();wireWorkerCapacity();wireMigrationLag();wireMigrationCopy();wireMigrationOrder();const r=$('#simRps'),m=$('#simMs'),p=$('#simPool');if(!r||!m||!p)return;function calc(){let rate=+r.value,ms=+m.value,pool=+p.value,need=rate*ms/1000,cap=pool*1000/ms,ratio=100*need/pool;$('#simRpsValue').textContent=rate+' RPS';$('#simMsValue').textContent=ms+'ms';$('#simNeed').textContent=Math.round(need)+'개';$('#simCap').textContent=Math.floor(cap)+' RPS';$('#simRatio').textContent=Math.round(ratio)+'%';$('#simFill').style.width=Math.min(100,ratio)+'%';$('#simFill').style.background=ratio>100?'#b45309':'var(--accent)';$('#simStatus').textContent=ratio>100?'이론상 최대 용량 초과: 대기 또는 실패 가능':ratio===100?'이론상 최대 용량 도달':'이론상 현재 요청량 처리 가능'}r.oninput=m.oninput=p.onchange=calc;calc()}
 function renderArticle(id,scroll=true){let x=data.find(x=>x.id===id);if(!x){location.hash='';return}$('#listing').classList.add('hidden');$('#hero').classList.add('hidden');$('#detail').classList.remove('hidden');$('#detail').innerHTML=`<a class="back" href="#">← 전체 인사이트</a><div class="article-head"><span class="tag">${esc(x.category)}</span> <span class="num">#${String(x.id).padStart(3,'0')}</span><h1>${esc(x.original?.heading||x.title)}</h1><p class="lead">${esc(x.original?.subtitle||x.description)}</p>${x.original?'':`<div class="meta">학습일 ${x.date} · 15–20분 · 사건: ${esc(x.event)}</div>`}<div class="article-actions"><button class="smallbtn ${bookmarks.has(id)?'active':''}" id="detailStar">${bookmarks.has(id)?'★ 저장됨':'☆ 북마크'}</button><button class="smallbtn" id="share">링크 복사</button></div></div>${x.original?originalBody(x):`<nav class="sectionnav" aria-label="본문 목차">${["사건 이해","CS 배경지식","기술적 분석","실전 설계","출처"].map((s,i)=>`<button type="button" data-section="part-${i+1}">${String(i+1).padStart(2,"0")} · ${s}</button>`).join("")}</nav><section id="part-1"><h2>01 · 사건 이해: 배경부터 문제까지</h2>${prose(x.facts)}${flows(x)}</section><section id="part-2"><h2>02 · CS 배경지식</h2>${x.cs.map((c,i)=>`<div class="concept"><h3>${i+1}. ${esc(c.name)}</h3>${prose(c.body)}</div>`).join('')}</section><section id="part-3"><h2>03 · 백엔드 개발자의 시선</h2>${prose(x.analysis)}</section><section id="part-4"><h2>04 · 나라면 어떻게 해결할까?</h2>${prose(x.scenario)}${x.questions.map((q,i)=>`<div class="question"><label for="q${i}">Q${i+1}. ${esc(q)}</label><textarea id="q${i}" data-q="${i}" placeholder="설계 방식과 판단 근거를 적어보세요.">${esc(notes[id]?.[i]||'')}</textarea></div>`).join('')}<p class="meta">답안은 현재 브라우저에 자동 저장됩니다. 공유되거나 서버에 전송되지 않습니다.</p><div class="article-actions"><button class="primary" id="copyNotes">내 답안 복사</button></div><div class="status" id="status" aria-live="polite"></div></section><section id="part-5"><h2>05 · 원문 및 학습 자료</h2>${x.sources.map(s=>`<a class="source" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name)} ↗</a>`).join('')}</section>`}<div class="article-actions">${data.some(a=>a.id===id-1)?`<a class="back" href="#issue-${id-1}">← 이전 글</a>`:''}${data.some(a=>a.id===id+1)?`<a class="back" href="#issue-${id+1}">다음 글 →</a>`:''}</div>`;$('#detail').querySelectorAll('[data-section]').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.section)?.scrollIntoView({behavior:'smooth'}));$('#detailStar').onclick=()=>toggle(id);$('#share').onclick=()=>copy(location.href,'글 링크를 복사했어요. 공개 배포 주소에서 사용하면 다른 사람도 열 수 있어요.');$('#detail').querySelectorAll('textarea').forEach(t=>t.oninput=()=>{notes[id]??={};notes[id][t.dataset.q]=t.value;save('dbi-notes',notes)});if($('#copyNotes'))$('#copyNotes').onclick=()=>copy(`${x.title}\n\n`+x.questions.map((q,i)=>`Q${i+1}. ${q}\n${notes[id]?.[i]||''}`).join('\n\n'),'답안을 복사했어요.');wireOriginalSim();if(scroll)window.scrollTo(0,0)}
 async function copy(t,msg){try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();let ok=document.execCommand('copy');a.remove();if(!ok){prompt('직접 복사하세요.',t);return}}const s=$('#status');if(s)s.textContent=msg;else alert(msg)}
 function route(){let m=location.hash.match(/^#issue-(\d+)$/);if(m)renderArticle(+m[1]);else{$('#hero').classList.remove('hidden');$('#listing').classList.remove('hidden');$('#detail').classList.add('hidden');renderList();window.scrollTo(0,0)}}window.addEventListener('hashchange',route);document.body.classList.toggle('dark',load('dbi-dark',false));$('#theme').onclick=()=>{document.body.classList.toggle('dark');save('dbi-dark',document.body.classList.contains('dark'))};route();
