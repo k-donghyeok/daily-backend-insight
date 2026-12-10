@@ -1,12 +1,12 @@
 <!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="실제 기술 이슈에서 배우는 백엔드 CS와 시스템 설계. 매주 한 편, 20분의 개발자 사고 훈련."><title>Daily Backend Insight</title><style>
 :root{color-scheme:light;--bg:#f6f7f9;--surface:#fff;--ink:#182632;--muted:#617180;--line:#dce3e9;--accent:#116d60;--soft:#e5f3ee;--nav:#152c36;--shadow:0 8px 30px #18263208}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.75 system-ui,-apple-system,BlinkMacSystemFont,'Malgun Gothic',sans-serif;word-break:keep-all}body.dark{color-scheme:dark;--bg:#111b22;--surface:#1c2932;--ink:#edf2f6;--muted:#a9bac7;--line:#34454f;--accent:#7cddc2;--soft:#233e3b;--nav:#0e181e;--shadow:none}button,input,textarea{font:inherit}button,a,input,textarea{outline-offset:4px}button{cursor:pointer}a{color:var(--accent)}.wrap{max-width:1130px;margin:auto;padding:0 28px}.top{background:var(--nav);color:#fff}.top .wrap{display:flex;justify-content:space-between;align-items:center;min-height:68px;gap:12px}.brand{display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none;font-weight:750;letter-spacing:-.4px}.logo{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:#2e7569;color:#fff;font:700 18px monospace}.top button{background:transparent;color:#fff;border:1px solid #ffffff35;border-radius:8px;padding:6px 11px}.hero{background:var(--nav);color:#f5fbfb;padding:36px 0 56px}.hero .wrap{display:grid;grid-template-columns:1.7fr 1fr;gap:36px;align-items:end}.kicker{font-size:12px;letter-spacing:2px;font-weight:750;color:#9fddcd}.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.22;letter-spacing:-2px;margin:12px 0 16px}.hero p{color:#c6d6dc;margin:0;max-width:580px}.hero-meta{border-left:1px solid #ffffff30;padding-left:25px;display:flex;gap:26px;align-items:center}.hero-meta b{font-size:33px;line-height:1.2;display:block;color:#fff}.hero-meta small{color:#c6d6dc}.main{padding-top:30px;padding-bottom:45px}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:18px}.sectionhead h2{font-size:25px;letter-spacing:-.7px;margin:0}.sectionhead p{margin:0;color:var(--muted);font-size:13px}.search{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:17px}.search input{flex:1;min-width:200px;padding:12px 16px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:9px}.smallbtn,.pill{background:var(--surface);color:var(--muted);border:1px solid var(--line);border-radius:8px;padding:8px 13px}.pill{border-radius:24px;font-size:13px}.pill.active,.smallbtn.active{background:var(--soft);color:var(--accent);border-color:var(--accent);font-weight:700}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.tile{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:23px;min-height:252px;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}.tile:hover{transform:translateY(-3px);border-color:var(--accent)}.tiletop{display:flex;align-items:center;justify-content:space-between;gap:8px}.tag{font-size:12px;font-weight:700;color:var(--accent);background:var(--soft);border-radius:5px;padding:3px 8px;display:inline-block}.num{font:600 12px monospace;color:var(--muted)}.tile h3{margin:15px 0 7px;font-size:20px;letter-spacing:-.6px;line-height:1.45}.tile h3 a{text-decoration:none;color:var(--ink)}.tile h3 a:hover{color:var(--accent)}.tile p{margin:0 0 18px;color:var(--muted);font-size:14px}.tilebottom{margin-top:auto;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:12px;font-size:12px;color:var(--muted)}.star{border:none;background:none;color:var(--muted);font-size:22px;padding:0 4px}.star.saved{color:#c99842}.article{max-width:850px;margin:auto}.back{display:inline-block;margin-bottom:22px;text-decoration:none;font-weight:650}.article-head{border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:26px}.article h1{font-size:clamp(27px,4vw,42px);line-height:1.35;letter-spacing:-1.4px;margin:12px 0}.article .lead{font-size:18px;color:var(--muted)}.meta{font-size:13px;color:var(--muted)}.article section{background:var(--surface);border:1px solid var(--line);padding:25px 29px;border-radius:12px;margin:16px 0;box-shadow:var(--shadow)}.article h2{font-size:20px;margin:0 0 14px;letter-spacing:-.4px}.article h3{font-size:16px;margin:0 0 4px}.article p{margin:0 0 10px}.concept{padding:14px 0;border-bottom:1px solid var(--line)}.concept:last-child{border-bottom:0;padding-bottom:0}.concept p{margin:0}.question{border-top:1px solid var(--line);padding:18px 0 0;margin-top:18px}.question label{display:block;font-weight:650;margin-bottom:9px}.question textarea{width:100%;resize:vertical;min-height:100px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:11px}.article-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.primary{background:var(--accent);color:var(--surface);border:0;padding:10px 16px;border-radius:8px;font-weight:650}.foot{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:12px}.empty{padding:50px;text-align:center;color:var(--muted);grid-column:1/-1}.notice{font-size:12px;color:var(--muted);margin:20px 0}.source{display:block;margin:7px 0;overflow-wrap:anywhere}.status{min-height:22px;color:var(--accent);font-size:13px}.hidden{display:none!important}@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.hero .wrap{grid-template-columns:1fr;gap:24px}.hero-meta{border-left:0;padding-left:0}}@media(max-width:550px){.wrap{padding:0 17px}.grid{grid-template-columns:1fr}.hero{padding:25px 0 35px}.hero h1{letter-spacing:-1px}.tile{min-height:205px;padding:19px}.article section{padding:20px}.sectionhead{align-items:start;flex-direction:column;gap:3px}.brand{font-size:14px}.hero-meta b{font-size:27px}}
-.article{max-width:920px}.article section{padding:30px 34px}.article p{line-height:1.9;font-size:16px;margin:0 0 16px;overflow-wrap:anywhere}.article h2{font-size:23px;margin-bottom:22px}.article h3{font-size:18px;margin:14px 0 8px;line-height:1.5}.article .concept{padding:18px 0}.article .concept p{margin-bottom:12px}.article .concept p:last-child{margin-bottom:0}.sectionnav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}.sectionnav button{font-size:12px;background:var(--surface);color:var(--accent);border:1px solid var(--line);padding:7px 11px;border-radius:7px}.flowpanel{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:16px;margin:18px 0}.flowpanel h3{font-size:13px;margin:0 0 11px;color:var(--muted)}.flowsteps{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap}.flowstep{flex:1;min-width:110px;display:grid;place-items:center;text-align:center;padding:10px 8px;background:var(--surface);border:1px solid var(--line);border-radius:8px;font-size:13px;font-weight:650}.flowarrow{align-self:center;color:var(--accent);font-size:17px}.question label{font-size:16px;line-height:1.8}.article .meta{font-size:13px}.article section{scroll-margin-top:20px}@media(max-width:550px){.article section{padding:20px}.article p{font-size:15px}.flowsteps{flex-direction:column;gap:5px}.flowstep{min-height:42px}.flowarrow{transform:rotate(90deg)}}</style></head><body><header class="top"><div class="wrap"><a class="brand" href="#"><span class="logo">&gt;_</span> DAILY BACKEND INSIGHT</a><button id="theme" aria-label="화면 테마 변경">◐ 테마</button></div></header><div id="hero" class="hero"><div class="wrap"><div><div class="kicker">READ · THINK · BUILD</div><h1>기술 뉴스에서<br>개발자의 사고로.</h1><p>실제 사건을 이해하고, CS 개념을 연결하고, 나만의 시스템 설계를 고민하는 개발자를 위한 학습 아카이브. 매주 월요일 오전 8시 발행.</p></div><div class="hero-meta"><div><b id="total">9</b><small>인사이트</small></div><div><b>20</b><small>분 / 학습 목표</small></div><div><b>3</b><small>실전 질문 / 글</small></div></div></div></div><main class="wrap main" id="main"><div id="listing"><div class="sectionhead"><div><h2>인사이트 아카이브</h2><p>2026.11.25부터 · 최신순</p></div><p id="count" aria-live="polite"></p></div><div class="search"><input id="query" type="search" placeholder="이슈, 기술, CS 개념 검색..." aria-label="인사이트 검색"><button class="smallbtn" id="savedOnly">☆ 북마크</button></div><div id="filters" class="filters"></div><div id="cards" class="grid"></div><p class="notice">사건 배경부터 CS 동작 원리, 실제 설계 문제까지 함께 공부하세요. 사건 정보와 설명용 가상 사례를 구분하며 각 글에 참고 출처를 제공합니다.</p></div><div id="detail" class="article hidden"></div></main><footer class="foot"><div class="wrap">DAILY BACKEND INSIGHT · 실제 사례 기반 CS 학습 · 개인 노트와 북마크는 현재 브라우저에만 저장됩니다.</div><div class="wrap" style="font-size:12px;margin-top:8px">기존 9편은 2026.12.10 상세 개정되었습니다. 공식 자료의 검색 결과를 확인했으나 원문 전체를 재열람할 수 없는 경우 본문에 한계를 명시했습니다. 실전 문제는 가상 시나리오입니다.</div></footer><script id="data" type="application/json">[
+.article{max-width:920px}.article section{padding:30px 34px}.article p{line-height:1.9;font-size:16px;margin:0 0 16px;overflow-wrap:anywhere}.article h2{font-size:23px;margin-bottom:22px}.article h3{font-size:18px;margin:14px 0 8px;line-height:1.5}.article .concept{padding:18px 0}.article .concept p{margin-bottom:12px}.article .concept p:last-child{margin-bottom:0}.sectionnav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}.sectionnav button{font-size:12px;background:var(--surface);color:var(--accent);border:1px solid var(--line);padding:7px 11px;border-radius:7px}.flowpanel{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:16px;margin:18px 0}.flowpanel h3{font-size:13px;margin:0 0 11px;color:var(--muted)}.flowsteps{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap}.flowstep{flex:1;min-width:110px;display:grid;place-items:center;text-align:center;padding:10px 8px;background:var(--surface);border:1px solid var(--line);border-radius:8px;font-size:13px;font-weight:650}.flowarrow{align-self:center;color:var(--accent);font-size:17px}.question label{font-size:16px;line-height:1.8}.article .meta{font-size:13px}.article section{scroll-margin-top:20px}@media(max-width:550px){.article section{padding:20px}.article p{font-size:15px}.flowsteps{flex-direction:column;gap:5px}.flowstep{min-height:42px}.flowarrow{transform:rotate(90deg)}}.original-meta{color:var(--muted);font-size:14px}.original-note{padding:13px 16px;border-left:3px solid var(--muted);background:var(--surface);color:var(--muted);font-size:13px;line-height:1.7;margin:12px 0 20px}.original-block h3{margin-top:25px;font-size:21px;letter-spacing:-.5px}.original-block .noteheading{margin-top:0}.original-block ol,.original-block ul{padding-left:25px;line-height:1.9}.original-block li{margin-bottom:7px}.original-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 24px}.original-stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px}.original-stat small{display:block;color:var(--muted)}.original-stat strong{display:block;font-size:clamp(24px,4vw,35px);line-height:1.3;margin-top:8px}.tablewrap{overflow-x:auto;margin:15px 0 22px}.original-table{border-collapse:collapse;width:100%;font-size:14px;text-align:left;min-width:370px}.original-table th,.original-table td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}.original-table th{background:var(--bg);font-weight:700}.original-block pre{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:16px;overflow-x:auto;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}.original-callout{margin:16px 0;padding:15px 17px;border-left:3px solid var(--accent);background:var(--soft);border-radius:0 8px 8px 0;white-space:pre-line}.original-formula{font-size:20px;text-align:center;padding:20px;font-weight:650;background:var(--bg);border-radius:8px;margin:15px 0}.simbox{border:1px solid var(--line);border-radius:12px;padding:20px;margin:22px 0}.simbox h3{margin-top:0}.simbox label{display:flex;justify-content:space-between;gap:12px;font-weight:650;margin-top:14px}.simbox input[type=range]{width:100%;accent-color:var(--accent);margin:12px 0}.simbox select{padding:8px 12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:7px}.simbar{height:15px;background:var(--line);border-radius:8px;overflow:hidden;margin:10px 0}.simbar>div{height:100%;background:var(--accent);transition:width .1s}.simbox .original-stats{margin:14px 0}.simstatus{font-size:14px;font-weight:700;margin:10px 0}.simcaption{font-size:13px!important;color:var(--muted)}@media(max-width:550px){.original-stat{padding:12px}.original-table th,.original-table td{padding:9px}.simbox{padding:15px}.original-block h3{font-size:19px}}</style></head><body><header class="top"><div class="wrap"><a class="brand" href="#"><span class="logo">&gt;_</span> DAILY BACKEND INSIGHT</a><button id="theme" aria-label="화면 테마 변경">◐ 테마</button></div></header><div id="hero" class="hero"><div class="wrap"><div><div class="kicker">READ · THINK · BUILD</div><h1>기술 뉴스에서<br>개발자의 사고로.</h1><p>실제 사건을 이해하고, CS 개념을 연결하고, 나만의 시스템 설계를 고민하는 개발자를 위한 학습 아카이브. 매주 월요일 오전 8시 발행.</p></div><div class="hero-meta"><div><b id="total">9</b><small>인사이트</small></div><div><b>20</b><small>분 / 학습 목표</small></div><div><b>3</b><small>실전 질문 / 글</small></div></div></div></div><main class="wrap main" id="main"><div id="listing"><div class="sectionhead"><div><h2>인사이트 아카이브</h2><p>2026.11.25부터 · 최신순</p></div><p id="count" aria-live="polite"></p></div><div class="search"><input id="query" type="search" placeholder="이슈, 기술, CS 개념 검색..." aria-label="인사이트 검색"><button class="smallbtn" id="savedOnly">☆ 북마크</button></div><div id="filters" class="filters"></div><div id="cards" class="grid"></div><p class="notice">사건 배경부터 CS 동작 원리, 실제 설계 문제까지 함께 공부하세요. 사건 정보와 설명용 가상 사례를 구분하며 각 글에 참고 출처를 제공합니다.</p></div><div id="detail" class="article hidden"></div></main><footer class="foot"><div class="wrap">DAILY BACKEND INSIGHT · 실제 사례 기반 CS 학습 · 개인 노트와 북마크는 현재 브라우저에만 저장됩니다.</div><div class="wrap" style="font-size:12px;margin-top:8px">#001은 채팅 원문 보존본으로 복원했습니다. #002~009는 상세 개정본입니다. 원문 자료의 검증 한계는 각 글의 안내를 참고하세요. 실전 문제는 가상 시나리오입니다.</div></footer><script id="data" type="application/json">[
   {
     "id": 1,
     "date": "2026-11-25",
     "category": "백엔드",
-    "title": "몇 초의 캐시 지연이 서비스 장애로 번지는 이유",
-    "description": "외부 시스템의 일시적인 실패는 어떻게 전체 서비스로 전파될까?",
+    "title": "몇 초의 캐시 장애가 41분의 로그인 장애로 이어진 이유",
+    "description": "서버를 여러 대 운영하는데 왜 모든 서버가 동시에 다운됐을까?",
     "event": "2026.10.09 발생 · 2026.10.14자 보고서",
     "facts": "【서비스부터 이해하기】 Network Optix는 영상 관리 소프트웨어와 클라우드 연결 서비스를 제공한다. 클라우드 서비스를 사용하려면 이용자가 로그인하고, 서버가 사용자의 신원과 접근 권한을 확인해야 한다. 인증은 여러 기능이 의존하는 공통 관문이므로 문제가 생기면 영상 데이터 자체가 정상이어도 서비스 접근이 어려워질 수 있다.\n\n【정상적인 처리 과정】 사용자가 로그인하거나 만료된 인증 토큰을 갱신하면 인증 서버가 필요한 정보를 조회한다. 매번 DB에 접근하는 비용을 줄이기 위해 캐시를 사용하는 시스템을 생각해 보자. 캐시는 자주 쓰는 데이터를 빠르게 읽을 수 있는 임시 저장소다. 정상일 때 조회 결과가 수 밀리초 만에 반환되므로 인증 요청도 빠르게 끝난다.\n\n【실제 사건】 2026년 10월 9일 Network Optix의 클라우드 포털과 연결 기능에 장애가 발생했고, 10월 14일자 장애 보고서가 공개됐다. 검색에서 확인된 보고서에는 당일 3시 51분 서비스 복구, 4시 46분 안정성 확인 및 사고 종료가 기록돼 있다. 원문 전체를 이번 개정에서 다시 열지 못했으므로 기존 글에 있던 정확한 캐시 지연 시간, 타임아웃 수치와 서버 재시작 원인은 확정 사실로 재인용하지 않는다.\n\n【왜 몇 초가 중요한가?】 아래는 실제 장애와 구분한 설명용 예시다. 인증 서버가 캐시 응답을 1초까지만 기다리는데 캐시가 4초 후 응답한다면, 캐시 서버가 완전히 죽지 않았더라도 인증 요청은 실패한다. 실패한 요청을 즉시 재시도하면 이미 느려진 캐시에 추가 요청이 쌓인다. 다른 서버도 같은 캐시를 사용한다면 서버를 여러 대 두었어도 공통된 문제가 퍼질 수 있다. 사용자는 로그인이 되지 않거나 정상적인 세션 갱신이 실패하는 현상을 경험할 수 있다.",
     "analysis": "【확인된 사실과 추론】 클라우드 포털·연결 기능 장애와 복구 시점은 공식 보고서 검색 결과에서 확인했다. 캐시 타임아웃, 스레드 고갈, 재시작 반복은 이 글에서 일반적인 장애 전파 모델을 설명하는 학습 내용이며 이번 재검증에서 확정한 원인이 아니다.\n\n【백엔드의 고민】 인증과 검색은 실패했을 때의 영향이 다르다. 검색 결과가 조금 오래돼도 허용되는 서비스가 있지만 인증 정보가 불확실한데 접근을 허용하면 보안 문제가 발생할 수 있다. 캐시가 느려졌을 때 DB로 우회하는 정책도 DB가 추가 부하를 감당할 수 있는지에 달려 있다. 사용자 오류율, 외부 의존성 지연, 대기 중인 요청 수, 복구 시간 사이의 관계를 분석해야 한다.",
@@ -63,7 +63,527 @@
           "다른 기능에도 영향"
         ]
       }
-    ]
+    ],
+    "original": {
+      "heading": "데일리 백엔드 인사이트 #001",
+      "subtitle": "2026년 11월 25일 수요일 · 데이터베이스 / 시스템 안정성",
+      "note": "아래는 2026년 11월 25일 작성된 채팅 원문의 보존본입니다. 2026년 12월 10일 출처 재확인에서 원래 10월 9일 장애 보고서의 전체 본문을 열람하지 못했습니다. 따라서 원문에 나오는 3~5초, 41분, 약 50%, 세부 장애 원인과 패치 일정은 이번에 독립적으로 재검증된 사실이 아닙니다. 기술 설명 및 가상 실습과 구분해 읽어 주세요.",
+      "sections": [
+        {
+          "title": "1. 오늘의 이슈 — 몇 초의 캐시 장애가 41분의 로그인 장애로 이어진 이유",
+          "blocks": [
+            {
+              "type": "callout",
+              "text": "실제 장애 사례\n난이도 ★★★☆☆ · 학습 시간 15~20분"
+            },
+            {
+              "type": "h3",
+              "text": "서버를 여러 대 운영하는데 왜 모든 서버가 동시에 다운됐을까?"
+            },
+            {
+              "type": "stats",
+              "items": [
+                [
+                  "최초 캐시 응답 지연",
+                  "3~5초"
+                ],
+                [
+                  "전체 서비스 장애",
+                  "41분"
+                ],
+                [
+                  "로그인·토큰 갱신 실패 비율",
+                  "약 50%"
+                ],
+                [
+                  "사건 발생일",
+                  "2026.10.09"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "2026년 10월 9일, 영상 관리 솔루션 기업 Network Optix의 클라우드 인증 서비스에서 장애가 발생했어."
+            },
+            {
+              "type": "p",
+              "text": "내부 캐시 서버의 응답이 몇 초 동안 지연되었는데, 이를 사용하는 인증 서버들이 연쇄적으로 중단됐어. 자동으로 재시작된 서버들마저 다시 중단되면서 장애가 41분 동안 지속됐지."
+            },
+            {
+              "type": "p",
+              "text": "10월 14일 공개된 공식 장애 보고서에 따르면 캐시 요청의 타임아웃을 처리하는 코드에 결함이 있었고, 재시작된 서버가 준비되기 전에 운영 트래픽을 전달받은 것이 장애를 장기화한 원인이었어."
+            },
+            {
+              "type": "link",
+              "name": "Confluence",
+              "url": "https://networkoptix.atlassian.net/wiki/spaces/CHS/blog/2026/10/14/5654315009/post-mortem%2B2026-10-09%2B3%2B11%2BPM%2B-%2B3%2B50%2BPM%2B-%2BCloud%2BPortal%2Band%2BConnectivity%2BIssues"
+            },
+            {
+              "type": "callout",
+              "text": "오늘의 핵심은 **외부 시스템의 일시적인 장애를 백엔드 서버가 어떻게 감당해야 하는가?**야."
+            }
+          ]
+        },
+        {
+          "title": "2. 장애가 발생한 과정",
+          "blocks": [
+            {
+              "type": "flow",
+              "label": "공식 보고서를 바탕으로 단순화한 시스템 구조 (원문 설명용 구조도 재현)",
+              "items": [
+                "사용자",
+                "로드 밸런서",
+                "인증 서버 3대",
+                "공통 캐시 클러스터"
+              ]
+            },
+            {
+              "type": "p",
+              "text": "서버 3대는 이해를 돕기 위한 예시이며 실제 인증 서버 대수는 공개되지 않았어."
+            },
+            {
+              "type": "p",
+              "text": "장애가 확산된 과정을 순서대로 살펴보자."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "내부 캐시 클러스터에서 일시적인 응답 지연 발생",
+                "인증 서버의 1초 타임아웃 초과",
+                "타임아웃 처리 코드의 결함으로 인증 서버 종료",
+                "인증 서버 자동 재시작",
+                "초기화가 충분히 이루어지지 않은 상태에서 운영 트래픽 유입",
+                "다시 타임아웃이 발생하면서 재시작 반복"
+              ]
+            },
+            {
+              "type": "p",
+              "text": "결국 충분한 수의 인증 서버가 정상적으로 기동하면서 서비스가 복구됐어."
+            },
+            {
+              "type": "link",
+              "name": "Confluence",
+              "url": "https://networkoptix.atlassian.net/wiki/spaces/CHS/blog/2026/10/14/5654315009/post-mortem%2B2026-10-09%2B3%2B11%2BPM%2B-%2B3%2B50%2BPM%2B-%2BCloud%2BPortal%2Band%2BConnectivity%2BIssues"
+            }
+          ]
+        },
+        {
+          "title": "3. 오늘 알아야 할 CS 배경지식",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "CS ① Timeout (타임아웃)"
+            },
+            {
+              "type": "p",
+              "text": "외부 시스템에 요청을 보냈을 때 응답을 기다리는 최대 시간을 설정하는 것이야."
+            },
+            {
+              "type": "p",
+              "text": "예를 들어 Spring Boot 서버에서 외부 캐시 서버에 데이터를 요청한다고 가정해 보자."
+            },
+            {
+              "type": "flow",
+              "label": "설명용 요청 흐름",
+              "items": [
+                "Spring Boot",
+                "캐시 조회 요청",
+                "응답 대기",
+                "1초 초과 → 타임아웃"
+              ]
+            },
+            {
+              "type": "p",
+              "text": "타임아웃이 필요한 이유는 요청을 무한정 기다리면 스레드, 메모리, 커넥션 등의 서버 자원이 계속 점유될 수 있기 때문이야."
+            },
+            {
+              "type": "p",
+              "text": "타임아웃이 너무 짧으면 정상적으로 처리될 수 있는 요청도 실패하고, 너무 길면 서버 자원이 고갈될 위험이 커져."
+            },
+            {
+              "type": "p",
+              "text": "이번 사건에서는 인증 서버의 타임아웃이 1초였고 캐시 앞단 프록시의 타임아웃은 3초였어. 서로 다른 컴포넌트의 타임아웃 설정도 고려해야 하는 사례야."
+            },
+            {
+              "type": "h3",
+              "text": "CS ② Thread Pool (스레드 풀)"
+            },
+            {
+              "type": "p",
+              "text": "요청을 처리할 스레드를 미리 생성해 놓고 재사용하는 방식이야."
+            },
+            {
+              "type": "p",
+              "text": "일반적인 블로킹 방식의 Spring MVC 서버에서는 요청을 처리하는 스레드가 외부 시스템의 응답을 기다리는 동안 다른 요청을 처리하지 못할 수 있어."
+            },
+            {
+              "type": "sim",
+              "kind": "threads"
+            },
+            {
+              "type": "p",
+              "text": "모든 요청이 일정한 속도로 유입되고 스레드 하나를 처리 시간 내내 점유한다고 가정한 단순 모델이야. 실제 처리량은 CPU, DB, 네트워크 등의 영향도 받아."
+            },
+            {
+              "type": "p",
+              "text": "계산 원리는 다음과 같아."
+            },
+            {
+              "type": "formula",
+              "text": "필요한 동시 처리량 ≈ λ × W"
+            },
+            {
+              "type": "bullets",
+              "items": [
+                "λ : 초당 유입되는 요청 수",
+                "W : 평균 요청 처리 시간(초)"
+              ]
+            },
+            {
+              "type": "p",
+              "text": "이는 리틀의 법칙(Little's Law)을 단순화해서 적용한 것이야."
+            },
+            {
+              "type": "p",
+              "text": "이번 사건에서 스레드 풀 고갈이 직접적인 장애 원인이었다고 확인된 것은 아니지만, 외부 시스템의 지연이 백엔드의 자원 부족으로 이어지는 원리를 이해하기 위해 알아두면 좋아."
+            },
+            {
+              "type": "h3",
+              "text": "CS ③ Cascading Failure (연쇄 장애)"
+            },
+            {
+              "type": "p",
+              "text": "하나의 시스템에서 발생한 장애가 의존 관계에 있는 다른 시스템으로 전파되는 현상이야."
+            },
+            {
+              "type": "p",
+              "text": "서버를 여러 대 운영하는 것을 이중화 또는 다중화라고 해. 서버 한 대가 고장 나더라도 나머지 서버가 요청을 처리하도록 구성하는 것이지."
+            },
+            {
+              "type": "p",
+              "text": "하지만 모든 서버가 동일한 장애 지점에 의존하고 동일한 결함까지 가지고 있다면, 서버 대수를 늘리는 것만으로는 장애를 막을 수 없어."
+            },
+            {
+              "type": "p",
+              "text": "이러한 공통 원인에 의한 장애를 Common-mode Failure라고도 해."
+            },
+            {
+              "type": "h3",
+              "text": "CS ④ Health Check (헬스 체크)"
+            },
+            {
+              "type": "p",
+              "text": "서버가 정상적으로 동작하고 있는지 주기적으로 확인하는 기능이야."
+            },
+            {
+              "type": "p",
+              "text": "Kubernetes에서는 대표적으로 다음 세 가지 검사 방식을 제공해."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "종류",
+                "확인하는 내용",
+                "실패 시 동작"
+              ],
+              "rows": [
+                [
+                  "Startup Probe",
+                  "초기화가 완료됐는가?",
+                  "설정된 실패 기준에 도달하면 컨테이너 재시작"
+                ],
+                [
+                  "Liveness Probe",
+                  "프로세스가 정상적으로 동작하는가?",
+                  "컨테이너 재시작"
+                ],
+                [
+                  "Readiness Probe",
+                  "지금 요청을 처리할 준비가 됐는가?",
+                  "일반적인 서비스 트래픽 대상에서 제외"
+                ]
+              ]
+            },
+            {
+              "type": "link",
+              "name": "AWS Prescriptive Guidance",
+              "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/ha-resiliency-amazon-eks-apps/probes-checks.html"
+            },
+            {
+              "type": "p",
+              "text": "여기서 중요한 것은 **서버가 실행 중이라는 것과 요청을 처리할 준비가 됐다는 것은 서로 다른 의미**라는 점이야."
+            },
+            {
+              "type": "p",
+              "text": "Spring Boot에서는 Actuator를 통해 헬스 체크 엔드포인트를 제공할 수 있어."
+            },
+            {
+              "type": "code",
+              "text": "/actuator/health\n/actuator/health/liveness\n/actuator/health/readiness"
+            },
+            {
+              "type": "p",
+              "text": "Liveness와 Readiness 엔드포인트는 관련 프로브 설정이 활성화되어 있어야 사용할 수 있어."
+            }
+          ]
+        },
+        {
+          "title": "4. 백엔드 개발자의 관점에서 분석하기",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "이번 사건을 분석할 때 확인된 사실과 추가로 고려할 기술적 문제를 구분해야 해."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "분석 항목",
+                "확인된 사실",
+                "추가로 고려할 문제"
+              ],
+              "rows": [
+                [
+                  "예외 처리",
+                  "타임아웃 처리 코드 결함",
+                  "외부 API 실패 시 예외 전파 범위"
+                ],
+                [
+                  "서버 다중화",
+                  "공통 캐시 의존성",
+                  "장애 격리 및 의존성 관리"
+                ],
+                [
+                  "서버 복구",
+                  "반복적인 재시작",
+                  "초기화 및 트래픽 유입 정책"
+                ],
+                [
+                  "자원 관리",
+                  "재시작 직후 부하 발생",
+                  "스레드·커넥션 풀 고갈 가능성"
+                ],
+                [
+                  "배포 관리",
+                  "수정 코드가 운영 환경에 미반영",
+                  "긴급 패치 배포 기준"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "특히 해당 기업은 9월 28일 부하 테스트에서 결함을 발견하고 10월 7일 코드 수정을 완료했지만, 장애가 발생한 10월 9일까지 운영 환경에는 반영하지 못했어."
+            },
+            {
+              "type": "link",
+              "name": "Confluence",
+              "url": "https://networkoptix.atlassian.net/wiki/spaces/CHS/blog/2026/10/14/5654315009/post-mortem%2B2026-10-09%2B3%2B11%2BPM%2B-%2B3%2B50%2BPM%2B-%2BCloud%2BPortal%2Band%2BConnectivity%2BIssues"
+            },
+            {
+              "type": "p",
+              "text": "따라서 이 사건은 코드 구현뿐만 아니라 테스트, 배포, 인프라, 운영 정책까지 백엔드 서비스의 안정성에 영향을 준다는 것을 보여줘."
+            }
+          ]
+        },
+        {
+          "title": "5. 나라면 어떻게 해결할까?",
+          "blocks": [
+            {
+              "type": "callout",
+              "text": "오늘의 실전 사고력 문제"
+            },
+            {
+              "type": "p",
+              "text": "네가 최근 기획하고 있는 AI Agent 기반 여행 교통편 추천 및 예약 서비스에 이번 사건을 적용해 보자."
+            },
+            {
+              "type": "h3",
+              "text": "가상 시나리오"
+            },
+            {
+              "type": "p",
+              "text": "너는 AI 여행 예약 서비스의 백엔드 담당 개발자야. 다음과 같은 아키텍처로 서비스를 운영하고 있어."
+            },
+            {
+              "type": "flow",
+              "label": "가상의 서비스 아키텍처 (설명용 재현)",
+              "items": [
+                "Vue / 사용자",
+                "로드 밸런서",
+                "Spring Boot × 3",
+                "Redis · MySQL / FastAPI AI Agent"
+              ]
+            },
+            {
+              "type": "h3",
+              "text": "서비스 운영 조건 (모두 가상의 수치)"
+            },
+            {
+              "type": "table",
+              "headers": [
+                "항목",
+                "설정"
+              ],
+              "rows": [
+                [
+                  "일일 이용자",
+                  "50,000명"
+                ],
+                [
+                  "최대 초당 요청",
+                  "300건"
+                ],
+                [
+                  "Spring Boot 서버",
+                  "3대"
+                ],
+                [
+                  "서버당 최대 요청 처리 스레드",
+                  "200개"
+                ],
+                [
+                  "Redis 정상 응답 시간",
+                  "5ms"
+                ],
+                [
+                  "Redis 장애 시 응답 시간",
+                  "4초"
+                ],
+                [
+                  "Redis 요청 타임아웃",
+                  "1초"
+                ],
+                [
+                  "MySQL 안정적 처리 한도",
+                  "초당 150쿼리"
+                ],
+                [
+                  "로그인·인증·검색 관련 요청",
+                  "전체 요청의 80%"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Redis에는 로그인 세션, 토큰 폐기 정보, 교통편 검색 결과 캐시가 저장되어 있어. 일부 정보는 MySQL에도 존재하지만 모든 캐시 데이터를 DB에서 복구할 수 있는 것은 아니야."
+            },
+            {
+              "type": "p",
+              "text": "어느 날 Redis의 응답 시간이 갑자기 4초로 증가했고, 사용자들의 로그인과 교통편 검색 요청이 실패하기 시작했어."
+            },
+            {
+              "type": "h3",
+              "text": "Q1. 장애 대응 및 예외 처리"
+            },
+            {
+              "type": "p",
+              "text": "Redis 요청에서 타임아웃이 발생한다면 Spring Boot 서버에서 해당 요청을 어떻게 처리할 거야?"
+            },
+            {
+              "type": "p",
+              "text": "로그인, 토큰 검증, 교통편 검색 기능에 동일한 예외 처리 정책을 적용할지, 각각 다른 정책을 적용할지 고민해 봐. 보안성과 서비스 가용성을 함께 고려해야 해."
+            },
+            {
+              "type": "h3",
+              "text": "Q2. 시스템 자원 관리"
+            },
+            {
+              "type": "p",
+              "text": "Redis에서 응답을 받지 못할 때 MySQL에서 직접 데이터를 조회하도록 변경한다면 어떤 문제가 발생할까?"
+            },
+            {
+              "type": "p",
+              "text": "최대 초당 요청 수와 MySQL의 처리 한도를 비교해 보고, 서버를 추가하는 것이 이 문제를 해결할 수 있는지도 생각해 봐."
+            },
+            {
+              "type": "h3",
+              "text": "Q3. 서버 장애 및 복구 설계"
+            },
+            {
+              "type": "p",
+              "text": "Spring Boot 서버 3대가 모두 종료되고 자동으로 재시작되는 상황이 발생했다고 가정하자."
+            },
+            {
+              "type": "p",
+              "text": "서버가 재시작된 이후 언제부터 사용자 요청을 받을 수 있도록 설계할 거야? 또한 정상적으로 복구됐다는 사실을 어떤 지표를 통해 판단할 거야?"
+            },
+            {
+              "type": "notes",
+              "heading": "나의 문제 해결 노트",
+              "intro": "정확한 기술 이름을 모르더라도 동작 원리를 중심으로 작성해 봐.",
+              "labels": [
+                "Q1. 장애 대응 및 예외 처리",
+                "Q2. 시스템 자원 관리",
+                "Q3. 서버 장애 및 복구 설계"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "6. 출처 및 추가 학습 자료",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "Network Optix 공식 장애 보고서"
+            },
+            {
+              "type": "p",
+              "text": "사건 발생: 2026.10.09 · 보고서 공개: 2026.10.14"
+            },
+            {
+              "type": "p",
+              "text": "실제 장애 원인과 복구 과정이 기록된 1차 자료."
+            },
+            {
+              "type": "link",
+              "name": "공식 장애 보고서 읽기",
+              "url": "https://networkoptix.atlassian.net/wiki/spaces/CHS/blog/2026/10/14/5654315009/post-mortem%2B2026-10-09%2B3%2B11%2BPM%2B-%2B3%2B50%2BPM%2B-%2BCloud%2BPortal%2Band%2BConnectivity%2BIssues"
+            },
+            {
+              "type": "h3",
+              "text": "AWS — Timeouts, retries, and backoff with jitter"
+            },
+            {
+              "type": "p",
+              "text": "분산 시스템에서 타임아웃과 재요청을 다루는 공식 기술 자료."
+            },
+            {
+              "type": "link",
+              "name": "기술 자료 읽기 (PDF)",
+              "url": "https://d1.awsstatic.com/builderslibrary/pdfs/timeouts-retries-and-backoff-with-jitter.pdf"
+            },
+            {
+              "type": "h3",
+              "text": "AWS — Configure probes and load balancer health checks"
+            },
+            {
+              "type": "p",
+              "text": "서버 상태 검사 및 트래픽 관리에 관한 공식 기술 문서."
+            },
+            {
+              "type": "link",
+              "name": "기술 문서 읽기",
+              "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/ha-resiliency-amazon-eks-apps/probes-checks.html"
+            },
+            {
+              "type": "p",
+              "text": "이번 사건은 기업의 공식 장애 보고서를 중심으로 분석했으며, 독립 언론의 별도 보도까지 확인된 사례는 아니야. AWS 자료는 사건 보도가 아닌 CS 보충 학습 자료야."
+            },
+            {
+              "type": "h3",
+              "text": "오늘의 핵심 사고 주제"
+            },
+            {
+              "type": "p",
+              "text": "정상적인 상황에서 기능이 잘 동작하도록 구현하는 것도 중요하지만, 외부 시스템이 정상적으로 동작하지 않는 상황에서도 전체 서비스가 무너지지 않도록 설계하는 것 역시 백엔드 개발자의 중요한 역할이야."
+            },
+            {
+              "type": "p",
+              "text": "오늘은 해결 기술을 먼저 검색하기보다는, 지금 알고 있는 Spring과 CS 지식을 바탕으로 10분 정도 직접 해결책을 고민해 보는 것을 추천해."
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "id": 2,
@@ -625,7 +1145,30 @@ function renderList(){let q=$('#query').value.trim().toLowerCase();let arr=data.
 $('#filters').addEventListener('click',e=>{if(e.target.dataset.cat){cat=e.target.dataset.cat;renderList()}});$('#cards').addEventListener('click',e=>{if(e.target.dataset.id)toggle(+e.target.dataset.id)});$('#query').addEventListener('input',renderList);$('#savedOnly').onclick=()=>{only=!only;$('#savedOnly').classList.toggle('active',only);renderList()};
 function prose(s){return String(s||'').split(/\n\s*\n/).filter(p=>p.trim()).map(p=>{let m=p.match(/^【([^】]+)】\s*([\s\S]*)$/);return (m?'<h3>'+esc(m[1])+'</h3><p>'+esc(m[2])+'</p>':'<p>'+esc(p)+'</p>').replace(/\n/g,'<br>')}).join('')}
 function flows(x){return (x.flow||[]).map(f=>'<div class="flowpanel"><h3>'+esc(f.label)+'</h3><div class="flowsteps">'+f.steps.map((s,i)=>(i?'<span class="flowarrow" aria-hidden="true">→</span>':'')+'<div class="flowstep">'+esc(s)+'</div>').join('')+'</div></div>').join('')}
-function renderArticle(id,scroll=true){let x=data.find(x=>x.id===id);if(!x){location.hash='';return}$('#listing').classList.add('hidden');$('#hero').classList.add('hidden');$('#detail').classList.remove('hidden');$('#detail').innerHTML=`<a class="back" href="#">← 전체 인사이트</a><div class="article-head"><span class="tag">${esc(x.category)}</span> <span class="num">#${String(x.id).padStart(3,'0')}</span><h1>${esc(x.title)}</h1><p class="lead">${esc(x.description)}</p><div class="meta">학습일 ${x.date} · 15–20분 · 사건: ${esc(x.event)}</div><div class="article-actions"><button class="smallbtn ${bookmarks.has(id)?'active':''}" id="detailStar">${bookmarks.has(id)?'★ 저장됨':'☆ 북마크'}</button><button class="smallbtn" id="share">링크 복사</button></div></div><nav class="sectionnav" aria-label="본문 목차">${["사건 이해","CS 배경지식","기술적 분석","실전 설계","출처"].map((s,i)=>`<button type="button" data-section="part-${i+1}">${String(i+1).padStart(2,"0")} · ${s}</button>`).join("")}</nav><section id="part-1"><h2>01 · 사건 이해: 배경부터 문제까지</h2>${prose(x.facts)}${flows(x)}</section><section id="part-2"><h2>02 · CS 배경지식</h2>${x.cs.map((c,i)=>`<div class="concept"><h3>${i+1}. ${esc(c.name)}</h3>${prose(c.body)}</div>`).join('')}</section><section id="part-3"><h2>03 · 백엔드 개발자의 시선</h2>${prose(x.analysis)}</section><section id="part-4"><h2>04 · 나라면 어떻게 해결할까?</h2>${prose(x.scenario)}${x.questions.map((q,i)=>`<div class="question"><label for="q${i}">Q${i+1}. ${esc(q)}</label><textarea id="q${i}" data-q="${i}" placeholder="설계 방식과 판단 근거를 적어보세요.">${esc(notes[id]?.[i]||'')}</textarea></div>`).join('')}<p class="meta">답안은 현재 브라우저에 자동 저장됩니다. 공유되거나 서버에 전송되지 않습니다.</p><div class="article-actions"><button class="primary" id="copyNotes">내 답안 복사</button></div><div class="status" id="status" aria-live="polite"></div></section><section id="part-5"><h2>05 · 원문 및 학습 자료</h2>${x.sources.map(s=>`<a class="source" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name)} ↗</a>`).join('')}</section><div class="article-actions">${data.some(a=>a.id===id-1)?`<a class="back" href="#issue-${id-1}">← 이전 글</a>`:''}${data.some(a=>a.id===id+1)?`<a class="back" href="#issue-${id+1}">다음 글 →</a>`:''}</div>`;$('#detail').querySelectorAll('[data-section]').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.section)?.scrollIntoView({behavior:'smooth'}));$('#detailStar').onclick=()=>toggle(id);$('#share').onclick=()=>copy(location.href,'글 링크를 복사했어요. 공개 배포 주소에서 사용하면 다른 사람도 열 수 있어요.');$('#detail').querySelectorAll('textarea').forEach(t=>t.oninput=()=>{notes[id]??={};notes[id][t.dataset.q]=t.value;save('dbi-notes',notes)});$('#copyNotes').onclick=()=>copy(`${x.title}\n\n`+x.questions.map((q,i)=>`Q${i+1}. ${q}\n${notes[id]?.[i]||''}`).join('\n\n'),'답안을 복사했어요.');if(scroll)window.scrollTo(0,0)}
+
+function fmtOriginal(s){return esc(s||'').replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>')}
+function safeLink(url){try{const u=new URL(url);return ['http:','https:'].includes(u.protocol)?esc(u.href):'#'}catch{return '#'}}
+function renderOriginalBlock(b,x){
+ const E=esc,F=fmtOriginal;
+ switch(b.type){
+ case 'p':return '<p>'+F(b.text).replace(/\n/g,'<br>')+'</p>';
+ case 'h3':return '<h3>'+E(b.text)+'</h3>';
+ case 'callout':return '<div class="original-callout">'+F(b.text)+'</div>';
+ case 'stats':return '<div class="original-stats">'+b.items.map(i=>'<div class="original-stat"><small>'+E(i[0])+'</small><strong>'+E(i[1])+'</strong></div>').join('')+'</div>';
+ case 'flow':return '<div class="flowpanel"><h3>'+E(b.label)+'</h3><div class="flowsteps">'+b.items.map((s,i)=>(i?'<span class="flowarrow" aria-hidden="true">→</span>':'')+'<div class="flowstep">'+E(s)+'</div>').join('')+'</div></div>';
+ case 'steps':case 'bullets':{let t=b.type==='steps'?'ol':'ul';return '<'+t+'>'+b.items.map(i=>'<li>'+F(i)+'</li>').join('')+'</'+t+'>'}
+ case 'table':return '<div class="tablewrap"><table class="original-table"><thead><tr>'+b.headers.map(i=>'<th scope="col">'+E(i)+'</th>').join('')+'</tr></thead><tbody>'+b.rows.map(r=>'<tr>'+r.map(i=>'<td>'+F(i)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+ case 'link':return '<a class="source" href="'+safeLink(b.url)+'" target="_blank" rel="noopener noreferrer">'+E(b.name)+' ↗</a>';
+ case 'code':return '<pre><code>'+E(b.text)+'</code></pre>';
+ case 'formula':return '<div class="original-formula">'+E(b.text)+'</div>';
+ case 'sim':return b.kind==='threads'?'<div class="simbox"><h3>스레드 풀 부하 시뮬레이션</h3><p class="simcaption">슬라이더를 움직이면서 외부 서버의 응답 지연이 미치는 영향을 확인해 봐.</p><label for="simRps">초당 요청 수 <strong id="simRpsValue">500 RPS</strong></label><input id="simRps" type="range" min="50" max="1000" step="10" value="500"><label for="simMs">요청당 스레드 점유 시간 <strong id="simMsValue">700ms</strong></label><input id="simMs" type="range" min="10" max="5000" step="10" value="700"><label for="simPool">최대 스레드 수 <select id="simPool"><option>100</option><option>200</option><option selected>500</option></select></label><div class="original-stats"><div class="original-stat"><small>필요한 동시 처리 스레드</small><strong id="simNeed">350개</strong></div><div class="original-stat"><small>최대 이론적 처리량</small><strong id="simCap">714 RPS</strong></div></div><label>스레드 수요 / 최대 용량 <strong id="simRatio">70%</strong></label><div class="simbar"><div id="simFill" style="width:70%"></div></div><div id="simStatus" class="simstatus" aria-live="polite">이론상 현재 요청량 처리 가능</div></div>':'';
+ case 'notes':return '<div class="simbox"><h3 class="noteheading">'+E(b.heading)+'</h3><p>'+F(b.intro)+'</p>'+b.labels.map((q,i)=>'<div class="question"><label for="q'+i+'">'+E(q)+'</label><textarea id="q'+i+'" data-q="'+i+'" placeholder="동작 원리와 판단 근거를 적어보세요.">'+E(notes[x.id]?.[i]||'')+'</textarea></div>').join('')+'<p class="meta">답안은 현재 브라우저에만 자동 저장됩니다. LLM 연동 전에는 답안을 복사하여 ChatGPT에 붙여넣으면 피드백을 받을 수 있어요.</p><button class="primary" id="copyNotes">내 해결 방안 및 피드백 요청 복사</button><div class="status" id="status" aria-live="polite"></div></div>';
+ default:return '';
+ }
+}
+function originalBody(x){const o=x.original;return '<div class="original-note"><strong>원문 보존 · 출처 확인 안내</strong><br>'+esc(o.note||'')+'</div><nav class="sectionnav" aria-label="본문 목차">'+o.sections.map((s,i)=>'<button type="button" data-section="part-'+(i+1)+'">'+esc(s.title.split(' — ')[0])+'</button>').join('')+'</nav>'+o.sections.map((s,i)=>'<section class="original-block" id="part-'+(i+1)+'"><h2>'+esc(s.title)+'</h2>'+s.blocks.map(b=>renderOriginalBlock(b,x)).join('')+'</section>').join('')}
+function wireOriginalSim(){const r=$('#simRps'),m=$('#simMs'),p=$('#simPool');if(!r||!m||!p)return;function calc(){let rate=+r.value,ms=+m.value,pool=+p.value,need=rate*ms/1000,cap=pool*1000/ms,ratio=100*need/pool;$('#simRpsValue').textContent=rate+' RPS';$('#simMsValue').textContent=ms+'ms';$('#simNeed').textContent=Math.round(need)+'개';$('#simCap').textContent=Math.floor(cap)+' RPS';$('#simRatio').textContent=Math.round(ratio)+'%';$('#simFill').style.width=Math.min(100,ratio)+'%';$('#simFill').style.background=ratio>100?'#b45309':'var(--accent)';$('#simStatus').textContent=ratio>100?'이론상 최대 용량 초과: 대기 또는 실패 가능':ratio===100?'이론상 최대 용량 도달':'이론상 현재 요청량 처리 가능'}r.oninput=m.oninput=p.onchange=calc;calc()}
+function renderArticle(id,scroll=true){let x=data.find(x=>x.id===id);if(!x){location.hash='';return}$('#listing').classList.add('hidden');$('#hero').classList.add('hidden');$('#detail').classList.remove('hidden');$('#detail').innerHTML=`<a class="back" href="#">← 전체 인사이트</a><div class="article-head"><span class="tag">${esc(x.category)}</span> <span class="num">#${String(x.id).padStart(3,'0')}</span><h1>${esc(x.original?.heading||x.title)}</h1><p class="lead">${esc(x.original?.subtitle||x.description)}</p>${x.original?'':`<div class="meta">학습일 ${x.date} · 15–20분 · 사건: ${esc(x.event)}</div>`}<div class="article-actions"><button class="smallbtn ${bookmarks.has(id)?'active':''}" id="detailStar">${bookmarks.has(id)?'★ 저장됨':'☆ 북마크'}</button><button class="smallbtn" id="share">링크 복사</button></div></div>${x.original?originalBody(x):`<nav class="sectionnav" aria-label="본문 목차">${["사건 이해","CS 배경지식","기술적 분석","실전 설계","출처"].map((s,i)=>`<button type="button" data-section="part-${i+1}">${String(i+1).padStart(2,"0")} · ${s}</button>`).join("")}</nav><section id="part-1"><h2>01 · 사건 이해: 배경부터 문제까지</h2>${prose(x.facts)}${flows(x)}</section><section id="part-2"><h2>02 · CS 배경지식</h2>${x.cs.map((c,i)=>`<div class="concept"><h3>${i+1}. ${esc(c.name)}</h3>${prose(c.body)}</div>`).join('')}</section><section id="part-3"><h2>03 · 백엔드 개발자의 시선</h2>${prose(x.analysis)}</section><section id="part-4"><h2>04 · 나라면 어떻게 해결할까?</h2>${prose(x.scenario)}${x.questions.map((q,i)=>`<div class="question"><label for="q${i}">Q${i+1}. ${esc(q)}</label><textarea id="q${i}" data-q="${i}" placeholder="설계 방식과 판단 근거를 적어보세요.">${esc(notes[id]?.[i]||'')}</textarea></div>`).join('')}<p class="meta">답안은 현재 브라우저에 자동 저장됩니다. 공유되거나 서버에 전송되지 않습니다.</p><div class="article-actions"><button class="primary" id="copyNotes">내 답안 복사</button></div><div class="status" id="status" aria-live="polite"></div></section><section id="part-5"><h2>05 · 원문 및 학습 자료</h2>${x.sources.map(s=>`<a class="source" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name)} ↗</a>`).join('')}</section>`}<div class="article-actions">${data.some(a=>a.id===id-1)?`<a class="back" href="#issue-${id-1}">← 이전 글</a>`:''}${data.some(a=>a.id===id+1)?`<a class="back" href="#issue-${id+1}">다음 글 →</a>`:''}</div>`;$('#detail').querySelectorAll('[data-section]').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.section)?.scrollIntoView({behavior:'smooth'}));$('#detailStar').onclick=()=>toggle(id);$('#share').onclick=()=>copy(location.href,'글 링크를 복사했어요. 공개 배포 주소에서 사용하면 다른 사람도 열 수 있어요.');$('#detail').querySelectorAll('textarea').forEach(t=>t.oninput=()=>{notes[id]??={};notes[id][t.dataset.q]=t.value;save('dbi-notes',notes)});if($('#copyNotes'))$('#copyNotes').onclick=()=>copy(`${x.title}\n\n`+x.questions.map((q,i)=>`Q${i+1}. ${q}\n${notes[id]?.[i]||''}`).join('\n\n'),'답안을 복사했어요.');wireOriginalSim();if(scroll)window.scrollTo(0,0)}
 async function copy(t,msg){try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();let ok=document.execCommand('copy');a.remove();if(!ok){prompt('직접 복사하세요.',t);return}}const s=$('#status');if(s)s.textContent=msg;else alert(msg)}
 function route(){let m=location.hash.match(/^#issue-(\d+)$/);if(m)renderArticle(+m[1]);else{$('#hero').classList.remove('hidden');$('#listing').classList.remove('hidden');$('#detail').classList.add('hidden');renderList();window.scrollTo(0,0)}}window.addEventListener('hashchange',route);document.body.classList.toggle('dark',load('dbi-dark',false));$('#theme').onclick=()=>{document.body.classList.toggle('dark');save('dbi-dark',document.body.classList.contains('dark'))};route();
 </script></body></html>
