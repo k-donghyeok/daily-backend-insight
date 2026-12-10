@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="실제 기술 이슈에서 배우는 백엔드 CS와 시스템 설계. 매주 한 편, 20분의 개발자 사고 훈련."><title>Daily Backend Insight</title><style>
 :root{color-scheme:light;--bg:#f6f7f9;--surface:#fff;--ink:#182632;--muted:#617180;--line:#dce3e9;--accent:#116d60;--soft:#e5f3ee;--nav:#152c36;--shadow:0 8px 30px #18263208}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.75 system-ui,-apple-system,BlinkMacSystemFont,'Malgun Gothic',sans-serif;word-break:keep-all}body.dark{color-scheme:dark;--bg:#111b22;--surface:#1c2932;--ink:#edf2f6;--muted:#a9bac7;--line:#34454f;--accent:#7cddc2;--soft:#233e3b;--nav:#0e181e;--shadow:none}button,input,textarea{font:inherit}button,a,input,textarea{outline-offset:4px}button{cursor:pointer}a{color:var(--accent)}.wrap{max-width:1130px;margin:auto;padding:0 28px}.top{background:var(--nav);color:#fff}.top .wrap{display:flex;justify-content:space-between;align-items:center;min-height:68px;gap:12px}.brand{display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none;font-weight:750;letter-spacing:-.4px}.logo{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:#2e7569;color:#fff;font:700 18px monospace}.top button{background:transparent;color:#fff;border:1px solid #ffffff35;border-radius:8px;padding:6px 11px}.hero{background:var(--nav);color:#f5fbfb;padding:36px 0 56px}.hero .wrap{display:grid;grid-template-columns:1.7fr 1fr;gap:36px;align-items:end}.kicker{font-size:12px;letter-spacing:2px;font-weight:750;color:#9fddcd}.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.22;letter-spacing:-2px;margin:12px 0 16px}.hero p{color:#c6d6dc;margin:0;max-width:580px}.hero-meta{border-left:1px solid #ffffff30;padding-left:25px;display:flex;gap:26px;align-items:center}.hero-meta b{font-size:33px;line-height:1.2;display:block;color:#fff}.hero-meta small{color:#c6d6dc}.main{padding-top:30px;padding-bottom:45px}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:18px}.sectionhead h2{font-size:25px;letter-spacing:-.7px;margin:0}.sectionhead p{margin:0;color:var(--muted);font-size:13px}.search{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:17px}.search input{flex:1;min-width:200px;padding:12px 16px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:9px}.smallbtn,.pill{background:var(--surface);color:var(--muted);border:1px solid var(--line);border-radius:8px;padding:8px 13px}.pill{border-radius:24px;font-size:13px}.pill.active,.smallbtn.active{background:var(--soft);color:var(--accent);border-color:var(--accent);font-weight:700}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.tile{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:23px;min-height:252px;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}.tile:hover{transform:translateY(-3px);border-color:var(--accent)}.tiletop{display:flex;align-items:center;justify-content:space-between;gap:8px}.tag{font-size:12px;font-weight:700;color:var(--accent);background:var(--soft);border-radius:5px;padding:3px 8px;display:inline-block}.num{font:600 12px monospace;color:var(--muted)}.tile h3{margin:15px 0 7px;font-size:20px;letter-spacing:-.6px;line-height:1.45}.tile h3 a{text-decoration:none;color:var(--ink)}.tile h3 a:hover{color:var(--accent)}.tile p{margin:0 0 18px;color:var(--muted);font-size:14px}.tilebottom{margin-top:auto;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:12px;font-size:12px;color:var(--muted)}.star{border:none;background:none;color:var(--muted);font-size:22px;padding:0 4px}.star.saved{color:#c99842}.article{max-width:850px;margin:auto}.back{display:inline-block;margin-bottom:22px;text-decoration:none;font-weight:650}.article-head{border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:26px}.article h1{font-size:clamp(27px,4vw,42px);line-height:1.35;letter-spacing:-1.4px;margin:12px 0}.article .lead{font-size:18px;color:var(--muted)}.meta{font-size:13px;color:var(--muted)}.article section{background:var(--surface);border:1px solid var(--line);padding:25px 29px;border-radius:12px;margin:16px 0;box-shadow:var(--shadow)}.article h2{font-size:20px;margin:0 0 14px;letter-spacing:-.4px}.article h3{font-size:16px;margin:0 0 4px}.article p{margin:0 0 10px}.concept{padding:14px 0;border-bottom:1px solid var(--line)}.concept:last-child{border-bottom:0;padding-bottom:0}.concept p{margin:0}.question{border-top:1px solid var(--line);padding:18px 0 0;margin-top:18px}.question label{display:block;font-weight:650;margin-bottom:9px}.question textarea{width:100%;resize:vertical;min-height:100px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:11px}.article-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.primary{background:var(--accent);color:var(--surface);border:0;padding:10px 16px;border-radius:8px;font-weight:650}.foot{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:12px}.empty{padding:50px;text-align:center;color:var(--muted);grid-column:1/-1}.notice{font-size:12px;color:var(--muted);margin:20px 0}.source{display:block;margin:7px 0;overflow-wrap:anywhere}.status{min-height:22px;color:var(--accent);font-size:13px}.hidden{display:none!important}@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.hero .wrap{grid-template-columns:1fr;gap:24px}.hero-meta{border-left:0;padding-left:0}}@media(max-width:550px){.wrap{padding:0 17px}.grid{grid-template-columns:1fr}.hero{padding:25px 0 35px}.hero h1{letter-spacing:-1px}.tile{min-height:205px;padding:19px}.article section{padding:20px}.sectionhead{align-items:start;flex-direction:column;gap:3px}.brand{font-size:14px}.hero-meta b{font-size:27px}}
-.article{max-width:920px}.article section{padding:30px 34px}.article p{line-height:1.9;font-size:16px;margin:0 0 16px;overflow-wrap:anywhere}.article h2{font-size:23px;margin-bottom:22px}.article h3{font-size:18px;margin:14px 0 8px;line-height:1.5}.article .concept{padding:18px 0}.article .concept p{margin-bottom:12px}.article .concept p:last-child{margin-bottom:0}.sectionnav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}.sectionnav button{font-size:12px;background:var(--surface);color:var(--accent);border:1px solid var(--line);padding:7px 11px;border-radius:7px}.flowpanel{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:16px;margin:18px 0}.flowpanel h3{font-size:13px;margin:0 0 11px;color:var(--muted)}.flowsteps{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap}.flowstep{flex:1;min-width:110px;display:grid;place-items:center;text-align:center;padding:10px 8px;background:var(--surface);border:1px solid var(--line);border-radius:8px;font-size:13px;font-weight:650}.flowarrow{align-self:center;color:var(--accent);font-size:17px}.question label{font-size:16px;line-height:1.8}.article .meta{font-size:13px}.article section{scroll-margin-top:20px}@media(max-width:550px){.article section{padding:20px}.article p{font-size:15px}.flowsteps{flex-direction:column;gap:5px}.flowstep{min-height:42px}.flowarrow{transform:rotate(90deg)}}.original-meta{color:var(--muted);font-size:14px}.original-note{padding:13px 16px;border-left:3px solid var(--muted);background:var(--surface);color:var(--muted);font-size:13px;line-height:1.7;margin:12px 0 20px}.original-block h3{margin-top:25px;font-size:21px;letter-spacing:-.5px}.original-block .noteheading{margin-top:0}.original-block ol,.original-block ul{padding-left:25px;line-height:1.9}.original-block li{margin-bottom:7px}.original-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 24px}.original-stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px}.original-stat small{display:block;color:var(--muted)}.original-stat strong{display:block;font-size:clamp(24px,4vw,35px);line-height:1.3;margin-top:8px}.tablewrap{overflow-x:auto;margin:15px 0 22px}.original-table{border-collapse:collapse;width:100%;font-size:14px;text-align:left;min-width:370px}.original-table th,.original-table td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}.original-table th{background:var(--bg);font-weight:700}.original-block pre{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:16px;overflow-x:auto;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}.original-callout{margin:16px 0;padding:15px 17px;border-left:3px solid var(--accent);background:var(--soft);border-radius:0 8px 8px 0;white-space:pre-line}.original-formula{font-size:20px;text-align:center;padding:20px;font-weight:650;background:var(--bg);border-radius:8px;margin:15px 0}.simbox{border:1px solid var(--line);border-radius:12px;padding:20px;margin:22px 0}.simbox h3{margin-top:0}.simbox label{display:flex;justify-content:space-between;gap:12px;font-weight:650;margin-top:14px}.simbox input[type=range]{width:100%;accent-color:var(--accent);margin:12px 0}.simbox select{padding:8px 12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:7px}.simbar{height:15px;background:var(--line);border-radius:8px;overflow:hidden;margin:10px 0}.simbar>div{height:100%;background:var(--accent);transition:width .1s}.simbox .original-stats{margin:14px 0}.simstatus{font-size:14px;font-weight:700;margin:10px 0}.simcaption{font-size:13px!important;color:var(--muted)}@media(max-width:550px){.original-stat{padding:12px}.original-table th,.original-table td{padding:9px}.simbox{padding:15px}.original-block h3{font-size:19px}}.orig-timeline{list-style:none;padding:0 0 0 12px!important;margin:16px 0 25px;border-left:2px solid var(--line)}.orig-timeline li{position:relative;padding:0 0 18px 15px}.orig-timeline li:before{content:'';position:absolute;left:-18px;top:6px;width:10px;height:10px;background:var(--accent);border-radius:50%}.orig-timeline li small,.orig-timeline li strong{display:block}.orig-timeline li small{font-size:13px;color:var(--muted);margin-bottom:3px}.orig-timeline li p{margin:5px 0 0}.agentchart svg{display:block;width:100%;height:auto}.agentpoints{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;text-align:center;font-variant-numeric:tabular-nums}.agentpoints small,.agentpoints strong{display:block;overflow-wrap:anywhere}.agentpoints small{color:var(--muted)}.agentpoints strong{font-size:13px}.original-intro{margin:18px 0!important}.original-block p code{padding:2px 5px;background:var(--bg);border-radius:4px;font-size:.9em}.original-stat strong{overflow-wrap:anywhere}.poolcells{display:flex;flex-direction:column;gap:5px}.pooldots{display:flex;gap:4px;flex-wrap:wrap;justify-content:center}.pooldots i{width:14px;height:14px;border:1px solid var(--accent);background:var(--soft);border-radius:4px}.pooldots i.busy{background:var(--accent)}.statuslist{border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:16px 0}.statusrow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px;border-bottom:1px solid var(--line)}.statusrow:last-child{border:0}.statusrow strong,.statusrow small{display:block}.statusrow small{color:var(--muted)}.statuspill{font-size:12px;font-weight:700;padding:4px 8px;border-radius:5px;white-space:nowrap}.statuspill.ok{color:var(--accent);background:var(--soft)}.statuspill.fail{color:#b45309;background:#fff3df}.statuspill.pending{color:var(--muted);background:var(--bg)}.original-stat.wide{grid-column:1/-1}.studycheck .checkline{display:flex;align-items:flex-start;justify-content:flex-start;font-weight:400;gap:10px;cursor:pointer}.checkline input{accent-color:var(--accent);margin:6px 0 0;width:17px;height:17px;flex-shrink:0}.checkline:has(input:checked) span{color:var(--muted)}.studycheck .simbar{margin-bottom:18px}.privacy-grid,.principle-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.principle-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.principle-grid .flowpanel p{font-size:14px}.architecture{display:grid;gap:8px;text-align:center}.architecture .flowarrow{justify-self:center}.chartlegend{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin-bottom:12px}.chartlegend span{display:flex;align-items:center;gap:6px}.chartlegend i{width:20px;height:3px;background:var(--accent);display:inline-block}.chartlegend .legendnormal{background:var(--muted)}.policy-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(120px,1fr);gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.policy-row small,.policy-row strong{display:block;overflow-wrap:anywhere}.policy-row small{color:var(--muted);font-family:monospace}.policy-row select{width:100%;padding:9px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}.storage-policy .primary{margin-top:16px}.storage-policy .simcaption{margin-top:12px}.simbox details{margin-top:12px}.simbox summary{cursor:pointer;color:var(--muted);font-size:13px}@media(max-width:550px){.principle-grid{grid-template-columns:1fr}.policy-row{gap:8px}.privacy-grid .flowpanel{padding:10px}}</style></head><body><header class="top"><div class="wrap"><a class="brand" href="#"><span class="logo">&gt;_</span> DAILY BACKEND INSIGHT</a><button id="theme" aria-label="화면 테마 변경">◐ 테마</button></div></header><div id="hero" class="hero"><div class="wrap"><div><div class="kicker">READ · THINK · BUILD</div><h1>기술 뉴스에서<br>개발자의 사고로.</h1><p>실제 사건을 이해하고, CS 개념을 연결하고, 나만의 시스템 설계를 고민하는 개발자를 위한 학습 아카이브. 매주 월요일 오전 8시 발행.</p></div><div class="hero-meta"><div><b id="total">9</b><small>인사이트</small></div><div><b>20</b><small>분 / 학습 목표</small></div><div><b>3</b><small>실전 질문 / 글</small></div></div></div></div><main class="wrap main" id="main"><div id="listing"><div class="sectionhead"><div><h2>인사이트 아카이브</h2><p>2026.11.25부터 · 최신순</p></div><p id="count" aria-live="polite"></p></div><div class="search"><input id="query" type="search" placeholder="이슈, 기술, CS 개념 검색..." aria-label="인사이트 검색"><button class="smallbtn" id="savedOnly">☆ 북마크</button></div><div id="filters" class="filters"></div><div id="cards" class="grid"></div><p class="notice">사건 배경부터 CS 동작 원리, 실제 설계 문제까지 함께 공부하세요. 사건 정보와 설명용 가상 사례를 구분하며 각 글에 참고 출처를 제공합니다.</p></div><div id="detail" class="article hidden"></div></main><footer class="foot"><div class="wrap">DAILY BACKEND INSIGHT · 실제 사례 기반 CS 학습 · 개인 노트와 북마크는 현재 브라우저에만 저장됩니다.</div><div class="wrap" style="font-size:12px;margin-top:8px">#001~004는 채팅 원문 보존본으로 복원했습니다. #005~009는 상세 개정본입니다. 원문 자료의 검증 한계는 각 글의 안내를 참고하세요. 실전 문제는 가상 시나리오입니다.</div></footer><script id="data" type="application/json">[
+.article{max-width:920px}.article section{padding:30px 34px}.article p{line-height:1.9;font-size:16px;margin:0 0 16px;overflow-wrap:anywhere}.article h2{font-size:23px;margin-bottom:22px}.article h3{font-size:18px;margin:14px 0 8px;line-height:1.5}.article .concept{padding:18px 0}.article .concept p{margin-bottom:12px}.article .concept p:last-child{margin-bottom:0}.sectionnav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}.sectionnav button{font-size:12px;background:var(--surface);color:var(--accent);border:1px solid var(--line);padding:7px 11px;border-radius:7px}.flowpanel{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:16px;margin:18px 0}.flowpanel h3{font-size:13px;margin:0 0 11px;color:var(--muted)}.flowsteps{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap}.flowstep{flex:1;min-width:110px;display:grid;place-items:center;text-align:center;padding:10px 8px;background:var(--surface);border:1px solid var(--line);border-radius:8px;font-size:13px;font-weight:650}.flowarrow{align-self:center;color:var(--accent);font-size:17px}.question label{font-size:16px;line-height:1.8}.article .meta{font-size:13px}.article section{scroll-margin-top:20px}@media(max-width:550px){.article section{padding:20px}.article p{font-size:15px}.flowsteps{flex-direction:column;gap:5px}.flowstep{min-height:42px}.flowarrow{transform:rotate(90deg)}}.original-meta{color:var(--muted);font-size:14px}.original-note{padding:13px 16px;border-left:3px solid var(--muted);background:var(--surface);color:var(--muted);font-size:13px;line-height:1.7;margin:12px 0 20px}.original-block h3{margin-top:25px;font-size:21px;letter-spacing:-.5px}.original-block .noteheading{margin-top:0}.original-block ol,.original-block ul{padding-left:25px;line-height:1.9}.original-block li{margin-bottom:7px}.original-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 24px}.original-stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px}.original-stat small{display:block;color:var(--muted)}.original-stat strong{display:block;font-size:clamp(24px,4vw,35px);line-height:1.3;margin-top:8px}.tablewrap{overflow-x:auto;margin:15px 0 22px}.original-table{border-collapse:collapse;width:100%;font-size:14px;text-align:left;min-width:370px}.original-table th,.original-table td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}.original-table th{background:var(--bg);font-weight:700}.original-block pre{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:16px;overflow-x:auto;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}.original-callout{margin:16px 0;padding:15px 17px;border-left:3px solid var(--accent);background:var(--soft);border-radius:0 8px 8px 0;white-space:pre-line}.original-formula{font-size:20px;text-align:center;padding:20px;font-weight:650;background:var(--bg);border-radius:8px;margin:15px 0}.simbox{border:1px solid var(--line);border-radius:12px;padding:20px;margin:22px 0}.simbox h3{margin-top:0}.simbox label{display:flex;justify-content:space-between;gap:12px;font-weight:650;margin-top:14px}.simbox input[type=range]{width:100%;accent-color:var(--accent);margin:12px 0}.simbox select{padding:8px 12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:7px}.simbar{height:15px;background:var(--line);border-radius:8px;overflow:hidden;margin:10px 0}.simbar>div{height:100%;background:var(--accent);transition:width .1s}.simbox .original-stats{margin:14px 0}.simstatus{font-size:14px;font-weight:700;margin:10px 0}.simcaption{font-size:13px!important;color:var(--muted)}@media(max-width:550px){.original-stat{padding:12px}.original-table th,.original-table td{padding:9px}.simbox{padding:15px}.original-block h3{font-size:19px}}.orig-timeline{list-style:none;padding:0 0 0 12px!important;margin:16px 0 25px;border-left:2px solid var(--line)}.orig-timeline li{position:relative;padding:0 0 18px 15px}.orig-timeline li:before{content:'';position:absolute;left:-18px;top:6px;width:10px;height:10px;background:var(--accent);border-radius:50%}.orig-timeline li small,.orig-timeline li strong{display:block}.orig-timeline li small{font-size:13px;color:var(--muted);margin-bottom:3px}.orig-timeline li p{margin:5px 0 0}.agentchart svg{display:block;width:100%;height:auto}.agentpoints{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;text-align:center;font-variant-numeric:tabular-nums}.agentpoints small,.agentpoints strong{display:block;overflow-wrap:anywhere}.agentpoints small{color:var(--muted)}.agentpoints strong{font-size:13px}.original-intro{margin:18px 0!important}.original-block p code{padding:2px 5px;background:var(--bg);border-radius:4px;font-size:.9em}.original-stat strong{overflow-wrap:anywhere}.poolcells{display:flex;flex-direction:column;gap:5px}.pooldots{display:flex;gap:4px;flex-wrap:wrap;justify-content:center}.pooldots i{width:14px;height:14px;border:1px solid var(--accent);background:var(--soft);border-radius:4px}.pooldots i.busy{background:var(--accent)}.statuslist{border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:16px 0}.statusrow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px;border-bottom:1px solid var(--line)}.statusrow:last-child{border:0}.statusrow strong,.statusrow small{display:block}.statusrow small{color:var(--muted)}.statuspill{font-size:12px;font-weight:700;padding:4px 8px;border-radius:5px;white-space:nowrap}.statuspill.ok{color:var(--accent);background:var(--soft)}.statuspill.fail{color:#b45309;background:#fff3df}.statuspill.pending{color:var(--muted);background:var(--bg)}.original-stat.wide{grid-column:1/-1}.studycheck .checkline{display:flex;align-items:flex-start;justify-content:flex-start;font-weight:400;gap:10px;cursor:pointer}.checkline input{accent-color:var(--accent);margin:6px 0 0;width:17px;height:17px;flex-shrink:0}.checkline:has(input:checked) span{color:var(--muted)}.studycheck .simbar{margin-bottom:18px}.privacy-grid,.principle-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.principle-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.principle-grid .flowpanel p{font-size:14px}.architecture{display:grid;gap:8px;text-align:center}.architecture .flowarrow{justify-self:center}.chartlegend{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin-bottom:12px}.chartlegend span{display:flex;align-items:center;gap:6px}.chartlegend i{width:20px;height:3px;background:var(--accent);display:inline-block}.chartlegend .legendnormal{background:var(--muted)}.policy-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(120px,1fr);gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.policy-row small,.policy-row strong{display:block;overflow-wrap:anywhere}.policy-row small{color:var(--muted);font-family:monospace}.policy-row select{width:100%;padding:9px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}.storage-policy .primary{margin-top:16px}.storage-policy .simcaption{margin-top:12px}.simbox details{margin-top:12px}.simbox summary{cursor:pointer;color:var(--muted);font-size:13px}@media(max-width:550px){.principle-grid{grid-template-columns:1fr}.policy-row{gap:8px}.privacy-grid .flowpanel{padding:10px}}.tokenrow{margin:13px 0}.tokenrow small{display:block;color:var(--muted);font-weight:600;margin-bottom:7px}.tokenline{display:flex;gap:6px;flex-wrap:wrap}.tok{padding:9px 10px;border-radius:6px;font-size:12px;font-weight:650;border:1px solid var(--line);overflow-wrap:anywhere}.tok.shared{background:var(--soft);color:var(--accent);border-color:var(--accent)}.tok.fresh{background:var(--bg);color:var(--ink)}.tokenpanel .chartlegend{margin-top:14px}.chartlegend .legendcache{background:var(--accent)}.chartlegend .legendfresh{background:var(--muted)}.cachechosen{border:2px solid var(--accent)!important;background:var(--soft)!important}.attention-equation{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px;font-family:Georgia,serif;font-size:clamp(14px,3.2vw,21px);padding:22px 8px;background:var(--bg);border:1px solid var(--line);border-radius:10px;margin:16px 0}.mathfrac{display:inline-flex;flex-direction:column;align-items:center;text-align:center;min-width:55px}.mathfrac>span:first-child{border-bottom:1px solid currentColor;padding:0 9px 3px}.mathfrac>span:last-child{padding-top:3px}.mathbracket{font-size:2em}.gpu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.gpu-card{padding:13px;min-width:0}.gpu-card h3{font-size:16px;margin-top:0}.metriclabel{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted)}.metriclabel strong{color:var(--ink);white-space:nowrap}.simbar .loadbar{background:var(--muted)}.costcomparison{margin:22px 0}.cache-sim .simbar{margin:8px 0 16px}@media(max-width:650px){.gpu-grid{grid-template-columns:1fr}.gpu-card h3{font-size:17px}.tokenline{gap:5px}.tok{padding:7px 8px}}</style></head><body><header class="top"><div class="wrap"><a class="brand" href="#"><span class="logo">&gt;_</span> DAILY BACKEND INSIGHT</a><button id="theme" aria-label="화면 테마 변경">◐ 테마</button></div></header><div id="hero" class="hero"><div class="wrap"><div><div class="kicker">READ · THINK · BUILD</div><h1>기술 뉴스에서<br>개발자의 사고로.</h1><p>실제 사건을 이해하고, CS 개념을 연결하고, 나만의 시스템 설계를 고민하는 개발자를 위한 학습 아카이브. 매주 월요일 오전 8시 발행.</p></div><div class="hero-meta"><div><b id="total">9</b><small>인사이트</small></div><div><b>20</b><small>분 / 학습 목표</small></div><div><b>3</b><small>실전 질문 / 글</small></div></div></div></div><main class="wrap main" id="main"><div id="listing"><div class="sectionhead"><div><h2>인사이트 아카이브</h2><p>2026.11.25부터 · 최신순</p></div><p id="count" aria-live="polite"></p></div><div class="search"><input id="query" type="search" placeholder="이슈, 기술, CS 개념 검색..." aria-label="인사이트 검색"><button class="smallbtn" id="savedOnly">☆ 북마크</button></div><div id="filters" class="filters"></div><div id="cards" class="grid"></div><p class="notice">사건 배경부터 CS 동작 원리, 실제 설계 문제까지 함께 공부하세요. 사건 정보와 설명용 가상 사례를 구분하며 각 글에 참고 출처를 제공합니다.</p></div><div id="detail" class="article hidden"></div></main><footer class="foot"><div class="wrap">DAILY BACKEND INSIGHT · 실제 사례 기반 CS 학습 · 개인 노트와 북마크는 현재 브라우저에만 저장됩니다.</div><div class="wrap" style="font-size:12px;margin-top:8px">#001~005는 채팅 원문 보존본으로 복원했습니다. #006~009는 상세 개정본입니다. 원문 자료의 검증 한계는 각 글의 안내를 참고하세요. 실전 문제는 가상 시나리오입니다.</div></footer><script id="data" type="application/json">[
   {
     "id": 1,
     "date": "2026-11-25",
@@ -2950,8 +2950,8 @@
     "id": 5,
     "date": "2026-11-29",
     "category": "AI / Agent",
-    "title": "LLM 캐시를 고려하는 로드 밸런싱",
-    "description": "같은 LLM도 요청을 어느 GPU 서버로 보내느냐에 따라 달라진다.",
+    "title": "AWS, LLM의 KV Cache를 고려하는 로드 밸런싱 기술 도입",
+    "description": "같은 LLM을 사용하더라도 백엔드 아키텍처에 따라 응답 속도가 달라질 수 있을까?",
     "event": "2026.11.16 AWS 기능 발표",
     "facts": "【배경】 Amazon SageMaker AI는 머신러닝 모델을 학습시키고 추론 서비스를 운영할 수 있는 관리형 서비스다. LLM을 직접 배포하면 애플리케이션의 질문을 받아 여러 GPU 서버에서 답변을 생성한다. GPU를 여러 대 두는 이유는 한 서버의 계산량과 메모리 용량에 한계가 있기 때문이다.\n\n【기존 방식의 문제】 AI Agent는 한 사용자 요청을 해결하면서 LLM을 여러 번 호출한다. 그때마다 같은 시스템 프롬프트, 도구 정의와 일부 대화 내용이 반복될 수 있다. RAG 역시 같은 영화나 문서에 대한 설명을 반복적으로 프롬프트에 포함할 수 있다. LLM은 답변을 생성하기 전에 입력을 먼저 처리해야 하므로 동일한 입력 부분을 반복 계산하면 시간이 들고 GPU 자원을 사용한다.\n\n【실제 업데이트】 AWS는 2026년 11월 16일 SageMaker AI 실시간 추론 엔드포인트에 KV cache-aware routing 지원을 발표했다. 핵심은 요청을 여러 모델 서버 중 하나로 보내는 과정에서 재사용할 수 있는 캐시를 고려한다는 점이다. 이 글은 출시 공지에 근거하며 실제 모든 모델의 성능이 특정 비율만큼 좋아진다는 의미는 아니다.\n\n【왜 로드 밸런서가 중요할까?】 설명용으로 GPU 서버 A가 공통 프롬프트를 이미 처리해 KV Cache를 가지고 있고, 서버 B에는 해당 캐시가 없다고 가정하자. 일반적인 순환 분배는 B로 요청을 보내 다시 계산하게 만들 수 있다. 하지만 A에 너무 많은 요청이 기다리고 있다면 B가 오히려 더 빠를 수도 있다. 캐시 활용률과 서버 대기 시간을 동시에 고려해야 하는 문제가 생긴다.",
     "analysis": "【확인된 사실과 추론】 AWS가 캐시를 고려하는 라우팅 기능을 출시했다는 점은 공식 공지에서 확인했다. 서버별 대기 시간, 캐시 일치율과 성능 수치는 아래에서 설명하는 가상 상황이다. 제공자의 벤치마크 결과를 모든 서비스에 일반화하지 않는다.\n\n【개발자 관점】 외부 LLM API를 쓰는 FastAPI 서비스에서는 GPU 라우터를 직접 관리하지 않는 경우가 많다. 대신 프롬프트 구성, 토큰 사용량과 지연 시간을 관찰할 수 있다. 자체 모델을 운영하면 캐시 메모리와 라우팅 알고리즘까지 선택할 수 있지만 인프라 운영 비용도 늘어난다. 평균 지연, p95·p99(각각 요청의 95%·99%가 해당 시간 이내에 완료되는 경계), 처리량과 비용 사이의 균형이 중요하다.",
@@ -3008,7 +3008,1051 @@
           "첫 토큰 응답"
         ]
       }
-    ]
+    ],
+    "original": {
+      "heading": "데일리 백엔드 인사이트 #005",
+      "subtitle": "2026년 11월 29일 일요일 · AI 인프라 / LLM 성능 최적화",
+      "note": "아래는 사용자가 제공한 채팅 원문의 보존본입니다. 발표 날짜, 제품명, 벤치마크와 업계 수치 및 출처 링크는 이번 복원 과정에서 독립적으로 재검증하지 않았습니다. 누락된 구조도와 그래프는 설명용으로 재현했습니다. Q3 그래프의 P50·P95 세부 값은 이번 복사본에 남아 있지 않아 이전 학습 기록을 참고한 가상 예시 값으로 표시했습니다. 실습은 현재 브라우저에 저장되며 LLM 평가 기능은 연동하지 않았습니다.",
+      "intro": "지난 4일 동안 장애 대응, Agent 보안, 데이터 정합성, 개인정보 보호를 다뤘으니 오늘은 **AI 서비스의 응답 속도와 운영 비용을 최적화하는 기술**을 공부해 보자.",
+      "sections": [
+        {
+          "title": "1. 오늘의 이슈 — AWS, LLM의 KV Cache를 고려하는 로드 밸런싱 기술 도입",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "같은 LLM을 사용하더라도 백엔드 아키텍처에 따라 응답 속도가 달라질 수 있을까?"
+            },
+            {
+              "type": "callout",
+              "text": "난이도 ★★★★☆ · 학습 시간 15~20분"
+            },
+            {
+              "type": "stats",
+              "items": [
+                [
+                  "기술 출시 및 발표일",
+                  "2026.11.16"
+                ],
+                [
+                  "관련 서비스",
+                  "Amazon SageMaker AI"
+                ],
+                [
+                  "핵심 기술",
+                  "KV Cache-aware Routing"
+                ],
+                [
+                  "최적화 대상",
+                  "GPU 연산량 및 응답 지연"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "2026년 11월 16일, AWS는 Amazon SageMaker AI의 실시간 추론 엔드포인트에 KV Cache-aware Routing 기능을 도입했다고 발표했어."
+            },
+            {
+              "type": "p",
+              "text": "기존의 일반적인 로드 밸런싱 방식과 달리, LLM이 이전에 처리했던 프롬프트의 캐시가 어느 추론 서버에 저장되어 있는지 고려해서 요청을 전달하는 기술이야."
+            },
+            {
+              "type": "link",
+              "name": "AWS",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-kv-cache-routing/"
+            },
+            {
+              "type": "h3",
+              "text": "최근 AI 업계의 기술 동향"
+            },
+            {
+              "type": "table",
+              "headers": [
+                "발표일",
+                "기업",
+                "기술 업데이트"
+              ],
+              "rows": [
+                [
+                  "2026.09.22",
+                  "OpenAI",
+                  "GPT-6 프롬프트 캐싱 개선"
+                ],
+                [
+                  "2026.10.23",
+                  "DigitalOcean",
+                  "서버리스 추론 프롬프트 캐싱 정식 제공"
+                ],
+                [
+                  "2026.11.16",
+                  "AWS",
+                  "SageMaker KV Cache-aware Routing 지원"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "OpenAI +2 (원문 인용 표시; 아래 출처 참고)"
+            },
+            {
+              "type": "p",
+              "text": "DigitalOcean은 자체 테스트에서 일부 주요 모델의 캐시 적중률이 85~95%에 달했으며, 지원 모델에 따라 캐시된 입력 토큰 비용을 최대 90% 절감할 수 있다고 발표했어."
+            },
+            {
+              "type": "p",
+              "text": "다만 이는 DigitalOcean의 자체 테스트 및 요금 정책이지, AWS의 성능 측정 결과나 모든 AI 서비스에서 보장되는 수치는 아니야."
+            },
+            {
+              "type": "p",
+              "text": "오늘은 이러한 기술이 왜 필요한지, 그리고 AI 백엔드 개발자가 어떻게 활용할 수 있는지 살펴볼 거야."
+            }
+          ]
+        },
+        {
+          "title": "2. 기존 LLM 서버에는 어떤 문제가 있었을까?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "AI Agent가 여행 일정을 생성하기 위해 LLM을 반복적으로 호출한다고 가정해 보자."
+            },
+            {
+              "type": "tokenrows",
+              "title": "가상의 AI Agent 프롬프트 구성",
+              "rows": [
+                {
+                  "label": "첫 번째 LLM 호출",
+                  "tokens": [
+                    "시스템 프롬프트",
+                    "도구 정의",
+                    "사용자 요청"
+                  ],
+                  "shared": 3
+                },
+                {
+                  "label": "두 번째 LLM 호출",
+                  "tokens": [
+                    "시스템 프롬프트",
+                    "도구 정의",
+                    "사용자 요청",
+                    "결과 1"
+                  ],
+                  "shared": 3
+                },
+                {
+                  "label": "세 번째 LLM 호출",
+                  "tokens": [
+                    "시스템 프롬프트",
+                    "도구 정의",
+                    "사용자 요청",
+                    "결과 1",
+                    "결과 2"
+                  ],
+                  "shared": 4
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "호출할 때마다 이전 입력 내용이 반복되고 새로운 실행 결과가 추가되는 구조야."
+            },
+            {
+              "type": "p",
+              "text": "AI Agent는 한 번의 사용자 요청을 처리하기 위해 LLM을 여러 번 호출할 수 있어. 이 과정에서 시스템 프롬프트, 도구 정의, 이전 대화 내용 등이 반복적으로 전달되지."
+            },
+            {
+              "type": "p",
+              "text": "캐시가 없다면 LLM은 이미 처리했던 입력 내용도 다시 연산해야 해."
+            },
+            {
+              "type": "p",
+              "text": "그런데 서버를 여러 대 운영하면 또 다른 문제가 발생해."
+            },
+            {
+              "type": "h3",
+              "text": "기존 로드 밸런싱의 문제"
+            },
+            {
+              "type": "routingdiagram",
+              "mode": "old"
+            },
+            {
+              "type": "p",
+              "text": "서버 1에 재사용 가능한 캐시가 있지만 새로운 요청이 서버 2로 전달되는 가상의 상황."
+            },
+            {
+              "type": "p",
+              "text": "로드 밸런서가 서버의 부하만 고려한다면 이미 연산 결과를 가지고 있는 서버가 아닌 다른 서버로 요청을 전달할 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "AWS가 이번에 개선한 부분이 바로 이러한 **분산 환경에서의 캐시 활용 문제**야."
+            }
+          ]
+        },
+        {
+          "title": "3. 오늘 알아야 할 CS 배경지식",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "CS ① Prefill & Decode (LLM 추론 과정)"
+            },
+            {
+              "type": "p",
+              "text": "LLM이 답변을 생성하는 과정은 크게 두 단계로 나눌 수 있어."
+            },
+            {
+              "type": "tokenrows",
+              "title": "Prefill — 입력 프롬프트 처리",
+              "rows": [
+                {
+                  "label": "입력 토큰",
+                  "tokens": [
+                    "너는",
+                    "여행",
+                    "전문",
+                    "AI",
+                    "이다"
+                  ],
+                  "shared": 5
+                }
+              ],
+              "caption": "입력 토큰을 처리하고 답변 생성에 필요한 내부 상태를 계산하는 단계"
+            },
+            {
+              "type": "tokenrows",
+              "title": "Decode — 새로운 토큰 생성",
+              "rows": [
+                {
+                  "label": "출력 토큰 (순차 생성)",
+                  "tokens": [
+                    "안녕",
+                    "하세요",
+                    "!",
+                    "여행",
+                    "일정을"
+                  ],
+                  "shared": 0
+                }
+              ],
+              "caption": "앞서 처리한 내용을 바탕으로 새로운 토큰을 순차적으로 생성하는 단계"
+            },
+            {
+              "type": "table",
+              "headers": [
+                "구분",
+                "Prefill",
+                "Decode"
+              ],
+              "rows": [
+                [
+                  "처리 대상",
+                  "입력 프롬프트",
+                  "출력 토큰"
+                ],
+                [
+                  "동작 방식",
+                  "입력 토큰을 병렬적으로 처리",
+                  "일반적으로 토큰을 순차 생성"
+                ],
+                [
+                  "주요 병목",
+                  "연산량",
+                  "메모리 대역폭 등"
+                ],
+                [
+                  "관련 성능 지표",
+                  "TTFT",
+                  "TPOT"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "TTFT(Time To First Token)는 요청을 보낸 후 첫 번째 출력 토큰을 받기까지 걸리는 시간이야. 실제 측정 범위에 따라 네트워크 지연, 요청 대기 시간, Prefill 연산 등이 포함돼."
+            },
+            {
+              "type": "p",
+              "text": "TPOT(Time Per Output Token)는 첫 토큰 이후 출력 토큰 하나를 생성하는 데 걸리는 평균 시간을 의미해."
+            },
+            {
+              "type": "p",
+              "text": "프롬프트 캐싱은 주로 Prefill 과정에서 발생하는 반복 연산을 줄이는 기술이야. 새로운 출력 토큰을 생성하는 Decode 과정 자체를 줄여 주는 기술은 아니야."
+            },
+            {
+              "type": "link",
+              "name": "vLLM",
+              "url": "https://docs.vllm.ai/en/latest/features/automatic_prefix_caching/"
+            },
+            {
+              "type": "h3",
+              "text": "CS ② KV Cache (Key-Value Cache)"
+            },
+            {
+              "type": "p",
+              "text": "Transformer의 Attention 연산을 이해하면 KV Cache가 무엇인지 알 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "Attention에서는 토큰을 처리할 때 Query, Key, Value라는 벡터를 사용해."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "구성 요소",
+                "직관적인 의미"
+              ],
+              "rows": [
+                [
+                  "Query (Q)",
+                  "현재 토큰이 어떤 정보를 참고할 것인가?"
+                ],
+                [
+                  "Key (K)",
+                  "각 토큰이 어떤 정보와 관련되어 있는가?"
+                ],
+                [
+                  "Value (V)",
+                  "실제로 참고할 정보는 무엇인가?"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Attention의 기본 수식은 다음과 같아."
+            },
+            {
+              "type": "attentionformula"
+            },
+            {
+              "type": "p",
+              "text": "지금 단계에서는 수식을 완벽하게 이해하기보다, 새로운 토큰을 생성할 때 이전 토큰의 Key와 Value가 다시 필요하다는 점에 집중하면 돼."
+            },
+            {
+              "type": "tokenrows",
+              "title": "KV Cache가 없는 경우",
+              "rows": [
+                {
+                  "label": "단계 1",
+                  "tokens": [
+                    "T1",
+                    "T2",
+                    "T3"
+                  ],
+                  "shared": 0
+                },
+                {
+                  "label": "단계 2",
+                  "tokens": [
+                    "T1",
+                    "T2",
+                    "T3",
+                    "T4"
+                  ],
+                  "shared": 0
+                },
+                {
+                  "label": "단계 3",
+                  "tokens": [
+                    "T1",
+                    "T2",
+                    "T3",
+                    "T4",
+                    "T5"
+                  ],
+                  "shared": 0
+                }
+              ],
+              "caption": "이전 토큰의 K, V까지 반복 계산"
+            },
+            {
+              "type": "tokenrows",
+              "title": "KV Cache가 있는 경우",
+              "rows": [
+                {
+                  "label": "단계 1",
+                  "tokens": [
+                    "T1",
+                    "T2",
+                    "T3"
+                  ],
+                  "shared": 0
+                },
+                {
+                  "label": "단계 2",
+                  "tokens": [
+                    "T1",
+                    "T2",
+                    "T3",
+                    "T4"
+                  ],
+                  "shared": 3
+                },
+                {
+                  "label": "단계 3",
+                  "tokens": [
+                    "T1",
+                    "T2",
+                    "T3",
+                    "T4",
+                    "T5"
+                  ],
+                  "shared": 4
+                }
+              ],
+              "legend": [
+                "기존 K, V 재사용",
+                "새로운 K, V 계산"
+              ]
+            },
+            {
+              "type": "p",
+              "text": "KV Cache는 이미 계산한 Key와 Value를 메모리에 저장해 두고 재사용하는 방식이야. 기존 K, V를 재사용하더라도 새로운 Query와 이전 토큰 간의 Attention 연산은 여전히 필요해."
+            },
+            {
+              "type": "p",
+              "text": "여기서 주의할 점은 일반적인 Redis 캐시와 KV Cache는 서로 다른 개념이라는 거야."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "구분",
+                "Redis 캐시",
+                "LLM KV Cache"
+              ],
+              "rows": [
+                [
+                  "저장 대상",
+                  "조회 결과, 세션, 객체 등",
+                  "Attention 연산의 내부 텐서"
+                ],
+                [
+                  "주요 저장 위치",
+                  "일반적으로 RAM",
+                  "일반적으로 GPU 메모리"
+                ],
+                [
+                  "목적",
+                  "DB 및 API 호출 감소",
+                  "LLM 반복 연산 감소"
+                ],
+                [
+                  "관리 주체",
+                  "애플리케이션 및 캐시 서버",
+                  "LLM 추론 엔진"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "KV Cache에서 KV는 Redis의 Key-Value 자료구조가 아니라 Transformer의 Key와 Value를 의미해."
+            },
+            {
+              "type": "h3",
+              "text": "CS ③ Prefix Caching (프롬프트 접두부 캐싱)"
+            },
+            {
+              "type": "p",
+              "text": "KV Cache를 서로 다른 LLM 요청 사이에서도 재사용하는 기술이야."
+            },
+            {
+              "type": "p",
+              "text": "일반적으로 앞부분의 토큰이 동일한 프롬프트끼리 기존 연산 결과를 공유할 수 있어."
+            },
+            {
+              "type": "h3",
+              "text": "프롬프트의 순서에 따른 캐시 활용 차이"
+            },
+            {
+              "type": "tokenrows",
+              "title": "구조 A — 공통 내용이 앞에 위치",
+              "rows": [
+                {
+                  "label": "요청 A",
+                  "tokens": [
+                    "시스템 프롬프트",
+                    "공통 문서",
+                    "질문 A"
+                  ],
+                  "shared": 2
+                },
+                {
+                  "label": "요청 B",
+                  "tokens": [
+                    "시스템 프롬프트",
+                    "공통 문서",
+                    "질문 B"
+                  ],
+                  "shared": 2
+                }
+              ],
+              "caption": "공통 앞부분의 연산 결과 재사용 가능"
+            },
+            {
+              "type": "tokenrows",
+              "title": "구조 B — 변경되는 내용이 앞에 위치",
+              "rows": [
+                {
+                  "label": "요청 A",
+                  "tokens": [
+                    "질문 A",
+                    "시스템 프롬프트",
+                    "공통 문서"
+                  ],
+                  "shared": 0
+                },
+                {
+                  "label": "요청 B",
+                  "tokens": [
+                    "질문 B",
+                    "시스템 프롬프트",
+                    "공통 문서"
+                  ],
+                  "shared": 0
+                }
+              ],
+              "caption": "뒤쪽 내용이 같더라도 앞부분이 다르면 해당 부분부터 재사용하기 어려움"
+            },
+            {
+              "type": "p",
+              "text": "vLLM에서는 프롬프트를 여러 블록으로 나누고 앞선 토큰의 정보까지 반영한 해시값을 이용해 재사용 가능한 캐시 블록을 찾는 방식을 사용해."
+            },
+            {
+              "type": "link",
+              "name": "vLLM",
+              "url": "https://docs.vllm.ai/en/v0.13.0/design/prefix_caching/"
+            },
+            {
+              "type": "p",
+              "text": "따라서 프롬프트 엔지니어링은 단순히 AI의 답변 품질을 높이는 것뿐만 아니라 시스템 성능에도 영향을 줄 수 있어."
+            },
+            {
+              "type": "sim",
+              "kind": "promptCache"
+            },
+            {
+              "type": "p",
+              "text": "최초 호출은 캐시가 없다고 가정했어. 실제 요금은 모델별 정책, 캐시 유지 시간, 최소 토큰 조건 등에 따라 달라져. SageMaker GPU 인스턴스의 실제 요금 계산 방식은 아니야."
+            },
+            {
+              "type": "p",
+              "text": "LLM 호출 횟수와 캐시 적중률을 바꿔 보면서 반복적인 Agent 실행에서 캐싱이 얼마나 중요한지 확인해 봐."
+            },
+            {
+              "type": "h3",
+              "text": "CS ④ Load Balancing & Cache Locality (로드 밸런싱과 캐시 지역성)"
+            },
+            {
+              "type": "p",
+              "text": "로드 밸런싱은 여러 서버에 요청을 분산하여 특정 서버에 부하가 집중되지 않도록 하는 기술이야."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "알고리즘",
+                "요청 분배 기준"
+              ],
+              "rows": [
+                [
+                  "Round Robin",
+                  "서버를 순서대로 선택"
+                ],
+                [
+                  "Least Connections",
+                  "활성 연결 수가 적은 서버 선택"
+                ],
+                [
+                  "Random",
+                  "임의의 서버 선택"
+                ],
+                [
+                  "Prefix-aware Routing",
+                  "프롬프트 앞부분의 일치 여부 고려"
+                ],
+                [
+                  "KV Cache-aware Routing",
+                  "실제 캐시 보유 상태와 서버 부하 고려"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "캐시 지역성(Cache Locality)은 필요한 데이터가 이미 특정 메모리나 서버에 존재할 때 이를 재사용하는 것이 효율적이라는 개념이야."
+            },
+            {
+              "type": "h3",
+              "text": "KV Cache-aware Routing의 동작 원리"
+            },
+            {
+              "type": "routingdiagram",
+              "mode": "aware"
+            },
+            {
+              "type": "p",
+              "text": "캐시 적중과 서버 부하를 함께 고려하는 가상의 라우팅 예시. 실제 AWS 내부 선택 공식은 아님."
+            },
+            {
+              "type": "p",
+              "text": "캐시를 가장 많이 가지고 있는 서버가 항상 최적의 서버는 아니야. 해당 서버에 이미 많은 요청이 대기 중이라면 캐시를 활용해서 줄이는 연산 시간보다 대기 시간이 더 길어질 수도 있기 때문이야."
+            }
+          ]
+        },
+        {
+          "title": "4. 백엔드 개발자의 관점에서 사건 분석",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "실제 AWS의 성능 측정 결과"
+            },
+            {
+              "type": "stats",
+              "items": [
+                [
+                  "첫 토큰 응답 시간 감소",
+                  "최대 97%"
+                ],
+                [
+                  "처리량 증가",
+                  "최대 234%"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "AWS는 Llama 3.1 70B Instruct를 활용한 특정 벤치마크에서 무작위 라우팅 대비 이러한 성능 개선을 보고했어. 모든 서비스에서 보장되는 결과는 아니며, 기존 Prefix-aware Routing보다 항상 해당 수치만큼 개선된다는 의미도 아니야."
+            },
+            {
+              "type": "link",
+              "name": "Artificial Intelligence",
+              "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-real-time-endpoints-now-support-kv-cache-aware-routing/"
+            },
+            {
+              "type": "h3",
+              "text": "확인된 사실과 기술적 추론"
+            },
+            {
+              "type": "table",
+              "headers": [
+                "확인된 사실",
+                "개발자로서 고려할 문제"
+              ],
+              "rows": [
+                [
+                  "추론 서버마다 캐시 상태가 다름",
+                  "분산 캐시 상태 관리"
+                ],
+                [
+                  "GPU 메모리 부족 시 캐시 제거 발생",
+                  "메모리 용량 및 캐시 교체 정책"
+                ],
+                [
+                  "캐시 상태를 라우터에 전달함",
+                  "상태 정보 동기화와 통신 비용"
+                ],
+                [
+                  "캐시 조회가 지연되거나 일치 항목이 없으면 부하 기반 라우팅 사용",
+                  "최적화 기능 자체의 지연과 장애 대응"
+                ],
+                [
+                  "동일한 API 형식으로 새로운 라우팅 사용 가능",
+                  "클라이언트와 인프라의 책임 분리"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "AWS의 공식 발표에 따르면 지원되는 vLLM 컨테이너와 최소 2개의 인스턴스 또는 추론 컴포넌트 복제본이 필요해. 라우팅 기능 자체에는 추가 요금이 없지만 GPU 인프라 운영 비용은 별도로 발생해."
+            },
+            {
+              "type": "link",
+              "name": "AWS",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-kv-cache-routing/"
+            },
+            {
+              "type": "h3",
+              "text": "외부 LLM API 사용과 직접 모델 운영의 차이"
+            },
+            {
+              "type": "p",
+              "text": "이 부분은 AI Application Backend Developer에게 특히 중요해."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "구분",
+                "외부 LLM API 사용",
+                "직접 LLM 서버 운영"
+              ],
+              "rows": [
+                [
+                  "예시",
+                  "OpenAI API",
+                  "vLLM + GPU 서버"
+                ],
+                [
+                  "프롬프트 구성",
+                  "개발자가 관리",
+                  "개발자가 관리"
+                ],
+                [
+                  "캐시 할인 정책",
+                  "API 제공자가 결정",
+                  "자체 인프라 비용에 반영"
+                ],
+                [
+                  "GPU 서버 관리",
+                  "제공자가 담당",
+                  "직접 담당"
+                ],
+                [
+                  "라우팅 정책",
+                  "일반적으로 제공자가 관리",
+                  "직접 설계 가능"
+                ],
+                [
+                  "운영 복잡도",
+                  "상대적으로 낮음",
+                  "상대적으로 높음"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "외부 LLM API를 사용하는 프로젝트라면 GPU의 KV Cache를 직접 구현할 필요는 없어. 하지만 프롬프트 구성, 토큰 사용량, 캐시 적중률, API 호출 횟수 등은 애플리케이션 백엔드에서도 관리할 수 있는 영역이야."
+            }
+          ]
+        },
+        {
+          "title": "5. 나라면 어떻게 해결할까?",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "가상 시나리오 — 영화 분석 RAG 서비스의 성능 개선"
+            },
+            {
+              "type": "p",
+              "text": "네가 이전에 기획했던 Movie Insight RAG 프로젝트에 오늘의 기술을 적용해 보자."
+            },
+            {
+              "type": "p",
+              "text": "사용자는 영화 관람 전후에 영화의 줄거리, 등장인물, 해석, 복선 등에 관해 AI에게 질문할 수 있어. 관람 전에는 스포일러를 방지하고 관람 후에는 상세한 분석을 제공하는 서비스야."
+            },
+            {
+              "type": "ragcachearch"
+            },
+            {
+              "type": "h3",
+              "text": "서비스 운영 조건"
+            },
+            {
+              "type": "p",
+              "text": "아래 수치는 모두 사고력 훈련을 위한 가상의 설정이야."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "항목",
+                "조건"
+              ],
+              "rows": [
+                [
+                  "일일 활성 사용자",
+                  "10,000명"
+                ],
+                [
+                  "일일 LLM 호출",
+                  "200,000회"
+                ],
+                [
+                  "평균 입력 프롬프트",
+                  "10,000토큰"
+                ],
+                [
+                  "시스템 프롬프트",
+                  "2,000토큰"
+                ],
+                [
+                  "영화 관련 검색 문서",
+                  "6,000토큰"
+                ],
+                [
+                  "대화 기록 및 질문",
+                  "2,000토큰"
+                ],
+                [
+                  "GPU 추론 서버",
+                  "3대"
+                ],
+                [
+                  "현재 라우팅 방식",
+                  "Round Robin"
+                ],
+                [
+                  "현재 평균 TTFT",
+                  "3.5초"
+                ],
+                [
+                  "목표 P95 TTFT",
+                  "2초 이하"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "최근 특정 영화가 흥행하면서 동일한 영화에 대한 질문이 급격하게 증가했어. 유사한 영화 정보를 반복해서 처리하고 있지만 GPU 사용량과 응답 지연은 계속 증가하고 있어."
+            },
+            {
+              "type": "h3",
+              "text": "Q1. 프롬프트 구조 및 캐시 설계"
+            },
+            {
+              "type": "p",
+              "text": "현재 FastAPI에서는 다음과 같은 순서로 프롬프트를 생성하고 있어."
+            },
+            {
+              "type": "code",
+              "text": "prompt = (    current_time    + user_question    + conversation_history    + system_prompt    + retrieved_documents)"
+            },
+            {
+              "type": "p",
+              "text": "사용자마다 질문과 대화 기록이 다르고 `current_time`도 요청마다 달라져."
+            },
+            {
+              "type": "p",
+              "text": "너라면 프롬프트의 구성 순서를 어떻게 변경할 거야? 영화 관련 검색 문서가 질문마다 달라질 수 있다는 점과 관람 전후의 스포일러 방지 정책도 고려해 봐."
+            },
+            {
+              "type": "p",
+              "text": "단순히 캐시 적중률을 높이기 위해 RAG 검색 정확도나 답변 품질을 희생해도 되는지도 생각해 봐."
+            },
+            {
+              "type": "h3",
+              "text": "Q2. 로드 밸런싱 알고리즘 직접 설계"
+            },
+            {
+              "type": "p",
+              "text": "새로운 요청을 처리하기 위해 다음 세 서버 중 하나를 선택해야 해."
+            },
+            {
+              "type": "gpucards",
+              "servers": [
+                {
+                  "name": "GPU 서버 A",
+                  "wait": 2500,
+                  "cache": 90,
+                  "load": 95
+                },
+                {
+                  "name": "GPU 서버 B",
+                  "wait": 300,
+                  "cache": 60,
+                  "load": 40
+                },
+                {
+                  "name": "GPU 서버 C",
+                  "wait": 0,
+                  "cache": 0,
+                  "load": 10
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "모든 수치는 가정이며, 캐시가 전혀 없는 경우 Prefill에 3초가 걸린다고 가정해."
+            },
+            {
+              "type": "p",
+              "text": "너라면 어느 서버에 요청을 전달할 거야?"
+            },
+            {
+              "type": "p",
+              "text": "그리고 단순한 조건문이 아니라 여러 서버의 캐시 적중률, 대기 시간, GPU 부하를 함께 고려하는 로드 밸런싱 알고리즘을 어떻게 설계할지도 생각해 봐."
+            },
+            {
+              "type": "p",
+              "text": "실제 Prefill 연산 시간이 캐시 적중률에 정확하게 비례하지 않을 수 있다는 점도 고려하면 좋아."
+            },
+            {
+              "type": "h3",
+              "text": "Q3. 성능 검증 및 모니터링"
+            },
+            {
+              "type": "p",
+              "text": "새로운 라우팅 알고리즘을 배포한 후 다음과 같은 결과를 얻었다고 가정하자."
+            },
+            {
+              "type": "h3",
+              "text": "가상의 성능 테스트 결과"
+            },
+            {
+              "type": "ttftchart",
+              "labels": [
+                "평균",
+                "P50",
+                "P95",
+                "P99"
+              ],
+              "before": [
+                3.5,
+                3.1,
+                5.2,
+                7.5
+              ],
+              "after": [
+                1.4,
+                0.9,
+                2.8,
+                9.2
+              ]
+            },
+            {
+              "type": "table",
+              "headers": [
+                "지표",
+                "기존 → 개선"
+              ],
+              "rows": [
+                [
+                  "캐시 적중률",
+                  "25% → 85%"
+                ],
+                [
+                  "초당 처리 요청",
+                  "30 → 48"
+                ],
+                [
+                  "평균 TTFT",
+                  "3.5초 → 1.4초"
+                ],
+                [
+                  "P99 TTFT",
+                  "7.5초 → 9.2초"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "P95는 전체 요청의 95%가 해당 시간 이내에 처리됐다는 의미이고, P99는 전체 요청의 99%가 해당 시간 이내에 처리됐다는 의미야."
+            },
+            {
+              "type": "p",
+              "text": "평균 응답 속도와 캐시 적중률은 개선됐지만 일부 사용자의 응답 지연은 오히려 증가했어."
+            },
+            {
+              "type": "p",
+              "text": "너라면 이번 성능 개선을 성공했다고 판단할 거야? 추가로 어떤 지표를 수집하고, 어떤 원인부터 분석할 거야?"
+            },
+            {
+              "type": "p",
+              "text": "또한 GPU 서버를 추가하는 방법과 라우팅 알고리즘을 개선하는 방법 중 어떤 기준으로 선택할지도 고민해 봐."
+            },
+            {
+              "type": "notes",
+              "heading": "오늘의 문제 해결 노트",
+              "intro": "정확한 기술 이름보다는 설계 방식과 판단 근거를 중심으로 작성해 봐.",
+              "labels": [
+                "Q1. 프롬프트 구조 및 캐시 설계",
+                "Q2. 로드 밸런싱 알고리즘",
+                "Q3. 성능 검증 및 모니터링"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "6. 출처 및 추가 학습 자료",
+          "blocks": [
+            {
+              "type": "linktable",
+              "headers": [
+                "자료",
+                "발행일 및 내용"
+              ],
+              "rows": [
+                [
+                  "AWS 공식 기능 출시 발표",
+                  "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-kv-cache-routing/",
+                  "2026.11.16 · 기능 출시 및 지원 조건"
+                ],
+                [
+                  "AWS Machine Learning Blog",
+                  "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-real-time-endpoints-now-support-kv-cache-aware-routing/",
+                  "2026.11.17 · 기술 구조 및 성능 벤치마크"
+                ],
+                [
+                  "Data Phoenix 기술 기사",
+                  "https://dataphoenix.info/news/aws-sagemaker-kv-cache-aware-routing",
+                  "2026.11.17 · 신규 라우팅 기술 보도"
+                ],
+                [
+                  "DigitalOcean 프롬프트 캐싱",
+                  "https://www.digitalocean.com/blog/now-available-prompt-caching",
+                  "2026.10.23 · 관련 업계 기술 동향"
+                ],
+                [
+                  "vLLM Automatic Prefix Caching",
+                  "https://docs.vllm.ai/en/latest/features/automatic_prefix_caching/",
+                  "공식 기술 문서 · 캐싱 원리 및 제약"
+                ],
+                [
+                  "vLLM Prefix Caching Design",
+                  "https://docs.vllm.ai/en/v0.13.0/design/prefix_caching/",
+                  "공식 기술 문서 · 캐시 블록과 해시 구조"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "출시일과 기술 블로그 공개일은 AWS 공식 자료를 기준으로 구분했어. 성능 개선 수치는 AWS 자체 벤치마크이며 독립적으로 재현된 결과까지 확인한 것은 아니야."
+            }
+          ]
+        },
+        {
+          "title": "7. 오늘의 CS 복습 체크리스트",
+          "blocks": [
+            {
+              "type": "checklist",
+              "heading": "오늘의 학습 달성도",
+              "items": [
+                "LLM의 Prefill과 Decode 단계의 차이를 설명할 수 있다.",
+                "Redis 캐시와 LLM KV Cache의 차이를 이해했다.",
+                "프롬프트의 순서가 캐시 적중률에 영향을 주는 이유를 설명할 수 있다.",
+                "로드 밸런싱에서 캐시 지역성을 고려하는 이유를 이해했다.",
+                "평균 응답 시간과 P95, P99 응답 시간의 차이를 설명할 수 있다."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "오늘의 핵심 사고 주제",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**AI 서비스의 성능은 LLM 모델의 성능만으로 결정되지 않는다.**"
+            },
+            {
+              "type": "p",
+              "text": "동일한 모델을 사용하더라도 프롬프트 구성, 캐시 관리, 요청 분배, 메모리 관리, 백엔드 아키텍처에 따라 응답 속도와 운영 비용이 달라질 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "특히 오늘 배운 내용은 다음과 같은 기술을 연결해서 이해하는 데 의미가 있어."
+            },
+            {
+              "type": "bullets",
+              "items": [
+                "자료구조: Hash, Cache",
+                "운영체제: 메모리 관리, 캐시 지역성",
+                "네트워크: 로드 밸런싱",
+                "인공지능: Transformer, Attention, LLM Inference",
+                "백엔드: 성능 최적화, 모니터링"
+              ]
+            },
+            {
+              "type": "p",
+              "text": "오늘은 개념 학습에 8분, 문제 해결에 10분 정도 사용해 봐. 특히 Q2는 일반적인 백엔드 로드 밸런싱 지식과 LLM 추론 지식을 함께 활용해야 하는 좋은 시스템 설계 문제야."
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "id": 6,
@@ -3320,7 +4364,7 @@ function renderOriginalBlock(b,x){
  case 'formula':return '<div class="original-formula">'+E(b.text)+'</div>';
  case 'timeline':return '<ol class="orig-timeline">'+b.items.map(i=>'<li><small>'+E(i[0])+'</small><strong>'+E(i[1])+'</strong><p>'+E(i[2])+'</p></li>').join('')+'</ol>';
  case 'quote':return '<blockquote class="original-callout">'+F(b.text)+'</blockquote>';
- case 'sim':if(b.kind==='poolDrain')return poolSimHtml();if(b.kind==='agentCalls')return agentSimHtml();return b.kind==='threads'?'<div class="simbox"><h3>스레드 풀 부하 시뮬레이션</h3><p class="simcaption">슬라이더를 움직이면서 외부 서버의 응답 지연이 미치는 영향을 확인해 봐.</p><label for="simRps">초당 요청 수 <strong id="simRpsValue">500 RPS</strong></label><input id="simRps" type="range" min="50" max="1000" step="10" value="500"><label for="simMs">요청당 스레드 점유 시간 <strong id="simMsValue">700ms</strong></label><input id="simMs" type="range" min="10" max="5000" step="10" value="700"><label for="simPool">최대 스레드 수 <select id="simPool"><option>100</option><option>200</option><option selected>500</option></select></label><div class="original-stats"><div class="original-stat"><small>필요한 동시 처리 스레드</small><strong id="simNeed">350개</strong></div><div class="original-stat"><small>최대 이론적 처리량</small><strong id="simCap">714 RPS</strong></div></div><label>스레드 수요 / 최대 용량 <strong id="simRatio">70%</strong></label><div class="simbar"><div id="simFill" style="width:70%"></div></div><div id="simStatus" class="simstatus" aria-live="polite">이론상 현재 요청량 처리 가능</div></div>':'';
+ case 'sim':if(b.kind==='promptCache')return promptCacheHtml();if(b.kind==='poolDrain')return poolSimHtml();if(b.kind==='agentCalls')return agentSimHtml();return b.kind==='threads'?'<div class="simbox"><h3>스레드 풀 부하 시뮬레이션</h3><p class="simcaption">슬라이더를 움직이면서 외부 서버의 응답 지연이 미치는 영향을 확인해 봐.</p><label for="simRps">초당 요청 수 <strong id="simRpsValue">500 RPS</strong></label><input id="simRps" type="range" min="50" max="1000" step="10" value="500"><label for="simMs">요청당 스레드 점유 시간 <strong id="simMsValue">700ms</strong></label><input id="simMs" type="range" min="10" max="5000" step="10" value="700"><label for="simPool">최대 스레드 수 <select id="simPool"><option>100</option><option>200</option><option selected>500</option></select></label><div class="original-stats"><div class="original-stat"><small>필요한 동시 처리 스레드</small><strong id="simNeed">350개</strong></div><div class="original-stat"><small>최대 이론적 처리량</small><strong id="simCap">714 RPS</strong></div></div><label>스레드 수요 / 최대 용량 <strong id="simRatio">70%</strong></label><div class="simbar"><div id="simFill" style="width:70%"></div></div><div id="simStatus" class="simstatus" aria-live="polite">이론상 현재 요청량 처리 가능</div></div>':'';
 
  case 'pooldiagram':return '<div class="flowpanel"><h3>'+E(b.label)+'</h3><div class="flowsteps"><div class="flowstep">애플리케이션<br>Connection 요청</div><span class="flowarrow">→</span><div class="flowstep poolcells"><span>사용 중</span><div class="pooldots">'+Array.from({length:6},()=>'<i class="busy"></i>').join('')+'</div><span>사용 가능</span><div class="pooldots">'+Array.from({length:4},()=>'<i></i>').join('')+'</div></div><span class="flowarrow">→</span><div class="flowstep">Database</div></div></div>';
  case 'stateflow':return '<div class="flowpanel"><h3>'+E(b.label)+'</h3><div class="flowsteps"><div class="flowstep">PENDING</div><span class="flowarrow">→</span><div class="flowstep">RUNNING</div><span class="flowarrow">→</span><div class="flowstep">COMPLETED<br>FAILED<br>CANCELLED</div></div></div>';
@@ -3335,6 +4379,13 @@ function renderOriginalBlock(b,x){
  case 'principles':return '<div class="principle-grid">'+b.items.map(i=>'<div class="flowpanel"><strong>'+E(i[0])+'</strong><h3>'+E(i[1])+'</h3><p>'+E(i[2])+'</p></div>').join('')+'</div>';
  case 'privacyarchitecture':return '<div class="flowpanel"><h3>보안 개선 이전의 가상 서비스 아키텍처 (웹용 재현)</h3><div class="architecture"><div class="flowstep">사용자 / 프론트엔드</div><div class="flowarrow">↓</div><div class="privacy-grid"><div class="flowstep">Spring Boot<br>회원 · 예약 · 결제</div><div class="flowstep">FastAPI<br>AI Agent · 챗봇</div></div><div class="flowarrow">↓ 공유 관리자 계정 ↓</div><div class="flowstep">MySQL<br>회원 · 예약 · 결제 데이터</div><div class="privacy-grid"><div class="flowstep">외부 결제 대행사 (PG)</div><div class="flowstep">외부 LLM API</div></div></div></div>';
  case 'storagepolicy':return '<div class="simbox storage-policy" data-storage="'+x.id+'"><h3>'+E(b.heading)+'</h3><p>'+F(b.intro)+'</p>'+b.fields.map(i=>'<div class="policy-row"><div><strong>'+E(i[0])+'</strong><small>'+E(i[1])+'</small></div><select data-field="'+E(i[1])+'" aria-label="'+E(i[0])+' 저장 방식"><option value="">방식 선택</option>'+b.options.map(v=>'<option value="'+E(v)+'">'+E(v)+'</option>').join('')+'</select></div>').join('')+'<p class="simcaption">'+F(b.foot)+'</p><button class="primary" id="copyPolicy">저장 정책 평가 요청 복사</button><p class="simcaption">선택 내용은 현재 브라우저에만 저장됩니다. 복사한 요청을 ChatGPT에 붙여넣어 평가받을 수 있어요.</p><div class="status" id="policyStatus" aria-live="polite"></div></div>';
+
+ case 'tokenrows':return '<div class="flowpanel tokenpanel"><h3>'+E(b.title)+'</h3>'+b.rows.map(r=>'<div class="tokenrow"><small>'+E(r.label)+'</small><div class="tokenline">'+r.tokens.map((t,i)=>'<span class="tok '+(i<r.shared?'shared':'fresh')+'">'+E(t)+'</span>').join('')+'</div></div>').join('')+(b.legend?'<div class="chartlegend"><span><i class="legendcache"></i>'+E(b.legend[0])+'</span><span><i class="legendfresh"></i>'+E(b.legend[1])+'</span></div>':'')+(b.caption?'<p class="simcaption">'+E(b.caption)+'</p>':'')+'</div>';
+ case 'routingdiagram':return '<div class="flowpanel"><h3>'+(b.mode==='old'?'기존 로드 밸런싱 (설명용 재현)':'KV Cache-aware Routing (설명용 재현)')+'</h3><div class="architecture"><div class="flowstep">새로운 LLM 요청</div><div class="flowarrow">↓</div><div class="flowstep">'+(b.mode==='old'?'일반 로드 밸런서':'캐시 상태 + 서버 부하 고려')+'</div><div class="privacy-grid"><div class="flowarrow">'+(b.mode==='old'?'↙':'↓ 요청 선택 예시')+'</div><div class="flowarrow">'+(b.mode==='old'?'↓ 요청 전달':'↘')+'</div><div class="flowstep '+(b.mode==='aware'?'cachechosen':'')+'">GPU 서버 1<br>재사용 가능한 캐시 있음</div><div class="flowstep '+(b.mode==='old'?'cachechosen':'')+'">GPU 서버 2<br>해당 캐시 없음</div></div><p class="simcaption">'+(b.mode==='old'?'서버 2에서 동일한 입력을 다시 처리해야 할 수 있어.':'캐시가 있어도 대기 시간과 GPU 부하에 따라 다른 서버를 선택할 수 있어.')+'</p></div></div>';
+ case 'attentionformula':return '<div class="attention-equation" role="math" aria-label="Attention Q K V equals softmax of Q K transpose divided by square root of d k, times V"><span>Attention(Q,K,V) = softmax</span><span class="mathbracket">(</span><span class="mathfrac"><span>QK<sup>T</sup></span><span>√d<sub>k</sub></span></span><span class="mathbracket">)</span><span>V</span></div>';
+ case 'ragcachearch':return '<div class="flowpanel"><h3>직접 LLM을 운영한다고 가정한 영화 분석 서비스 아키텍처 (웹용 재현)</h3><div class="architecture"><div class="flowstep">사용자 / Vue</div><div class="flowarrow">↓</div><div class="flowstep">Spring Boot · 회원 / 대화 관리</div><div class="flowarrow">↓</div><div class="privacy-grid"><div class="flowstep">FastAPI / LangGraph<br>RAG 프롬프트 구성</div><div class="flowstep">Vector DB<br>영화 문서 검색</div></div><div class="flowarrow">↓</div><div class="flowstep">LLM 로드 밸런서</div><div class="flowarrow">↓</div><div class="principle-grid"><div class="flowstep">GPU A · vLLM</div><div class="flowstep">GPU B · vLLM</div><div class="flowstep">GPU C · vLLM</div></div></div></div>';
+ case 'gpucards':return '<div class="gpu-grid">'+b.servers.map(s=>'<div class="flowpanel gpu-card"><h3>'+E(s.name)+'</h3><p class="simcaption">예상 대기 '+s.wait.toLocaleString('ko-KR')+'ms</p><div class="metriclabel"><span>캐시 일치율</span><strong>'+s.cache+'%</strong></div><div class="simbar"><div style="width:'+s.cache+'%"></div></div><div class="metriclabel"><span>GPU 부하율</span><strong>'+s.load+'%</strong></div><div class="simbar"><div class="loadbar" style="width:'+s.load+'%"></div></div></div>').join('')+'</div>';
+ case 'ttftchart':return ttftHtml(b);
  case 'notes':return '<div class="simbox"><h3 class="noteheading">'+E(b.heading)+'</h3><p>'+F(b.intro)+'</p>'+b.labels.map((q,i)=>{const j=b.indices?.[i]??i;return '<div class="question"><label for="q'+j+'">'+E(q)+'</label><textarea id="q'+j+'" data-q="'+j+'" placeholder="동작 원리와 판단 근거를 적어보세요.">'+E(notes[x.id]?.[j]||'')+'</textarea></div>'}).join('')+'<p class="meta">답안은 현재 브라우저에만 자동 저장됩니다. LLM 연동 전에는 답안을 복사하여 ChatGPT에 붙여넣으면 피드백을 받을 수 있어요.</p><button class="primary" id="copyNotes">내 해결 방안 및 피드백 요청 복사</button><div class="status" id="status" aria-live="polite"></div></div>';
  default:return '';
  }
@@ -3349,7 +4400,11 @@ function wireStudyCheck(){const root=$('.studycheck');if(!root)return;const id=r
 
 function anomalyHtml(b){const E=esc,pt=(v,i)=>(44+254*i/7)+' '+(133-105*v/20000),path=arr=>arr.map((v,i)=>(i?'L':'M')+pt(v,i)).join(' ');return '<div class="simbox"><h3>'+E(b.title)+'</h3><div class="chartlegend"><span><i class="legendnormal"></i>평소 조회량</span><span><i class="legendcurrent"></i>당일 조회량</span></div><div class="agentchart"><svg viewBox="0 0 320 164" role="img" aria-label="14시 이후 당일 조회량이 증가하는 가상의 그래프">'+[0,5000,10000,15000,20000].map((v,i)=>'<line x1="44" x2="300" y1="'+(133-105*i/4)+'" y2="'+(133-105*i/4)+'" stroke="var(--line)"/><text x="39" y="'+(136-105*i/4)+'" text-anchor="end" font-size="9" fill="currentColor">'+E(v===0?'0':v===5000?'5천':v===10000?'1만':v===15000?'1.5만':'2만')+'</text>').join('')+'<path d="'+path(b.normal)+'" stroke="var(--muted)" stroke-width="1.8" stroke-dasharray="5 4" fill="none"/><path d="'+path(b.current)+'" stroke="var(--accent)" stroke-width="2.6" fill="none"/>'+b.hours.map((v,i)=>'<text x="'+(44+254*i/7)+'" y="151" font-size="9" text-anchor="middle" fill="currentColor">'+E(v)+'</text><circle cx="'+(44+254*i/7)+'" cy="'+(133-105*b.current[i]/20000)+'" r="3" fill="var(--accent)"><title>'+E(v+': '+b.current[i].toLocaleString('ko-KR')+'건')+'</title></circle>').join('')+'</svg></div><p class="simcaption">복사본에서 시간대별 원래 수치가 누락되어 재현한 가상의 예시 그래프입니다. 실제 사건 데이터가 아닙니다.</p><details><summary>예시 수치 보기</summary><div class="tablewrap"><table class="original-table"><thead><tr><th>시간</th><th>평소 조회량</th><th>당일 조회량</th></tr></thead><tbody>'+b.hours.map((v,i)=>'<tr><td>'+E(v)+'</td><td>'+b.normal[i].toLocaleString('ko-KR')+'</td><td>'+b.current[i].toLocaleString('ko-KR')+'</td></tr>').join('')+'</tbody></table></div></details></div>'}
 function wireStoragePolicy(){const root=$('.storage-policy');if(!root)return;const id=root.dataset.storage,key='dbi-policy-'+id,stored=load(key,{}),sels=[...root.querySelectorAll('select[data-field]')];sels.forEach(s=>{if(stored[s.dataset.field])s.value=stored[s.dataset.field];s.onchange=()=>save(key,Object.fromEntries(sels.map(v=>[v.dataset.field,v.value])))});$('#copyPolicy').onclick=()=>{const txt='데일리 백엔드 인사이트 #004 Q1의 개인정보 저장 정책이야. 각 방식의 적절성, 개인정보 보호와 검색 기능의 트레이드오프, 대안을 평가해 줘.\n\n'+sels.map(s=>s.dataset.field+': '+(s.value||'미선택')).join('\n');copy(txt,'저장 정책 평가 요청을 복사했어요.');$('#policyStatus').textContent='복사한 요청을 ChatGPT에 붙여넣어 주세요.'}}
-function wireOriginalSim(){wireAgentSim();wirePoolSim();wireStudyCheck();wireStoragePolicy();const r=$('#simRps'),m=$('#simMs'),p=$('#simPool');if(!r||!m||!p)return;function calc(){let rate=+r.value,ms=+m.value,pool=+p.value,need=rate*ms/1000,cap=pool*1000/ms,ratio=100*need/pool;$('#simRpsValue').textContent=rate+' RPS';$('#simMsValue').textContent=ms+'ms';$('#simNeed').textContent=Math.round(need)+'개';$('#simCap').textContent=Math.floor(cap)+' RPS';$('#simRatio').textContent=Math.round(ratio)+'%';$('#simFill').style.width=Math.min(100,ratio)+'%';$('#simFill').style.background=ratio>100?'#b45309':'var(--accent)';$('#simStatus').textContent=ratio>100?'이론상 최대 용량 초과: 대기 또는 실패 가능':ratio===100?'이론상 최대 용량 도달':'이론상 현재 요청량 처리 가능'}r.oninput=m.oninput=p.onchange=calc;calc()}
+
+function promptCacheHtml(){return '<div class="simbox cache-sim"><h3>프롬프트 캐싱 비용 시뮬레이션</h3><p class="simcaption">가상의 LLM API 요금 모델 · 출력 토큰 비용 제외</p>'+[[ 'cacheCalls','LLM 호출 횟수',1,50,1,10,'회'],['cacheCommon','반복되는 입력 토큰',0,20000,500,8000,'개'],['cacheUnique','호출마다 달라지는 입력 토큰',0,10000,500,2000,'개'],['cacheHit','재사용 가능한 토큰의 캐시 적중률',0,100,1,90,'%'],['cacheDiscount','캐시된 토큰의 요금 할인율',0,100,1,80,'%']].map(a=>'<label for="'+a[0]+'">'+a[1]+' <strong id="'+a[0]+'Val">'+a[5].toLocaleString('ko-KR')+a[6]+'</strong></label><input id="'+a[0]+'" type="range" min="'+a[2]+'" max="'+a[3]+'" step="'+a[4]+'" value="'+a[5]+'">').join('')+'<div class="costcomparison"><div class="metriclabel"><span>캐싱 미적용 비용 (상대 비용)</span><strong>100%</strong></div><div class="simbar"><div class="loadbar" style="width:100%"></div></div><div class="metriclabel"><span>캐싱 적용 비용 (상대 비용)</span><strong id="cacheCost">48.2%</strong></div><div class="simbar"><div id="cacheCostBar" style="width:48.2%"></div></div></div><div class="original-stats"><div class="original-stat"><small>전체 입력 토큰</small><strong id="cacheTotal">100,000개</strong></div><div class="original-stat"><small>캐시 적중 토큰</small><strong id="cacheSaved">64,800개</strong></div><div class="original-stat wide"><small>예상 입력 토큰 비용 절감률</small><strong id="cacheSaving">51.8%</strong></div></div></div>'}
+function wirePromptCache(){const root=$('.cache-sim');if(!root)return;const ids=['cacheCalls','cacheCommon','cacheUnique','cacheHit','cacheDiscount'],units=['회','개','개','%','%'],inputs=ids.map(i=>$('#'+i));function calc(){const [n,c,u,hit,discount]=inputs.map(v=>+v.value),total=n*(c+u),cached=(n-1)*c*hit/100,saving=total===0?0:100*cached*(discount/100)/total;inputs.forEach((v,i)=>$('#'+ids[i]+'Val').textContent=(+v.value).toLocaleString('ko-KR')+units[i]);$('#cacheTotal').textContent=total.toLocaleString('ko-KR')+'개';$('#cacheSaved').textContent=Math.round(cached).toLocaleString('ko-KR')+'개';$('#cacheSaving').textContent=saving.toFixed(1)+'%';$('#cacheCost').textContent=(100-saving).toFixed(1)+'%';$('#cacheCostBar').style.width=(100-saving)+'%'}inputs.forEach(i=>i.oninput=calc);calc()}
+function ttftHtml(b){const E=esc;return '<div class="simbox"><h3>첫 토큰 응답 시간 비교 · 단위: 초</h3><div class="chartlegend"><span><i class="legendnormal"></i>기존 방식</span><span><i class="legendcurrent"></i>개선 방식</span></div><div class="agentchart"><svg viewBox="0 0 320 178" role="img" aria-label="가상 TTFT 비교 막대그래프">'+[0,3,6,9,12].map(v=>'<line x1="30" x2="305" y1="'+(143-v*10)+'" y2="'+(143-v*10)+'" stroke="var(--line)"/><text x="25" y="'+(147-v*10)+'" text-anchor="end" font-size="9" fill="currentColor">'+v+'초</text>').join('')+b.labels.map((l,i)=>{let x=43+i*66,a=b.before[i],c=b.after[i];return '<rect x="'+x+'" y="'+(143-a*10)+'" width="18" height="'+a*10+'" rx="2" fill="var(--muted)"/><rect x="'+(x+21)+'" y="'+(143-c*10)+'" width="18" height="'+c*10+'" rx="2" fill="var(--accent)"/><text x="'+(x+9)+'" y="'+(138-a*10)+'" text-anchor="middle" font-size="9" fill="currentColor">'+a+'</text><text x="'+(x+30)+'" y="'+(138-c*10)+'" text-anchor="middle" font-size="9" fill="currentColor">'+c+'</text><text x="'+(x+19)+'" y="159" text-anchor="middle" font-size="10" fill="currentColor">'+E(l)+'</text>'}).join('')+'</svg></div><p class="simcaption">가상의 성능 결과. P50·P95 값은 이번 복사본에서 누락되어 이전 학습 기록을 참고한 재현값입니다.</p></div>'}
+function wireOriginalSim(){wireAgentSim();wirePoolSim();wireStudyCheck();wireStoragePolicy();wirePromptCache();const r=$('#simRps'),m=$('#simMs'),p=$('#simPool');if(!r||!m||!p)return;function calc(){let rate=+r.value,ms=+m.value,pool=+p.value,need=rate*ms/1000,cap=pool*1000/ms,ratio=100*need/pool;$('#simRpsValue').textContent=rate+' RPS';$('#simMsValue').textContent=ms+'ms';$('#simNeed').textContent=Math.round(need)+'개';$('#simCap').textContent=Math.floor(cap)+' RPS';$('#simRatio').textContent=Math.round(ratio)+'%';$('#simFill').style.width=Math.min(100,ratio)+'%';$('#simFill').style.background=ratio>100?'#b45309':'var(--accent)';$('#simStatus').textContent=ratio>100?'이론상 최대 용량 초과: 대기 또는 실패 가능':ratio===100?'이론상 최대 용량 도달':'이론상 현재 요청량 처리 가능'}r.oninput=m.oninput=p.onchange=calc;calc()}
 function renderArticle(id,scroll=true){let x=data.find(x=>x.id===id);if(!x){location.hash='';return}$('#listing').classList.add('hidden');$('#hero').classList.add('hidden');$('#detail').classList.remove('hidden');$('#detail').innerHTML=`<a class="back" href="#">← 전체 인사이트</a><div class="article-head"><span class="tag">${esc(x.category)}</span> <span class="num">#${String(x.id).padStart(3,'0')}</span><h1>${esc(x.original?.heading||x.title)}</h1><p class="lead">${esc(x.original?.subtitle||x.description)}</p>${x.original?'':`<div class="meta">학습일 ${x.date} · 15–20분 · 사건: ${esc(x.event)}</div>`}<div class="article-actions"><button class="smallbtn ${bookmarks.has(id)?'active':''}" id="detailStar">${bookmarks.has(id)?'★ 저장됨':'☆ 북마크'}</button><button class="smallbtn" id="share">링크 복사</button></div></div>${x.original?originalBody(x):`<nav class="sectionnav" aria-label="본문 목차">${["사건 이해","CS 배경지식","기술적 분석","실전 설계","출처"].map((s,i)=>`<button type="button" data-section="part-${i+1}">${String(i+1).padStart(2,"0")} · ${s}</button>`).join("")}</nav><section id="part-1"><h2>01 · 사건 이해: 배경부터 문제까지</h2>${prose(x.facts)}${flows(x)}</section><section id="part-2"><h2>02 · CS 배경지식</h2>${x.cs.map((c,i)=>`<div class="concept"><h3>${i+1}. ${esc(c.name)}</h3>${prose(c.body)}</div>`).join('')}</section><section id="part-3"><h2>03 · 백엔드 개발자의 시선</h2>${prose(x.analysis)}</section><section id="part-4"><h2>04 · 나라면 어떻게 해결할까?</h2>${prose(x.scenario)}${x.questions.map((q,i)=>`<div class="question"><label for="q${i}">Q${i+1}. ${esc(q)}</label><textarea id="q${i}" data-q="${i}" placeholder="설계 방식과 판단 근거를 적어보세요.">${esc(notes[id]?.[i]||'')}</textarea></div>`).join('')}<p class="meta">답안은 현재 브라우저에 자동 저장됩니다. 공유되거나 서버에 전송되지 않습니다.</p><div class="article-actions"><button class="primary" id="copyNotes">내 답안 복사</button></div><div class="status" id="status" aria-live="polite"></div></section><section id="part-5"><h2>05 · 원문 및 학습 자료</h2>${x.sources.map(s=>`<a class="source" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name)} ↗</a>`).join('')}</section>`}<div class="article-actions">${data.some(a=>a.id===id-1)?`<a class="back" href="#issue-${id-1}">← 이전 글</a>`:''}${data.some(a=>a.id===id+1)?`<a class="back" href="#issue-${id+1}">다음 글 →</a>`:''}</div>`;$('#detail').querySelectorAll('[data-section]').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.section)?.scrollIntoView({behavior:'smooth'}));$('#detailStar').onclick=()=>toggle(id);$('#share').onclick=()=>copy(location.href,'글 링크를 복사했어요. 공개 배포 주소에서 사용하면 다른 사람도 열 수 있어요.');$('#detail').querySelectorAll('textarea').forEach(t=>t.oninput=()=>{notes[id]??={};notes[id][t.dataset.q]=t.value;save('dbi-notes',notes)});if($('#copyNotes'))$('#copyNotes').onclick=()=>copy(`${x.title}\n\n`+x.questions.map((q,i)=>`Q${i+1}. ${q}\n${notes[id]?.[i]||''}`).join('\n\n'),'답안을 복사했어요.');wireOriginalSim();if(scroll)window.scrollTo(0,0)}
 async function copy(t,msg){try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();let ok=document.execCommand('copy');a.remove();if(!ok){prompt('직접 복사하세요.',t);return}}const s=$('#status');if(s)s.textContent=msg;else alert(msg)}
 function route(){let m=location.hash.match(/^#issue-(\d+)$/);if(m)renderArticle(+m[1]);else{$('#hero').classList.remove('hidden');$('#listing').classList.remove('hidden');$('#detail').classList.add('hidden');renderList();window.scrollTo(0,0)}}window.addEventListener('hashchange',route);document.body.classList.toggle('dark',load('dbi-dark',false));$('#theme').onclick=()=>{document.body.classList.toggle('dark');save('dbi-dark',document.body.classList.contains('dark'))};route();
