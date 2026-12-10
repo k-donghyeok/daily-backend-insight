@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="실제 기술 이슈에서 배우는 백엔드 CS와 시스템 설계. 매주 한 편, 20분의 개발자 사고 훈련."><title>Daily Backend Insight</title><style>
 :root{color-scheme:light;--bg:#f6f7f9;--surface:#fff;--ink:#182632;--muted:#617180;--line:#dce3e9;--accent:#116d60;--soft:#e5f3ee;--nav:#152c36;--shadow:0 8px 30px #18263208}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.75 system-ui,-apple-system,BlinkMacSystemFont,'Malgun Gothic',sans-serif;word-break:keep-all}body.dark{color-scheme:dark;--bg:#111b22;--surface:#1c2932;--ink:#edf2f6;--muted:#a9bac7;--line:#34454f;--accent:#7cddc2;--soft:#233e3b;--nav:#0e181e;--shadow:none}button,input,textarea{font:inherit}button,a,input,textarea{outline-offset:4px}button{cursor:pointer}a{color:var(--accent)}.wrap{max-width:1130px;margin:auto;padding:0 28px}.top{background:var(--nav);color:#fff}.top .wrap{display:flex;justify-content:space-between;align-items:center;min-height:68px;gap:12px}.brand{display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none;font-weight:750;letter-spacing:-.4px}.logo{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:#2e7569;color:#fff;font:700 18px monospace}.top button{background:transparent;color:#fff;border:1px solid #ffffff35;border-radius:8px;padding:6px 11px}.hero{background:var(--nav);color:#f5fbfb;padding:36px 0 56px}.hero .wrap{display:grid;grid-template-columns:1.7fr 1fr;gap:36px;align-items:end}.kicker{font-size:12px;letter-spacing:2px;font-weight:750;color:#9fddcd}.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.22;letter-spacing:-2px;margin:12px 0 16px}.hero p{color:#c6d6dc;margin:0;max-width:580px}.hero-meta{border-left:1px solid #ffffff30;padding-left:25px;display:flex;gap:26px;align-items:center}.hero-meta b{font-size:33px;line-height:1.2;display:block;color:#fff}.hero-meta small{color:#c6d6dc}.main{padding-top:30px;padding-bottom:45px}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:18px}.sectionhead h2{font-size:25px;letter-spacing:-.7px;margin:0}.sectionhead p{margin:0;color:var(--muted);font-size:13px}.search{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:17px}.search input{flex:1;min-width:200px;padding:12px 16px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:9px}.smallbtn,.pill{background:var(--surface);color:var(--muted);border:1px solid var(--line);border-radius:8px;padding:8px 13px}.pill{border-radius:24px;font-size:13px}.pill.active,.smallbtn.active{background:var(--soft);color:var(--accent);border-color:var(--accent);font-weight:700}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.tile{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:23px;min-height:252px;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}.tile:hover{transform:translateY(-3px);border-color:var(--accent)}.tiletop{display:flex;align-items:center;justify-content:space-between;gap:8px}.tag{font-size:12px;font-weight:700;color:var(--accent);background:var(--soft);border-radius:5px;padding:3px 8px;display:inline-block}.num{font:600 12px monospace;color:var(--muted)}.tile h3{margin:15px 0 7px;font-size:20px;letter-spacing:-.6px;line-height:1.45}.tile h3 a{text-decoration:none;color:var(--ink)}.tile h3 a:hover{color:var(--accent)}.tile p{margin:0 0 18px;color:var(--muted);font-size:14px}.tilebottom{margin-top:auto;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:12px;font-size:12px;color:var(--muted)}.star{border:none;background:none;color:var(--muted);font-size:22px;padding:0 4px}.star.saved{color:#c99842}.article{max-width:850px;margin:auto}.back{display:inline-block;margin-bottom:22px;text-decoration:none;font-weight:650}.article-head{border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:26px}.article h1{font-size:clamp(27px,4vw,42px);line-height:1.35;letter-spacing:-1.4px;margin:12px 0}.article .lead{font-size:18px;color:var(--muted)}.meta{font-size:13px;color:var(--muted)}.article section{background:var(--surface);border:1px solid var(--line);padding:25px 29px;border-radius:12px;margin:16px 0;box-shadow:var(--shadow)}.article h2{font-size:20px;margin:0 0 14px;letter-spacing:-.4px}.article h3{font-size:16px;margin:0 0 4px}.article p{margin:0 0 10px}.concept{padding:14px 0;border-bottom:1px solid var(--line)}.concept:last-child{border-bottom:0;padding-bottom:0}.concept p{margin:0}.question{border-top:1px solid var(--line);padding:18px 0 0;margin-top:18px}.question label{display:block;font-weight:650;margin-bottom:9px}.question textarea{width:100%;resize:vertical;min-height:100px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:11px}.article-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.primary{background:var(--accent);color:var(--surface);border:0;padding:10px 16px;border-radius:8px;font-weight:650}.foot{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:12px}.empty{padding:50px;text-align:center;color:var(--muted);grid-column:1/-1}.notice{font-size:12px;color:var(--muted);margin:20px 0}.source{display:block;margin:7px 0;overflow-wrap:anywhere}.status{min-height:22px;color:var(--accent);font-size:13px}.hidden{display:none!important}@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.hero .wrap{grid-template-columns:1fr;gap:24px}.hero-meta{border-left:0;padding-left:0}}@media(max-width:550px){.wrap{padding:0 17px}.grid{grid-template-columns:1fr}.hero{padding:25px 0 35px}.hero h1{letter-spacing:-1px}.tile{min-height:205px;padding:19px}.article section{padding:20px}.sectionhead{align-items:start;flex-direction:column;gap:3px}.brand{font-size:14px}.hero-meta b{font-size:27px}}
-.article{max-width:920px}.article section{padding:30px 34px}.article p{line-height:1.9;font-size:16px;margin:0 0 16px;overflow-wrap:anywhere}.article h2{font-size:23px;margin-bottom:22px}.article h3{font-size:18px;margin:14px 0 8px;line-height:1.5}.article .concept{padding:18px 0}.article .concept p{margin-bottom:12px}.article .concept p:last-child{margin-bottom:0}.sectionnav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}.sectionnav button{font-size:12px;background:var(--surface);color:var(--accent);border:1px solid var(--line);padding:7px 11px;border-radius:7px}.flowpanel{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:16px;margin:18px 0}.flowpanel h3{font-size:13px;margin:0 0 11px;color:var(--muted)}.flowsteps{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap}.flowstep{flex:1;min-width:110px;display:grid;place-items:center;text-align:center;padding:10px 8px;background:var(--surface);border:1px solid var(--line);border-radius:8px;font-size:13px;font-weight:650}.flowarrow{align-self:center;color:var(--accent);font-size:17px}.question label{font-size:16px;line-height:1.8}.article .meta{font-size:13px}.article section{scroll-margin-top:20px}@media(max-width:550px){.article section{padding:20px}.article p{font-size:15px}.flowsteps{flex-direction:column;gap:5px}.flowstep{min-height:42px}.flowarrow{transform:rotate(90deg)}}.original-meta{color:var(--muted);font-size:14px}.original-note{padding:13px 16px;border-left:3px solid var(--muted);background:var(--surface);color:var(--muted);font-size:13px;line-height:1.7;margin:12px 0 20px}.original-block h3{margin-top:25px;font-size:21px;letter-spacing:-.5px}.original-block .noteheading{margin-top:0}.original-block ol,.original-block ul{padding-left:25px;line-height:1.9}.original-block li{margin-bottom:7px}.original-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 24px}.original-stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px}.original-stat small{display:block;color:var(--muted)}.original-stat strong{display:block;font-size:clamp(24px,4vw,35px);line-height:1.3;margin-top:8px}.tablewrap{overflow-x:auto;margin:15px 0 22px}.original-table{border-collapse:collapse;width:100%;font-size:14px;text-align:left;min-width:370px}.original-table th,.original-table td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}.original-table th{background:var(--bg);font-weight:700}.original-block pre{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:16px;overflow-x:auto;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}.original-callout{margin:16px 0;padding:15px 17px;border-left:3px solid var(--accent);background:var(--soft);border-radius:0 8px 8px 0;white-space:pre-line}.original-formula{font-size:20px;text-align:center;padding:20px;font-weight:650;background:var(--bg);border-radius:8px;margin:15px 0}.simbox{border:1px solid var(--line);border-radius:12px;padding:20px;margin:22px 0}.simbox h3{margin-top:0}.simbox label{display:flex;justify-content:space-between;gap:12px;font-weight:650;margin-top:14px}.simbox input[type=range]{width:100%;accent-color:var(--accent);margin:12px 0}.simbox select{padding:8px 12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:7px}.simbar{height:15px;background:var(--line);border-radius:8px;overflow:hidden;margin:10px 0}.simbar>div{height:100%;background:var(--accent);transition:width .1s}.simbox .original-stats{margin:14px 0}.simstatus{font-size:14px;font-weight:700;margin:10px 0}.simcaption{font-size:13px!important;color:var(--muted)}@media(max-width:550px){.original-stat{padding:12px}.original-table th,.original-table td{padding:9px}.simbox{padding:15px}.original-block h3{font-size:19px}}.orig-timeline{list-style:none;padding:0 0 0 12px!important;margin:16px 0 25px;border-left:2px solid var(--line)}.orig-timeline li{position:relative;padding:0 0 18px 15px}.orig-timeline li:before{content:'';position:absolute;left:-18px;top:6px;width:10px;height:10px;background:var(--accent);border-radius:50%}.orig-timeline li small,.orig-timeline li strong{display:block}.orig-timeline li small{font-size:13px;color:var(--muted);margin-bottom:3px}.orig-timeline li p{margin:5px 0 0}.agentchart svg{display:block;width:100%;height:auto}.agentpoints{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;text-align:center;font-variant-numeric:tabular-nums}.agentpoints small,.agentpoints strong{display:block;overflow-wrap:anywhere}.agentpoints small{color:var(--muted)}.agentpoints strong{font-size:13px}.original-intro{margin:18px 0!important}.original-block p code{padding:2px 5px;background:var(--bg);border-radius:4px;font-size:.9em}.original-stat strong{overflow-wrap:anywhere}</style></head><body><header class="top"><div class="wrap"><a class="brand" href="#"><span class="logo">&gt;_</span> DAILY BACKEND INSIGHT</a><button id="theme" aria-label="화면 테마 변경">◐ 테마</button></div></header><div id="hero" class="hero"><div class="wrap"><div><div class="kicker">READ · THINK · BUILD</div><h1>기술 뉴스에서<br>개발자의 사고로.</h1><p>실제 사건을 이해하고, CS 개념을 연결하고, 나만의 시스템 설계를 고민하는 개발자를 위한 학습 아카이브. 매주 월요일 오전 8시 발행.</p></div><div class="hero-meta"><div><b id="total">9</b><small>인사이트</small></div><div><b>20</b><small>분 / 학습 목표</small></div><div><b>3</b><small>실전 질문 / 글</small></div></div></div></div><main class="wrap main" id="main"><div id="listing"><div class="sectionhead"><div><h2>인사이트 아카이브</h2><p>2026.11.25부터 · 최신순</p></div><p id="count" aria-live="polite"></p></div><div class="search"><input id="query" type="search" placeholder="이슈, 기술, CS 개념 검색..." aria-label="인사이트 검색"><button class="smallbtn" id="savedOnly">☆ 북마크</button></div><div id="filters" class="filters"></div><div id="cards" class="grid"></div><p class="notice">사건 배경부터 CS 동작 원리, 실제 설계 문제까지 함께 공부하세요. 사건 정보와 설명용 가상 사례를 구분하며 각 글에 참고 출처를 제공합니다.</p></div><div id="detail" class="article hidden"></div></main><footer class="foot"><div class="wrap">DAILY BACKEND INSIGHT · 실제 사례 기반 CS 학습 · 개인 노트와 북마크는 현재 브라우저에만 저장됩니다.</div><div class="wrap" style="font-size:12px;margin-top:8px">#001~002는 채팅 원문 보존본으로 복원했습니다. #003~009는 상세 개정본입니다. 원문 자료의 검증 한계는 각 글의 안내를 참고하세요. 실전 문제는 가상 시나리오입니다.</div></footer><script id="data" type="application/json">[
+.article{max-width:920px}.article section{padding:30px 34px}.article p{line-height:1.9;font-size:16px;margin:0 0 16px;overflow-wrap:anywhere}.article h2{font-size:23px;margin-bottom:22px}.article h3{font-size:18px;margin:14px 0 8px;line-height:1.5}.article .concept{padding:18px 0}.article .concept p{margin-bottom:12px}.article .concept p:last-child{margin-bottom:0}.sectionnav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}.sectionnav button{font-size:12px;background:var(--surface);color:var(--accent);border:1px solid var(--line);padding:7px 11px;border-radius:7px}.flowpanel{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:16px;margin:18px 0}.flowpanel h3{font-size:13px;margin:0 0 11px;color:var(--muted)}.flowsteps{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap}.flowstep{flex:1;min-width:110px;display:grid;place-items:center;text-align:center;padding:10px 8px;background:var(--surface);border:1px solid var(--line);border-radius:8px;font-size:13px;font-weight:650}.flowarrow{align-self:center;color:var(--accent);font-size:17px}.question label{font-size:16px;line-height:1.8}.article .meta{font-size:13px}.article section{scroll-margin-top:20px}@media(max-width:550px){.article section{padding:20px}.article p{font-size:15px}.flowsteps{flex-direction:column;gap:5px}.flowstep{min-height:42px}.flowarrow{transform:rotate(90deg)}}.original-meta{color:var(--muted);font-size:14px}.original-note{padding:13px 16px;border-left:3px solid var(--muted);background:var(--surface);color:var(--muted);font-size:13px;line-height:1.7;margin:12px 0 20px}.original-block h3{margin-top:25px;font-size:21px;letter-spacing:-.5px}.original-block .noteheading{margin-top:0}.original-block ol,.original-block ul{padding-left:25px;line-height:1.9}.original-block li{margin-bottom:7px}.original-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 24px}.original-stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px}.original-stat small{display:block;color:var(--muted)}.original-stat strong{display:block;font-size:clamp(24px,4vw,35px);line-height:1.3;margin-top:8px}.tablewrap{overflow-x:auto;margin:15px 0 22px}.original-table{border-collapse:collapse;width:100%;font-size:14px;text-align:left;min-width:370px}.original-table th,.original-table td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}.original-table th{background:var(--bg);font-weight:700}.original-block pre{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:16px;overflow-x:auto;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}.original-callout{margin:16px 0;padding:15px 17px;border-left:3px solid var(--accent);background:var(--soft);border-radius:0 8px 8px 0;white-space:pre-line}.original-formula{font-size:20px;text-align:center;padding:20px;font-weight:650;background:var(--bg);border-radius:8px;margin:15px 0}.simbox{border:1px solid var(--line);border-radius:12px;padding:20px;margin:22px 0}.simbox h3{margin-top:0}.simbox label{display:flex;justify-content:space-between;gap:12px;font-weight:650;margin-top:14px}.simbox input[type=range]{width:100%;accent-color:var(--accent);margin:12px 0}.simbox select{padding:8px 12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:7px}.simbar{height:15px;background:var(--line);border-radius:8px;overflow:hidden;margin:10px 0}.simbar>div{height:100%;background:var(--accent);transition:width .1s}.simbox .original-stats{margin:14px 0}.simstatus{font-size:14px;font-weight:700;margin:10px 0}.simcaption{font-size:13px!important;color:var(--muted)}@media(max-width:550px){.original-stat{padding:12px}.original-table th,.original-table td{padding:9px}.simbox{padding:15px}.original-block h3{font-size:19px}}.orig-timeline{list-style:none;padding:0 0 0 12px!important;margin:16px 0 25px;border-left:2px solid var(--line)}.orig-timeline li{position:relative;padding:0 0 18px 15px}.orig-timeline li:before{content:'';position:absolute;left:-18px;top:6px;width:10px;height:10px;background:var(--accent);border-radius:50%}.orig-timeline li small,.orig-timeline li strong{display:block}.orig-timeline li small{font-size:13px;color:var(--muted);margin-bottom:3px}.orig-timeline li p{margin:5px 0 0}.agentchart svg{display:block;width:100%;height:auto}.agentpoints{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;text-align:center;font-variant-numeric:tabular-nums}.agentpoints small,.agentpoints strong{display:block;overflow-wrap:anywhere}.agentpoints small{color:var(--muted)}.agentpoints strong{font-size:13px}.original-intro{margin:18px 0!important}.original-block p code{padding:2px 5px;background:var(--bg);border-radius:4px;font-size:.9em}.original-stat strong{overflow-wrap:anywhere}.poolcells{display:flex;flex-direction:column;gap:5px}.pooldots{display:flex;gap:4px;flex-wrap:wrap;justify-content:center}.pooldots i{width:14px;height:14px;border:1px solid var(--accent);background:var(--soft);border-radius:4px}.pooldots i.busy{background:var(--accent)}.statuslist{border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:16px 0}.statusrow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px;border-bottom:1px solid var(--line)}.statusrow:last-child{border:0}.statusrow strong,.statusrow small{display:block}.statusrow small{color:var(--muted)}.statuspill{font-size:12px;font-weight:700;padding:4px 8px;border-radius:5px;white-space:nowrap}.statuspill.ok{color:var(--accent);background:var(--soft)}.statuspill.fail{color:#b45309;background:#fff3df}.statuspill.pending{color:var(--muted);background:var(--bg)}.original-stat.wide{grid-column:1/-1}.studycheck .checkline{display:flex;align-items:flex-start;justify-content:flex-start;font-weight:400;gap:10px;cursor:pointer}.checkline input{accent-color:var(--accent);margin:6px 0 0;width:17px;height:17px;flex-shrink:0}.checkline:has(input:checked) span{color:var(--muted)}.studycheck .simbar{margin-bottom:18px}</style></head><body><header class="top"><div class="wrap"><a class="brand" href="#"><span class="logo">&gt;_</span> DAILY BACKEND INSIGHT</a><button id="theme" aria-label="화면 테마 변경">◐ 테마</button></div></header><div id="hero" class="hero"><div class="wrap"><div><div class="kicker">READ · THINK · BUILD</div><h1>기술 뉴스에서<br>개발자의 사고로.</h1><p>실제 사건을 이해하고, CS 개념을 연결하고, 나만의 시스템 설계를 고민하는 개발자를 위한 학습 아카이브. 매주 월요일 오전 8시 발행.</p></div><div class="hero-meta"><div><b id="total">9</b><small>인사이트</small></div><div><b>20</b><small>분 / 학습 목표</small></div><div><b>3</b><small>실전 질문 / 글</small></div></div></div></div><main class="wrap main" id="main"><div id="listing"><div class="sectionhead"><div><h2>인사이트 아카이브</h2><p>2026.11.25부터 · 최신순</p></div><p id="count" aria-live="polite"></p></div><div class="search"><input id="query" type="search" placeholder="이슈, 기술, CS 개념 검색..." aria-label="인사이트 검색"><button class="smallbtn" id="savedOnly">☆ 북마크</button></div><div id="filters" class="filters"></div><div id="cards" class="grid"></div><p class="notice">사건 배경부터 CS 동작 원리, 실제 설계 문제까지 함께 공부하세요. 사건 정보와 설명용 가상 사례를 구분하며 각 글에 참고 출처를 제공합니다.</p></div><div id="detail" class="article hidden"></div></main><footer class="foot"><div class="wrap">DAILY BACKEND INSIGHT · 실제 사례 기반 CS 학습 · 개인 노트와 북마크는 현재 브라우저에만 저장됩니다.</div><div class="wrap" style="font-size:12px;margin-top:8px">#001~003은 채팅 원문 보존본으로 복원했습니다. #004~009는 상세 개정본입니다. 원문 자료의 검증 한계는 각 글의 안내를 참고하세요. 실전 문제는 가상 시나리오입니다.</div></footer><script id="data" type="application/json">[
   {
     "id": 1,
     "date": "2026-11-25",
@@ -1288,8 +1288,8 @@
     "id": 3,
     "date": "2026-11-27",
     "category": "데이터베이스",
-    "title": "실행은 멈췄는데 DB에는 RUNNING",
-    "description": "작업 상태와 실제 외부 시스템의 상태가 다르면 어떻게 복구할까?",
+    "title": "실행이 멈췄는데 데이터베이스에는 여전히 실행 중이라고 기록된 작업",
+    "description": "실제 서비스의 상태와 DB에 저장된 상태가 달라진다면?",
     "event": "2026.10.09~10 발생 · 2026.10.15 보고",
     "facts": "【배경】 Inngest는 개발자가 이벤트 기반의 장시간 작업과 워크플로를 실행할 수 있도록 지원하는 서비스다. 예를 들어 사용자가 파일을 올리면 파일 검사, 텍스트 추출, 임베딩 생성, 저장을 순서대로 수행하는 작업을 구성할 수 있다. HTTP 요청이 끝난 뒤에도 이런 작업은 계속될 수 있다.\n\n【정상 동작】 워크플로를 운영하려면 실행 중인 단계와 완료 여부를 기록해야 한다. 서비스는 이 기록을 읽어 다음 단계가 무엇인지 판단한다. 작업을 실제 실행하는 시스템과 실행 상태를 저장하는 DB 사이의 통신이 중요하다.\n\n【실제 사건】 Inngest는 2026년 10월 9일과 10일 두 차례의 함수 실행 장애를 보고했고 10월 15일 사고 보고서를 공개했다. 공식 보고서 제목과 외부 요약에서는 데이터센터 간 네트워크와 DB 연결 문제를 원인 범주로 지목한다. 9일의 장애는 외부 상태 기록에서 44분 뒤 해소된 것으로 표시된다. 이번 개정에서는 원문 전체를 열 수 없었으므로 DB 연결 풀이 정확히 어떤 순서로 고갈됐는지, RUNNING 상태가 남은 구체적 수량 등의 세부 사항은 재확인하지 못했다.\n\n【문제 상황을 이해하기】 아래는 이 사건에서 도출한 설명용 예시다. 문서 임베딩을 끝낸 Worker가 벡터 DB에 데이터를 저장했는데, 마지막으로 MySQL의 작업 상태를 COMPLETED로 변경하려는 순간 네트워크가 끊겼다. 실제 데이터는 이미 만들어졌지만 화면에는 RUNNING이 표시될 수 있다. 상태를 보고 작업을 다시 시작하면 기존 작업이 중복 실행될 수 있다. 실제 완료 상태와 기록된 완료 상태가 서로 다를 수 있다는 것이 핵심이다.",
     "analysis": "【사실과 추론】 실제 사건은 네트워크 및 DB 연결 장애로 워크플로 실행이 영향을 받은 사례다. 이 글의 RAG 중복 저장, 임베딩 비용 및 상태 불일치 상황은 가상 설계 문제다.\n\n【설계 제약】 상태 저장소에 기록을 남기는 것만으로 실행 성공을 완벽히 알 수 없다. 장애 시 재실행하면 처리 누락은 줄일 수 있지만 이미 끝낸 작업이 중복될 수 있다. 특히 MySQL과 벡터 DB가 별도의 저장소인 경우 단일 로컬 트랜잭션으로 전체 변경을 묶기 어렵다.",
@@ -1350,7 +1350,703 @@
           "재실행 여부 불확실"
         ]
       }
-    ]
+    ],
+    "original": {
+      "heading": "데일리 백엔드 인사이트 #003",
+      "subtitle": "2026년 11월 27일 금요일 · 데이터베이스 / 데이터 정합성",
+      "note": "아래는 사용자가 제공한 채팅 원문의 보존본입니다. 사건의 날짜, 수치, 원인 및 복구 경위는 이번 복원 과정에서 별도로 재검증하지 않았습니다. 복사 과정에서 누락된 구조도와 학습 기능은 웹용으로 재현했습니다.",
+      "intro": "지난 이틀 동안 서버의 연쇄 장애와 AI Agent의 실행 권한을 다뤘으니, 오늘은 데이터베이스와 데이터 정합성에 집중해 보자.\n\n최근 공부하고 있는 Spring의 `@Transactional`과도 연결되는 주제야. 특히 하나의 서비스 내부에서 트랜잭션을 처리하는 것과 여러 시스템에 걸쳐 데이터의 일관성을 유지하는 것의 차이를 이해하는 데 집중해 보면 좋겠어.",
+      "sections": [
+        {
+          "title": "1. 오늘의 이슈 — 실행이 멈췄는데 데이터베이스에는 여전히 실행 중이라고 기록된 작업",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "실제 서비스의 상태와 DB에 저장된 상태가 달라진다면?"
+            },
+            {
+              "type": "callout",
+              "text": "난이도 ★★★★☆ · 학습 시간 15~20분"
+            },
+            {
+              "type": "stats",
+              "items": [
+                [
+                  "사건 발생일",
+                  "2026.10.09~10"
+                ],
+                [
+                  "공식 보고서 공개",
+                  "2026.10.15"
+                ],
+                [
+                  "관련 기업",
+                  "Inngest"
+                ],
+                [
+                  "첫 번째 네트워크 장애",
+                  "44분"
+                ]
+              ]
+            },
+            {
+              "type": "h3",
+              "text": "사건 배경"
+            },
+            {
+              "type": "p",
+              "text": "Inngest는 개발자가 오래 걸리는 작업, 비동기 작업, 이벤트 기반 워크플로를 실행하고 관리할 수 있도록 지원하는 서비스야."
+            },
+            {
+              "type": "p",
+              "text": "예를 들어 사용자가 PDF 파일을 업로드하면 텍스트 추출, 청킹, 임베딩 생성, 벡터 DB 저장 등을 순차적으로 처리하는 작업에 활용할 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "2026년 10월 9일과 10일, Inngest에서 네트워크 연결 및 데이터베이스 연결 장애가 발생했어. 그 결과 일부 작업은 실제 실행이 중단됐지만 시스템에서는 계속 `Running` 상태로 표시됐고, 자동으로 실행을 이어가지도 못했어."
+            },
+            {
+              "type": "link",
+              "name": "Inngest Blog",
+              "url": "https://www.inngest.com/blog/2026-10-15-incident-report-for-october-9-and-10-2026"
+            },
+            {
+              "type": "p",
+              "text": "네트워크를 복구하는 것만으로는 모든 작업이 정상화되지 않았다는 점이 오늘의 핵심이야."
+            },
+            {
+              "type": "h3",
+              "text": "실제 장애 진행 과정"
+            },
+            {
+              "type": "p",
+              "text": "공식 보고서에 기록된 UTC 기준 시간이야."
+            },
+            {
+              "type": "timeline",
+              "items": [
+                [
+                  "10월 9일 21:05",
+                  "데이터센터 간 네트워크 연결 중단",
+                  "작업 실행과 상태 저장에 필요한 외부 시스템에 접근할 수 없게 됨."
+                ],
+                [
+                  "10월 9일 21:49",
+                  "네트워크 연결 복구",
+                  "밀려 있던 작업의 처리가 재개됨."
+                ],
+                [
+                  "10월 10일 14:00 / 15:30",
+                  "데이터베이스 커넥션 풀 장애",
+                  "DB 연결이 제거되는 속도가 새로 생성되는 속도보다 빨라지면서 작업 처리 중단."
+                ],
+                [
+                  "장애 복구 이후",
+                  "일부 작업의 상태 불일치",
+                  "내부 오류로 작업이 최종 실패했지만 상태가 `Running`으로 남아 자동 실행 및 실패 알림이 이루어지지 않음."
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "특히 사용자가 문제가 발생한 작업을 처음부터 재실행하면 이미 성공했던 단계도 다시 실행될 수 있다고 회사 측은 안내했어."
+            },
+            {
+              "type": "link",
+              "name": "Inngest Blog",
+              "url": "https://www.inngest.com/blog/2026-10-15-incident-report-for-october-9-and-10-2026"
+            },
+            {
+              "type": "p",
+              "text": "이러한 문제가 결제, 상품 주문, 이메일 발송, AI Agent의 외부 API 실행 과정에서 발생한다면 어떤 일이 생길까?"
+            }
+          ]
+        },
+        {
+          "title": "2. 오늘 알아야 할 CS 배경지식",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "CS ① Database Connection Pool (데이터베이스 커넥션 풀)"
+            },
+            {
+              "type": "p",
+              "text": "애플리케이션이 DB에 접근할 때 필요한 연결을 미리 생성하고 관리하여 재사용하는 기술이야."
+            },
+            {
+              "type": "p",
+              "text": "최근 공부한 JDBC에서는 DB에 접근하려면 `Connection` 객체가 필요했지. 그런데 요청마다 새로운 연결을 생성하고 종료하면 네트워크 연결, 인증 등의 비용이 반복적으로 발생해."
+            },
+            {
+              "type": "pooldiagram",
+              "label": "커넥션 풀의 개념적 구조 (설명용 재현)"
+            },
+            {
+              "type": "p",
+              "text": "Spring Boot에서는 일반적으로 HikariCP라는 커넥션 풀을 사용해."
+            },
+            {
+              "type": "code",
+              "text": "spring.datasource.hikari.maximum-pool-size=10\nspring.datasource.hikari.connection-timeout=3000"
+            },
+            {
+              "type": "p",
+              "text": "위 설정은 최대 10개의 연결을 관리하고, 사용 가능한 연결을 얻기 위해 최대 3초 동안 기다리도록 하는 예시야. 여기서 `connection-timeout`은 SQL 쿼리 자체의 실행 제한 시간과는 다른 설정이야."
+            },
+            {
+              "type": "p",
+              "text": "이번 사건에서는 PostgreSQL 앞단에 위치한 PgBouncer라는 커넥션 풀러에서 문제가 발생했어. 연결의 생성 속도가 제거 속도를 따라가지 못하는 상황이었기 때문에 단순히 최대 풀 크기를 늘리는 것으로는 해결되지 않았어."
+            },
+            {
+              "type": "sim",
+              "kind": "poolDrain"
+            },
+            {
+              "type": "p",
+              "text": "생성과 제거 속도가 일정하다고 가정한 모델이야. 실제 시스템에서는 요청량과 연결 생성 비용에 따라 달라져."
+            },
+            {
+              "type": "p",
+              "text": "초기 커넥션 수를 늘려 보고 생성 속도와 제거 속도의 차이가 어떤 영향을 주는지 확인해 봐."
+            },
+            {
+              "type": "h3",
+              "text": "CS ② State Machine (상태 머신)"
+            },
+            {
+              "type": "p",
+              "text": "시스템이나 객체가 가질 수 있는 상태와 각 상태 사이의 전환 규칙을 정의하는 모델이야."
+            },
+            {
+              "type": "p",
+              "text": "예를 들어 AI 작업을 처리하는 백엔드에서 작업의 상태를 다음과 같이 정의할 수 있어."
+            },
+            {
+              "type": "stateflow",
+              "label": "작업 상태 전환 (설명용 재현)"
+            },
+            {
+              "type": "p",
+              "text": "Java에서는 `enum`을 활용하여 상태를 정의할 수 있어."
+            },
+            {
+              "type": "code",
+              "text": "public enum JobStatus {\n    PENDING,\n    RUNNING,\n    COMPLETED,\n    FAILED,\n    CANCELLED\n}"
+            },
+            {
+              "type": "p",
+              "text": "하지만 상태를 정의하는 것만으로 데이터의 정합성이 보장되지는 않아."
+            },
+            {
+              "type": "p",
+              "text": "예를 들어 다음 두 가지는 서로 다른 정보야."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "DB에 기록된 상태",
+                "실제 작업 상태"
+              ],
+              "rows": [
+                [
+                  "RUNNING",
+                  "정상 실행 중"
+                ],
+                [
+                  "RUNNING",
+                  "실행 프로세스 강제 종료"
+                ],
+                [
+                  "RUNNING",
+                  "외부 API 호출 성공 후 DB 저장 실패"
+                ],
+                [
+                  "COMPLETED",
+                  "정상적으로 실행 완료"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "DB에 `RUNNING`이라고 저장되어 있다는 사실만으로 실제 작업이 실행 중이라고 확신할 수는 없어."
+            },
+            {
+              "type": "p",
+              "text": "이번 사건은 작업의 상태 전환과 실패 처리 로직이 실제 실행 상황을 제대로 반영하지 못한 사례야."
+            },
+            {
+              "type": "h3",
+              "text": "CS ③ ACID & Transaction Boundary (트랜잭션의 범위)"
+            },
+            {
+              "type": "p",
+              "text": "최근 공부한 `@Transactional`과 직접적으로 연결되는 개념이야."
+            },
+            {
+              "type": "p",
+              "text": "ACID는 데이터베이스 트랜잭션이 갖춰야 하는 네 가지 성질을 의미해."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "성질",
+                "의미"
+              ],
+              "rows": [
+                [
+                  "Atomicity (원자성)",
+                  "모두 성공하거나 모두 실패해야 함"
+                ],
+                [
+                  "Consistency (일관성)",
+                  "데이터가 정의된 무결성 규칙을 만족해야 함"
+                ],
+                [
+                  "Isolation (격리성)",
+                  "동시에 실행되는 트랜잭션 간 간섭을 제어함"
+                ],
+                [
+                  "Durability (지속성)",
+                  "커밋된 결과가 장애 이후에도 유지되어야 함"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "그런데 Spring에서 `@Transactional`을 사용한다고 해서 해당 메서드에서 수행한 모든 작업이 롤백되는 것은 아니야."
+            },
+            {
+              "type": "p",
+              "text": "다음 코드를 살펴보자."
+            },
+            {
+              "type": "code",
+              "text": "@Transactional\npublic void processJob(Long jobId) {\n\n    jobDao.updateStatus(jobId, \"RUNNING\");\n\n    externalAiApi.generateEmbedding(jobId);\n\n    jobDao.updateStatus(jobId, \"COMPLETED\");\n}"
+            },
+            {
+              "type": "p",
+              "text": "외부 AI API 호출까지 성공했는데 마지막 DB 쿼리에서 `RuntimeException`이 발생했다고 가정해 보자."
+            },
+            {
+              "type": "stats",
+              "items": [
+                [
+                  "로컬 DB 변경",
+                  "롤백 가능"
+                ],
+                [
+                  "외부 API 실행 결과",
+                  "자동 롤백 불가능"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "같은 DB 트랜잭션에 참여한 쿼리들은 롤백할 수 있지만 이미 외부 시스템에서 완료된 작업까지 Spring이 자동으로 되돌려 주지는 않아."
+            },
+            {
+              "type": "p",
+              "text": "이것을 이해하려면 트랜잭션 경계(Transaction Boundary), 즉 하나의 트랜잭션이 어디까지 적용되는지를 구분해야 해."
+            },
+            {
+              "type": "p",
+              "text": "이번 사건이 Spring 트랜잭션의 결함으로 발생한 것은 아니야. 다만 여러 시스템에 걸쳐 작업을 실행하고 상태를 기록할 때 발생할 수 있는 문제를 이해하는 데 도움이 되는 개념이야."
+            },
+            {
+              "type": "h3",
+              "text": "CS ④ Idempotency (멱등성)"
+            },
+            {
+              "type": "p",
+              "text": "동일한 작업을 여러 번 수행하더라도 의도된 최종 효과가 한 번 수행한 것과 동일한 성질이야."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "작업",
+                "반복 실행 결과",
+                "멱등성"
+              ],
+              "rows": [
+                [
+                  "회원 정보 조회",
+                  "같은 조건으로 조회",
+                  "일반적으로 O"
+                ],
+                [
+                  "상태를 COMPLETED로 설정",
+                  "동일한 상태 유지",
+                  "O"
+                ],
+                [
+                  "포인트 100점 추가",
+                  "실행마다 100점 증가",
+                  "X"
+                ],
+                [
+                  "결제 요청",
+                  "실행마다 결제될 가능성",
+                  "기본적으로 보장되지 않음"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "다음 SQL을 비교해 보면 이해하기 쉬워."
+            },
+            {
+              "type": "code",
+              "text": "UPDATE job\nSET status = 'COMPLETED'\nWHERE id = 1;"
+            },
+            {
+              "type": "code",
+              "text": "UPDATE member\nSET point = point + 100\nWHERE id = 1;"
+            },
+            {
+              "type": "p",
+              "text": "첫 번째 SQL은 반복 실행해도 해당 상태 값이 동일하지만 두 번째 SQL은 실행할 때마다 결과가 달라져."
+            },
+            {
+              "type": "p",
+              "text": "실제 시스템에서는 트리거, 변경 이력, 다른 부수 효과까지 고려해야 멱등성을 정확하게 판단할 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "이번 사건처럼 중단된 워크플로를 처음부터 재실행해야 하는 경우에는 이미 성공한 작업이 다시 실행될 수 있으므로 멱등성이 중요한 설계 요소가 돼."
+            }
+          ]
+        },
+        {
+          "title": "3. 백엔드 개발자의 관점에서 사건 분석",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "확인된 사실과 기술적 추론"
+            },
+            {
+              "type": "table",
+              "headers": [
+                "확인된 사실",
+                "개발자로서 고민할 문제"
+              ],
+              "rows": [
+                [
+                  "데이터센터 간 연결이 중단됨",
+                  "시스템 간 의존성 관리"
+                ],
+                [
+                  "DB 커넥션 풀이 고갈됨",
+                  "연결 생성 및 제거 정책"
+                ],
+                [
+                  "실패한 작업이 RUNNING 상태로 남음",
+                  "상태 전환과 실패 감지"
+                ],
+                [
+                  "재실행 시 완료된 단계도 다시 실행됨",
+                  "중복 실행과 멱등성"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Inngest는 장애 이후 내부 오류로 최종 실패한 작업의 상태 처리 방식을 수정하고, 데이터센터 간 의존성을 줄이는 아키텍처 변경을 추진한다고 밝혔어."
+            },
+            {
+              "type": "link",
+              "name": "Inngest Blog",
+              "url": "https://www.inngest.com/blog/2026-10-15-incident-report-for-october-9-and-10-2026"
+            },
+            {
+              "type": "p",
+              "text": "다만 실제 고객에게 중복 결제나 데이터 중복 저장이 발생했다는 사실은 확인되지 않았어. 이러한 문제는 우리가 백엔드 설계 관점에서 추가로 고려할 수 있는 위험이야."
+            },
+            {
+              "type": "h3",
+              "text": "백엔드 개발자가 고려해야 할 세 가지 상태"
+            },
+            {
+              "type": "p",
+              "text": "분산 시스템에서는 작업을 실행하는 프로세스, 데이터베이스에 저장된 정보, 외부 시스템의 실행 결과가 항상 동시에 변경되는 것은 아니야."
+            },
+            {
+              "type": "p",
+              "text": "이 세 가지 상태가 서로 달라지는 상황을 어떻게 처리할지가 오늘의 설계 주제야."
+            }
+          ]
+        },
+        {
+          "title": "4. 나라면 어떻게 해결할까?",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "가상 시나리오 — RAG 문서 처리 서비스"
+            },
+            {
+              "type": "p",
+              "text": "오늘은 여행 예약 서비스 대신 AI 백엔드 개발자로서 구현할 가능성이 높은 RAG 문서 처리 시스템을 설계해 보자."
+            },
+            {
+              "type": "p",
+              "text": "사용자가 PDF 문서를 업로드하면 문서 내용을 기반으로 질문에 답변할 수 있는 서비스를 운영하고 있어."
+            },
+            {
+              "type": "flow",
+              "label": "문서 처리 작업의 논리적 실행 순서",
+              "items": [
+                "문서 업로드",
+                "텍스트 추출 및 청킹",
+                "임베딩 생성",
+                "Vector DB 저장",
+                "MySQL 상태 갱신"
+              ]
+            },
+            {
+              "type": "p",
+              "text": "**서비스 운영 조건 — 모두 가상의 수치**"
+            },
+            {
+              "type": "table",
+              "headers": [
+                "항목",
+                "조건"
+              ],
+              "rows": [
+                [
+                  "일일 문서 업로드",
+                  "10,000건"
+                ],
+                [
+                  "문서당 평균 청크 수",
+                  "200개"
+                ],
+                [
+                  "동시 실행 Worker",
+                  "20개"
+                ],
+                [
+                  "평균 문서 처리 시간",
+                  "60초"
+                ],
+                [
+                  "최대 정상 문서 처리 시간",
+                  "5분"
+                ],
+                [
+                  "작업 재시도 한도",
+                  "3회"
+                ],
+                [
+                  "청크당 임베딩 비용",
+                  "0.5원"
+                ],
+                [
+                  "벡터 DB 저장 방식",
+                  "매번 새로운 ID로 삽입"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "어느 날 네트워크 장애가 발생해서 FastAPI Worker가 비정상적으로 종료됐어."
+            },
+            {
+              "type": "p",
+              "text": "이 Worker가 처리하던 문서는 임베딩 생성과 벡터 DB 저장까지 완료된 상태였지만, MySQL에 `COMPLETED` 상태를 저장하지 못했어."
+            },
+            {
+              "type": "h3",
+              "text": "장애 발생 직후의 시스템 상태"
+            },
+            {
+              "type": "statuslist",
+              "items": [
+                [
+                  "텍스트 추출 및 청킹",
+                  "200개 청크 생성 완료",
+                  "성공"
+                ],
+                [
+                  "Embedding API",
+                  "200개 임베딩 생성 및 비용 발생",
+                  "성공"
+                ],
+                [
+                  "Vector DB",
+                  "200개 벡터 저장 완료",
+                  "성공"
+                ],
+                [
+                  "MySQL 상태 갱신",
+                  "COMPLETED 상태 저장 실패",
+                  "실패"
+                ],
+                [
+                  "사용자 화면",
+                  "실제 Worker는 이미 종료됨",
+                  "RUNNING"
+                ]
+              ]
+            },
+            {
+              "type": "h3",
+              "text": "Q1. 중단된 작업 감지"
+            },
+            {
+              "type": "p",
+              "text": "MySQL에는 `RUNNING` 상태의 작업이 100개 존재해."
+            },
+            {
+              "type": "p",
+              "text": "그중 일부는 정상적으로 처리되고 있지만 일부는 Worker가 종료되어 더 이상 실행되지 않는 작업이야."
+            },
+            {
+              "type": "p",
+              "text": "너라면 어떤 정보를 DB에 추가로 저장하고, 어떤 조건을 통해 실제로 중단된 작업을 구분할 거야?"
+            },
+            {
+              "type": "p",
+              "text": "정상 처리 시간이 문서마다 다르다는 점과 여러 Worker가 동시에 복구 작업을 수행할 가능성도 고려해 봐."
+            },
+            {
+              "type": "h3",
+              "text": "Q2. 중복 실행 및 데이터 정합성"
+            },
+            {
+              "type": "p",
+              "text": "장애가 발생한 문서를 처음부터 재실행한다면 이미 저장된 벡터 200개에 새로운 벡터 200개가 추가돼."
+            },
+            {
+              "type": "p",
+              "text": "이러한 문제가 반복되면 RAG 검색 결과의 품질, 저장 공간, API 비용에 어떤 영향을 줄까?"
+            },
+            {
+              "type": "p",
+              "text": "너라면 문서 ID와 청크 ID, DB 테이블 구조, 작업 실행 로직을 어떻게 설계할 거야? `@Transactional`만으로 해결할 수 있는 문제인지도 판단해 봐."
+            },
+            {
+              "type": "h3",
+              "text": "Q3. 작업 복구 및 비용 관리"
+            },
+            {
+              "type": "p",
+              "text": "문서 1,000건이 벡터 DB 저장까지 완료했지만 상태 저장에 실패했다고 가정하자."
+            },
+            {
+              "type": "p",
+              "text": "이 작업들을 처음부터 한 번씩 재실행한다면 다음과 같은 추가 비용이 발생해."
+            },
+            {
+              "type": "coststats",
+              "items": [
+                [
+                  "불필요한 재실행으로 발생하는 가상 비용",
+                  "100,000원"
+                ],
+                [
+                  "추가 임베딩 생성",
+                  "200,000개"
+                ],
+                [
+                  "추가 벡터 저장 가능량",
+                  "200,000개"
+                ]
+              ],
+              "formula": "1,000개 문서 × 200개 청크 × 0.5원"
+            },
+            {
+              "type": "p",
+              "text": "너라면 이미 완료된 단계를 다시 실행하지 않고 작업을 복구할 수 있도록 어떤 구조를 설계할 거야?"
+            },
+            {
+              "type": "p",
+              "text": "그리고 작업이 완전히 성공했는지 확인할 수 없는 경우에는 어떤 기준으로 복구 여부를 결정할지도 생각해 봐."
+            },
+            {
+              "type": "notes",
+              "heading": "오늘의 문제 해결 노트",
+              "intro": "기술 이름보다 동작 원리와 설계 이유를 중심으로 작성해 봐.",
+              "labels": [
+                "Q1. 중단된 작업 감지",
+                "Q2. 중복 실행 및 데이터 정합성",
+                "Q3. 작업 복구 및 비용 관리"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "5. 출처 및 추가 학습 자료",
+          "blocks": [
+            {
+              "type": "linktable",
+              "headers": [
+                "자료",
+                "발행일 및 설명"
+              ],
+              "rows": [
+                [
+                  "Inngest 공식 장애 보고서",
+                  "https://www.inngest.com/blog/2026-10-15-incident-report-for-october-9-and-10-2026?utm_source=chatgpt.com",
+                  "2026.10.15 · 사건 원인 및 복구 과정에 관한 1차 자료"
+                ],
+                [
+                  "Plushcap 기술 기사",
+                  "https://www.plushcap.com/content/inngest/blog/inngest-incident-report-for-october-9-and-10-2026-cross-data-center-network-and-database-connection-failures?utm_source=chatgpt.com",
+                  "2026.10.15 · 공식 보고서 기반 요약"
+                ],
+                [
+                  "Spring Framework — Transaction Management",
+                  "https://docs.spring.io/spring-framework/reference/data-access/transaction.html?utm_source=chatgpt.com",
+                  "Spring 트랜잭션 공식 기술 문서"
+                ],
+                [
+                  "HikariCP 공식 GitHub",
+                  "https://github.com/brettwooldridge/HikariCP?utm_source=chatgpt.com",
+                  "커넥션 풀의 동작과 설정 방법"
+                ],
+                [
+                  "AWS — Making retries safe with idempotent APIs",
+                  "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/?utm_source=chatgpt.com",
+                  "재시도와 멱등성에 관한 공식 기술 자료"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "사건 날짜와 보고서 공개일은 Inngest 공식 자료에서 확인했어. Plushcap 기사는 공식 보고서의 요약이며 독립적인 사건 검증 자료는 아니야. 나머지는 CS 개념을 심화 학습하기 위한 자료야."
+            }
+          ]
+        },
+        {
+          "title": "6. 오늘의 CS 복습 체크리스트",
+          "blocks": [
+            {
+              "type": "checklist",
+              "heading": "오늘의 학습 달성도",
+              "items": [
+                "커넥션 풀을 사용하는 이유를 설명할 수 있다.",
+                "스레드 풀과 커넥션 풀의 차이를 설명할 수 있다.",
+                "DB의 작업 상태와 실제 실행 상태가 달라질 수 있는 이유를 이해했다.",
+                "@Transactional의 롤백이 외부 API까지 적용되지 않는 이유를 이해했다.",
+                "멱등성이 필요한 상황을 설명할 수 있다."
+              ]
+            },
+            {
+              "type": "p",
+              "text": "**오늘의 핵심은 트랜잭션과 분산 시스템의 차이야.**"
+            },
+            {
+              "type": "p",
+              "text": "지금까지는 하나의 Spring 서비스 메서드 안에서 여러 DB 쿼리의 성공과 실패를 관리하는 방법을 공부했다면, 앞으로는 Spring Boot, FastAPI, MySQL, Vector DB, 외부 AI API처럼 서로 독립적인 시스템 사이에서 발생하는 실패도 고려해야 해."
+            },
+            {
+              "type": "p",
+              "text": "특히 오늘은 Q2와 Q3을 깊게 고민해 봐. RAG와 AI Agent 프로젝트를 구현할 때 실제로 마주칠 수 있는 문제이고, 일반적인 백엔드 시스템 설계 면접에서도 활용할 수 있는 사고 주제야."
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "id": 4,
@@ -1794,15 +2490,26 @@ function renderOriginalBlock(b,x){
  case 'formula':return '<div class="original-formula">'+E(b.text)+'</div>';
  case 'timeline':return '<ol class="orig-timeline">'+b.items.map(i=>'<li><small>'+E(i[0])+'</small><strong>'+E(i[1])+'</strong><p>'+E(i[2])+'</p></li>').join('')+'</ol>';
  case 'quote':return '<blockquote class="original-callout">'+F(b.text)+'</blockquote>';
- case 'sim':if(b.kind==='agentCalls')return agentSimHtml();return b.kind==='threads'?'<div class="simbox"><h3>스레드 풀 부하 시뮬레이션</h3><p class="simcaption">슬라이더를 움직이면서 외부 서버의 응답 지연이 미치는 영향을 확인해 봐.</p><label for="simRps">초당 요청 수 <strong id="simRpsValue">500 RPS</strong></label><input id="simRps" type="range" min="50" max="1000" step="10" value="500"><label for="simMs">요청당 스레드 점유 시간 <strong id="simMsValue">700ms</strong></label><input id="simMs" type="range" min="10" max="5000" step="10" value="700"><label for="simPool">최대 스레드 수 <select id="simPool"><option>100</option><option>200</option><option selected>500</option></select></label><div class="original-stats"><div class="original-stat"><small>필요한 동시 처리 스레드</small><strong id="simNeed">350개</strong></div><div class="original-stat"><small>최대 이론적 처리량</small><strong id="simCap">714 RPS</strong></div></div><label>스레드 수요 / 최대 용량 <strong id="simRatio">70%</strong></label><div class="simbar"><div id="simFill" style="width:70%"></div></div><div id="simStatus" class="simstatus" aria-live="polite">이론상 현재 요청량 처리 가능</div></div>':'';
+ case 'sim':if(b.kind==='poolDrain')return poolSimHtml();if(b.kind==='agentCalls')return agentSimHtml();return b.kind==='threads'?'<div class="simbox"><h3>스레드 풀 부하 시뮬레이션</h3><p class="simcaption">슬라이더를 움직이면서 외부 서버의 응답 지연이 미치는 영향을 확인해 봐.</p><label for="simRps">초당 요청 수 <strong id="simRpsValue">500 RPS</strong></label><input id="simRps" type="range" min="50" max="1000" step="10" value="500"><label for="simMs">요청당 스레드 점유 시간 <strong id="simMsValue">700ms</strong></label><input id="simMs" type="range" min="10" max="5000" step="10" value="700"><label for="simPool">최대 스레드 수 <select id="simPool"><option>100</option><option>200</option><option selected>500</option></select></label><div class="original-stats"><div class="original-stat"><small>필요한 동시 처리 스레드</small><strong id="simNeed">350개</strong></div><div class="original-stat"><small>최대 이론적 처리량</small><strong id="simCap">714 RPS</strong></div></div><label>스레드 수요 / 최대 용량 <strong id="simRatio">70%</strong></label><div class="simbar"><div id="simFill" style="width:70%"></div></div><div id="simStatus" class="simstatus" aria-live="polite">이론상 현재 요청량 처리 가능</div></div>':'';
+
+ case 'pooldiagram':return '<div class="flowpanel"><h3>'+E(b.label)+'</h3><div class="flowsteps"><div class="flowstep">애플리케이션<br>Connection 요청</div><span class="flowarrow">→</span><div class="flowstep poolcells"><span>사용 중</span><div class="pooldots">'+Array.from({length:6},()=>'<i class="busy"></i>').join('')+'</div><span>사용 가능</span><div class="pooldots">'+Array.from({length:4},()=>'<i></i>').join('')+'</div></div><span class="flowarrow">→</span><div class="flowstep">Database</div></div></div>';
+ case 'stateflow':return '<div class="flowpanel"><h3>'+E(b.label)+'</h3><div class="flowsteps"><div class="flowstep">PENDING</div><span class="flowarrow">→</span><div class="flowstep">RUNNING</div><span class="flowarrow">→</span><div class="flowstep">COMPLETED<br>FAILED<br>CANCELLED</div></div></div>';
+ case 'statuslist':return '<div class="statuslist">'+b.items.map(i=>'<div class="statusrow"><div><strong>'+E(i[0])+'</strong><small>'+E(i[1])+'</small></div><span class="statuspill '+(i[2]==='성공'?'ok':i[2]==='실패'?'fail':'pending')+'">'+E(i[2])+'</span></div>').join('')+'</div>';
+ case 'coststats':return '<div class="original-stats">'+b.items.map((i,n)=>'<div class="original-stat '+(n===0?'wide':'')+'"><small>'+E(i[0])+'</small><strong>'+E(i[1])+'</strong>'+(n===0?'<small>'+E(b.formula)+'</small>':'')+'</div>').join('')+'</div>';
+ case 'linktable':return '<div class="tablewrap"><table class="original-table"><thead><tr>'+b.headers.map(i=>'<th scope="col">'+E(i)+'</th>').join('')+'</tr></thead><tbody>'+b.rows.map(i=>'<tr><td><a href="'+safeLink(i[1])+'" target="_blank" rel="noopener noreferrer">'+E(i[0])+' ↗</a></td><td>'+E(i[2])+'</td></tr>').join('')+'</tbody></table></div>';
+ case 'checklist':return '<div class="simbox studycheck" data-study="'+x.id+'"><label>'+E(b.heading)+' <strong id="studyCount">0/'+b.items.length+'</strong></label><div class="simbar"><div id="studyFill" style="width:0%"></div></div>'+b.items.map((v,i)=>'<label class="checkline"><input type="checkbox" data-check="'+i+'"><span>'+E(v)+'</span></label>').join('')+'</div>';
  case 'notes':return '<div class="simbox"><h3 class="noteheading">'+E(b.heading)+'</h3><p>'+F(b.intro)+'</p>'+b.labels.map((q,i)=>'<div class="question"><label for="q'+i+'">'+E(q)+'</label><textarea id="q'+i+'" data-q="'+i+'" placeholder="동작 원리와 판단 근거를 적어보세요.">'+E(notes[x.id]?.[i]||'')+'</textarea></div>').join('')+'<p class="meta">답안은 현재 브라우저에만 자동 저장됩니다. LLM 연동 전에는 답안을 복사하여 ChatGPT에 붙여넣으면 피드백을 받을 수 있어요.</p><button class="primary" id="copyNotes">내 해결 방안 및 피드백 요청 복사</button><div class="status" id="status" aria-live="polite"></div></div>';
  default:return '';
  }
 }
-function originalBody(x){const o=x.original;return '<div class="original-note"><strong>원문 보존 · 출처 확인 안내</strong><br>'+esc(o.note||'')+'</div>'+(o.intro?'<p class="original-intro">'+fmtOriginal(o.intro)+'</p>':'')+'<nav class="sectionnav" aria-label="본문 목차">'+o.sections.map((s,i)=>'<button type="button" data-section="part-'+(i+1)+'">'+esc(s.title.split(' — ')[0])+'</button>').join('')+'</nav>'+o.sections.map((s,i)=>'<section class="original-block" id="part-'+(i+1)+'"><h2>'+esc(s.title)+'</h2>'+s.blocks.map(b=>renderOriginalBlock(b,x)).join('')+'</section>').join('')}
+function originalBody(x){const o=x.original;return '<div class="original-note"><strong>원문 보존 · 출처 확인 안내</strong><br>'+esc(o.note||'')+'</div>'+(o.intro?'<p class="original-intro">'+fmtOriginal(o.intro).replace(/\n\n/g,'</p><p class="original-intro">')+'</p>':'')+'<nav class="sectionnav" aria-label="본문 목차">'+o.sections.map((s,i)=>'<button type="button" data-section="part-'+(i+1)+'">'+esc(s.title.split(' — ')[0])+'</button>').join('')+'</nav>'+o.sections.map((s,i)=>'<section class="original-block" id="part-'+(i+1)+'"><h2>'+esc(s.title)+'</h2>'+s.blocks.map(b=>renderOriginalBlock(b,x)).join('')+'</section>').join('')}
 function agentSimHtml(){return '<div class="simbox"><h3>Agent API 호출량 시뮬레이션</h3><p class="simcaption">가상의 Agent 서비스에서 반복 실행이 만드는 부하를 계산해 봐.</p><label for="agentCount">동시 실행 Agent 수 <strong id="agentCountVal">40개</strong></label><input id="agentCount" type="range" min="1" max="100" step="1" value="40"><label for="agentRate">Agent당 분당 API 호출 <strong id="agentRateVal">10회</strong></label><input id="agentRate" type="range" min="1" max="60" step="1" value="10"><label for="agentMinutes">실행 시간 <strong id="agentMinutesVal">30분</strong></label><input id="agentMinutes" type="range" min="1" max="60" step="1" value="30"><div class="original-stats"><div class="original-stat"><small>전체 API 호출 횟수</small><strong id="agentTotal">12,000회</strong></div><div class="original-stat"><small>평균 초당 호출 수</small><strong id="agentRps">6.7 RPS</strong></div></div><div class="agentchart" aria-label="시간에 따른 누적 호출량"><svg viewBox="0 0 320 115" role="img" aria-label="일정 호출량 가정에 따른 누적 증가 그래프"><path d="M20 10 V95 H305" stroke="var(--line)" fill="none" stroke-width="1.5"/><path d="M20 95 L305 12" stroke="var(--accent)" stroke-width="3" fill="none"/><path d="M20 95 L305 12 V95 Z" fill="var(--accent)" opacity=".08"/>'+[1,2,3,4].map((i)=>'<circle cx="'+(20+285*i/4)+'" cy="'+(95-83*i/4)+'" r="4" fill="var(--accent)"/>').join('')+'</svg><div class="agentpoints" id="agentPoints"></div></div></div>'}
 function wireAgentSim(){const a=$('#agentCount'),r=$('#agentRate'),m=$('#agentMinutes');if(!a||!r||!m)return;const fmt=n=>n.toLocaleString('ko-KR');function calc(){const n=+a.value,rate=+r.value,min=+m.value,total=n*rate*min;$('#agentCountVal').textContent=n+'개';$('#agentRateVal').textContent=rate+'회';$('#agentMinutesVal').textContent=min+'분';$('#agentTotal').textContent=fmt(total)+'회';$('#agentRps').textContent=(n*rate/60).toFixed(1)+' RPS';$('#agentPoints').innerHTML=[1,2,3,4].map(i=>'<div><small>'+Math.round(min*i/4)+'분</small><strong>'+fmt(Math.round(total*i/4))+'</strong></div>').join('')}a.oninput=r.oninput=m.oninput=calc;calc()}
-function wireOriginalSim(){wireAgentSim();const r=$('#simRps'),m=$('#simMs'),p=$('#simPool');if(!r||!m||!p)return;function calc(){let rate=+r.value,ms=+m.value,pool=+p.value,need=rate*ms/1000,cap=pool*1000/ms,ratio=100*need/pool;$('#simRpsValue').textContent=rate+' RPS';$('#simMsValue').textContent=ms+'ms';$('#simNeed').textContent=Math.round(need)+'개';$('#simCap').textContent=Math.floor(cap)+' RPS';$('#simRatio').textContent=Math.round(ratio)+'%';$('#simFill').style.width=Math.min(100,ratio)+'%';$('#simFill').style.background=ratio>100?'#b45309':'var(--accent)';$('#simStatus').textContent=ratio>100?'이론상 최대 용량 초과: 대기 또는 실패 가능':ratio===100?'이론상 최대 용량 도달':'이론상 현재 요청량 처리 가능'}r.oninput=m.oninput=p.onchange=calc;calc()}
+
+function poolSimHtml(){return '<div class="simbox"><h3>커넥션 풀 장애 시뮬레이션</h3><p class="simcaption">실제 사건 수치가 아닌 학습용 가상 모델</p><label for="poolInit">초기 정상 커넥션 수 <strong id="poolInitVal">100개</strong></label><input id="poolInit" type="range" min="10" max="300" step="10" value="100"><label for="poolCreate">초당 커넥션 생성 <strong id="poolCreateVal">3개</strong></label><input id="poolCreate" type="range" min="0" max="20" step="1" value="3"><label for="poolRemove">초당 커넥션 제거 <strong id="poolRemoveVal">8개</strong></label><input id="poolRemove" type="range" min="0" max="20" step="1" value="8"><div class="original-stats"><div class="original-stat"><small>30초 후 정상 커넥션</small><strong id="poolAfter">0개</strong></div><div class="original-stat"><small>커넥션 소진 예상 시간</small><strong id="poolExhaust">20초</strong></div></div><div class="agentchart"><svg viewBox="0 0 320 125" role="img" aria-label="30초간 정상 커넥션 수 변화"><path d="M27 12 V100 H300" stroke="var(--line)" fill="none" stroke-width="1.5"/><path id="poolGraph" stroke="var(--accent)" stroke-width="3" fill="none"/><text id="poolGraphMax" x="23" y="10" text-anchor="end" font-size="10" fill="currentColor"></text><text x="24" y="104" text-anchor="end" font-size="10" fill="currentColor">0</text><text x="27" y="118" font-size="10" fill="currentColor">0초</text><text x="300" y="118" text-anchor="end" font-size="10" fill="currentColor">30초</text></svg></div></div>'}
+function wirePoolSim(){const i=$('#poolInit'),c=$('#poolCreate'),r=$('#poolRemove');if(!i||!c||!r)return;function calc(){const n=+i.value,add=+c.value,del=+r.value,d=add-del,after=Math.max(0,n+30*d),max=Math.max(1,n,after),ex=d<0?n/-d:null;$('#poolInitVal').textContent=n+'개';$('#poolCreateVal').textContent=add+'개';$('#poolRemoveVal').textContent=del+'개';$('#poolAfter').textContent=after.toLocaleString('ko-KR')+'개';$('#poolExhaust').textContent=ex===null?'소진 없음':(Math.round(ex*10)/10)+'초';$('#poolGraphMax').textContent=max;$('#poolGraph').setAttribute('d',Array.from({length:31},(_,t)=>(t?'L':'M')+(27+273*t/30)+' '+(100-88*Math.max(0,n+t*d)/max)).join(' '))}i.oninput=c.oninput=r.oninput=calc;calc()}
+function wireStudyCheck(){const root=$('.studycheck');if(!root)return;const id=root.dataset.study,boxes=[...root.querySelectorAll('input[data-check]')],key='dbi-study-'+id,stored=load(key,[]);boxes.forEach((v,i)=>v.checked=!!stored[i]);function sync(){const state=boxes.map(v=>v.checked),n=state.filter(Boolean).length;save(key,state);$('#studyCount').textContent=n+'/'+boxes.length;$('#studyFill').style.width=(100*n/boxes.length)+'%'}boxes.forEach(v=>v.onchange=sync);sync()}
+function wireOriginalSim(){wireAgentSim();wirePoolSim();wireStudyCheck();const r=$('#simRps'),m=$('#simMs'),p=$('#simPool');if(!r||!m||!p)return;function calc(){let rate=+r.value,ms=+m.value,pool=+p.value,need=rate*ms/1000,cap=pool*1000/ms,ratio=100*need/pool;$('#simRpsValue').textContent=rate+' RPS';$('#simMsValue').textContent=ms+'ms';$('#simNeed').textContent=Math.round(need)+'개';$('#simCap').textContent=Math.floor(cap)+' RPS';$('#simRatio').textContent=Math.round(ratio)+'%';$('#simFill').style.width=Math.min(100,ratio)+'%';$('#simFill').style.background=ratio>100?'#b45309':'var(--accent)';$('#simStatus').textContent=ratio>100?'이론상 최대 용량 초과: 대기 또는 실패 가능':ratio===100?'이론상 최대 용량 도달':'이론상 현재 요청량 처리 가능'}r.oninput=m.oninput=p.onchange=calc;calc()}
 function renderArticle(id,scroll=true){let x=data.find(x=>x.id===id);if(!x){location.hash='';return}$('#listing').classList.add('hidden');$('#hero').classList.add('hidden');$('#detail').classList.remove('hidden');$('#detail').innerHTML=`<a class="back" href="#">← 전체 인사이트</a><div class="article-head"><span class="tag">${esc(x.category)}</span> <span class="num">#${String(x.id).padStart(3,'0')}</span><h1>${esc(x.original?.heading||x.title)}</h1><p class="lead">${esc(x.original?.subtitle||x.description)}</p>${x.original?'':`<div class="meta">학습일 ${x.date} · 15–20분 · 사건: ${esc(x.event)}</div>`}<div class="article-actions"><button class="smallbtn ${bookmarks.has(id)?'active':''}" id="detailStar">${bookmarks.has(id)?'★ 저장됨':'☆ 북마크'}</button><button class="smallbtn" id="share">링크 복사</button></div></div>${x.original?originalBody(x):`<nav class="sectionnav" aria-label="본문 목차">${["사건 이해","CS 배경지식","기술적 분석","실전 설계","출처"].map((s,i)=>`<button type="button" data-section="part-${i+1}">${String(i+1).padStart(2,"0")} · ${s}</button>`).join("")}</nav><section id="part-1"><h2>01 · 사건 이해: 배경부터 문제까지</h2>${prose(x.facts)}${flows(x)}</section><section id="part-2"><h2>02 · CS 배경지식</h2>${x.cs.map((c,i)=>`<div class="concept"><h3>${i+1}. ${esc(c.name)}</h3>${prose(c.body)}</div>`).join('')}</section><section id="part-3"><h2>03 · 백엔드 개발자의 시선</h2>${prose(x.analysis)}</section><section id="part-4"><h2>04 · 나라면 어떻게 해결할까?</h2>${prose(x.scenario)}${x.questions.map((q,i)=>`<div class="question"><label for="q${i}">Q${i+1}. ${esc(q)}</label><textarea id="q${i}" data-q="${i}" placeholder="설계 방식과 판단 근거를 적어보세요.">${esc(notes[id]?.[i]||'')}</textarea></div>`).join('')}<p class="meta">답안은 현재 브라우저에 자동 저장됩니다. 공유되거나 서버에 전송되지 않습니다.</p><div class="article-actions"><button class="primary" id="copyNotes">내 답안 복사</button></div><div class="status" id="status" aria-live="polite"></div></section><section id="part-5"><h2>05 · 원문 및 학습 자료</h2>${x.sources.map(s=>`<a class="source" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name)} ↗</a>`).join('')}</section>`}<div class="article-actions">${data.some(a=>a.id===id-1)?`<a class="back" href="#issue-${id-1}">← 이전 글</a>`:''}${data.some(a=>a.id===id+1)?`<a class="back" href="#issue-${id+1}">다음 글 →</a>`:''}</div>`;$('#detail').querySelectorAll('[data-section]').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.section)?.scrollIntoView({behavior:'smooth'}));$('#detailStar').onclick=()=>toggle(id);$('#share').onclick=()=>copy(location.href,'글 링크를 복사했어요. 공개 배포 주소에서 사용하면 다른 사람도 열 수 있어요.');$('#detail').querySelectorAll('textarea').forEach(t=>t.oninput=()=>{notes[id]??={};notes[id][t.dataset.q]=t.value;save('dbi-notes',notes)});if($('#copyNotes'))$('#copyNotes').onclick=()=>copy(`${x.title}\n\n`+x.questions.map((q,i)=>`Q${i+1}. ${q}\n${notes[id]?.[i]||''}`).join('\n\n'),'답안을 복사했어요.');wireOriginalSim();if(scroll)window.scrollTo(0,0)}
 async function copy(t,msg){try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();let ok=document.execCommand('copy');a.remove();if(!ok){prompt('직접 복사하세요.',t);return}}const s=$('#status');if(s)s.textContent=msg;else alert(msg)}
 function route(){let m=location.hash.match(/^#issue-(\d+)$/);if(m)renderArticle(+m[1]);else{$('#hero').classList.remove('hidden');$('#listing').classList.remove('hidden');$('#detail').classList.add('hidden');renderList();window.scrollTo(0,0)}}window.addEventListener('hashchange',route);document.body.classList.toggle('dark',load('dbi-dark',false));$('#theme').onclick=()=>{document.body.classList.toggle('dark');save('dbi-dark',document.body.classList.contains('dark'))};route();
