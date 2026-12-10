@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="실제 기술 이슈에서 배우는 백엔드 CS와 시스템 설계. 매주 한 편, 20분의 개발자 사고 훈련."><title>Daily Backend Insight</title><style>
 :root{color-scheme:light;--bg:#f6f7f9;--surface:#fff;--ink:#182632;--muted:#617180;--line:#dce3e9;--accent:#116d60;--soft:#e5f3ee;--nav:#152c36;--shadow:0 8px 30px #18263208}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.75 system-ui,-apple-system,BlinkMacSystemFont,'Malgun Gothic',sans-serif;word-break:keep-all}body.dark{color-scheme:dark;--bg:#111b22;--surface:#1c2932;--ink:#edf2f6;--muted:#a9bac7;--line:#34454f;--accent:#7cddc2;--soft:#233e3b;--nav:#0e181e;--shadow:none}button,input,textarea{font:inherit}button,a,input,textarea{outline-offset:4px}button{cursor:pointer}a{color:var(--accent)}.wrap{max-width:1130px;margin:auto;padding:0 28px}.top{background:var(--nav);color:#fff}.top .wrap{display:flex;justify-content:space-between;align-items:center;min-height:68px;gap:12px}.brand{display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none;font-weight:750;letter-spacing:-.4px}.logo{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:#2e7569;color:#fff;font:700 18px monospace}.top button{background:transparent;color:#fff;border:1px solid #ffffff35;border-radius:8px;padding:6px 11px}.hero{background:var(--nav);color:#f5fbfb;padding:36px 0 56px}.hero .wrap{display:grid;grid-template-columns:1.7fr 1fr;gap:36px;align-items:end}.kicker{font-size:12px;letter-spacing:2px;font-weight:750;color:#9fddcd}.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.22;letter-spacing:-2px;margin:12px 0 16px}.hero p{color:#c6d6dc;margin:0;max-width:580px}.hero-meta{border-left:1px solid #ffffff30;padding-left:25px;display:flex;gap:26px;align-items:center}.hero-meta b{font-size:33px;line-height:1.2;display:block;color:#fff}.hero-meta small{color:#c6d6dc}.main{padding-top:30px;padding-bottom:45px}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:18px}.sectionhead h2{font-size:25px;letter-spacing:-.7px;margin:0}.sectionhead p{margin:0;color:var(--muted);font-size:13px}.search{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:17px}.search input{flex:1;min-width:200px;padding:12px 16px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:9px}.smallbtn,.pill{background:var(--surface);color:var(--muted);border:1px solid var(--line);border-radius:8px;padding:8px 13px}.pill{border-radius:24px;font-size:13px}.pill.active,.smallbtn.active{background:var(--soft);color:var(--accent);border-color:var(--accent);font-weight:700}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.tile{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:23px;min-height:252px;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}.tile:hover{transform:translateY(-3px);border-color:var(--accent)}.tiletop{display:flex;align-items:center;justify-content:space-between;gap:8px}.tag{font-size:12px;font-weight:700;color:var(--accent);background:var(--soft);border-radius:5px;padding:3px 8px;display:inline-block}.num{font:600 12px monospace;color:var(--muted)}.tile h3{margin:15px 0 7px;font-size:20px;letter-spacing:-.6px;line-height:1.45}.tile h3 a{text-decoration:none;color:var(--ink)}.tile h3 a:hover{color:var(--accent)}.tile p{margin:0 0 18px;color:var(--muted);font-size:14px}.tilebottom{margin-top:auto;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:12px;font-size:12px;color:var(--muted)}.star{border:none;background:none;color:var(--muted);font-size:22px;padding:0 4px}.star.saved{color:#c99842}.article{max-width:850px;margin:auto}.back{display:inline-block;margin-bottom:22px;text-decoration:none;font-weight:650}.article-head{border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:26px}.article h1{font-size:clamp(27px,4vw,42px);line-height:1.35;letter-spacing:-1.4px;margin:12px 0}.article .lead{font-size:18px;color:var(--muted)}.meta{font-size:13px;color:var(--muted)}.article section{background:var(--surface);border:1px solid var(--line);padding:25px 29px;border-radius:12px;margin:16px 0;box-shadow:var(--shadow)}.article h2{font-size:20px;margin:0 0 14px;letter-spacing:-.4px}.article h3{font-size:16px;margin:0 0 4px}.article p{margin:0 0 10px}.concept{padding:14px 0;border-bottom:1px solid var(--line)}.concept:last-child{border-bottom:0;padding-bottom:0}.concept p{margin:0}.question{border-top:1px solid var(--line);padding:18px 0 0;margin-top:18px}.question label{display:block;font-weight:650;margin-bottom:9px}.question textarea{width:100%;resize:vertical;min-height:100px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:11px}.article-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.primary{background:var(--accent);color:var(--surface);border:0;padding:10px 16px;border-radius:8px;font-weight:650}.foot{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:12px}.empty{padding:50px;text-align:center;color:var(--muted);grid-column:1/-1}.notice{font-size:12px;color:var(--muted);margin:20px 0}.source{display:block;margin:7px 0;overflow-wrap:anywhere}.status{min-height:22px;color:var(--accent);font-size:13px}.hidden{display:none!important}@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.hero .wrap{grid-template-columns:1fr;gap:24px}.hero-meta{border-left:0;padding-left:0}}@media(max-width:550px){.wrap{padding:0 17px}.grid{grid-template-columns:1fr}.hero{padding:25px 0 35px}.hero h1{letter-spacing:-1px}.tile{min-height:205px;padding:19px}.article section{padding:20px}.sectionhead{align-items:start;flex-direction:column;gap:3px}.brand{font-size:14px}.hero-meta b{font-size:27px}}
-.article{max-width:920px}.article section{padding:30px 34px}.article p{line-height:1.9;font-size:16px;margin:0 0 16px;overflow-wrap:anywhere}.article h2{font-size:23px;margin-bottom:22px}.article h3{font-size:18px;margin:14px 0 8px;line-height:1.5}.article .concept{padding:18px 0}.article .concept p{margin-bottom:12px}.article .concept p:last-child{margin-bottom:0}.sectionnav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}.sectionnav button{font-size:12px;background:var(--surface);color:var(--accent);border:1px solid var(--line);padding:7px 11px;border-radius:7px}.flowpanel{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:16px;margin:18px 0}.flowpanel h3{font-size:13px;margin:0 0 11px;color:var(--muted)}.flowsteps{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap}.flowstep{flex:1;min-width:110px;display:grid;place-items:center;text-align:center;padding:10px 8px;background:var(--surface);border:1px solid var(--line);border-radius:8px;font-size:13px;font-weight:650}.flowarrow{align-self:center;color:var(--accent);font-size:17px}.question label{font-size:16px;line-height:1.8}.article .meta{font-size:13px}.article section{scroll-margin-top:20px}@media(max-width:550px){.article section{padding:20px}.article p{font-size:15px}.flowsteps{flex-direction:column;gap:5px}.flowstep{min-height:42px}.flowarrow{transform:rotate(90deg)}}.original-meta{color:var(--muted);font-size:14px}.original-note{padding:13px 16px;border-left:3px solid var(--muted);background:var(--surface);color:var(--muted);font-size:13px;line-height:1.7;margin:12px 0 20px}.original-block h3{margin-top:25px;font-size:21px;letter-spacing:-.5px}.original-block .noteheading{margin-top:0}.original-block ol,.original-block ul{padding-left:25px;line-height:1.9}.original-block li{margin-bottom:7px}.original-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 24px}.original-stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px}.original-stat small{display:block;color:var(--muted)}.original-stat strong{display:block;font-size:clamp(24px,4vw,35px);line-height:1.3;margin-top:8px}.tablewrap{overflow-x:auto;margin:15px 0 22px}.original-table{border-collapse:collapse;width:100%;font-size:14px;text-align:left;min-width:370px}.original-table th,.original-table td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}.original-table th{background:var(--bg);font-weight:700}.original-block pre{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:16px;overflow-x:auto;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}.original-callout{margin:16px 0;padding:15px 17px;border-left:3px solid var(--accent);background:var(--soft);border-radius:0 8px 8px 0;white-space:pre-line}.original-formula{font-size:20px;text-align:center;padding:20px;font-weight:650;background:var(--bg);border-radius:8px;margin:15px 0}.simbox{border:1px solid var(--line);border-radius:12px;padding:20px;margin:22px 0}.simbox h3{margin-top:0}.simbox label{display:flex;justify-content:space-between;gap:12px;font-weight:650;margin-top:14px}.simbox input[type=range]{width:100%;accent-color:var(--accent);margin:12px 0}.simbox select{padding:8px 12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:7px}.simbar{height:15px;background:var(--line);border-radius:8px;overflow:hidden;margin:10px 0}.simbar>div{height:100%;background:var(--accent);transition:width .1s}.simbox .original-stats{margin:14px 0}.simstatus{font-size:14px;font-weight:700;margin:10px 0}.simcaption{font-size:13px!important;color:var(--muted)}@media(max-width:550px){.original-stat{padding:12px}.original-table th,.original-table td{padding:9px}.simbox{padding:15px}.original-block h3{font-size:19px}}.orig-timeline{list-style:none;padding:0 0 0 12px!important;margin:16px 0 25px;border-left:2px solid var(--line)}.orig-timeline li{position:relative;padding:0 0 18px 15px}.orig-timeline li:before{content:'';position:absolute;left:-18px;top:6px;width:10px;height:10px;background:var(--accent);border-radius:50%}.orig-timeline li small,.orig-timeline li strong{display:block}.orig-timeline li small{font-size:13px;color:var(--muted);margin-bottom:3px}.orig-timeline li p{margin:5px 0 0}.agentchart svg{display:block;width:100%;height:auto}.agentpoints{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;text-align:center;font-variant-numeric:tabular-nums}.agentpoints small,.agentpoints strong{display:block;overflow-wrap:anywhere}.agentpoints small{color:var(--muted)}.agentpoints strong{font-size:13px}.original-intro{margin:18px 0!important}.original-block p code{padding:2px 5px;background:var(--bg);border-radius:4px;font-size:.9em}.original-stat strong{overflow-wrap:anywhere}.poolcells{display:flex;flex-direction:column;gap:5px}.pooldots{display:flex;gap:4px;flex-wrap:wrap;justify-content:center}.pooldots i{width:14px;height:14px;border:1px solid var(--accent);background:var(--soft);border-radius:4px}.pooldots i.busy{background:var(--accent)}.statuslist{border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:16px 0}.statusrow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px;border-bottom:1px solid var(--line)}.statusrow:last-child{border:0}.statusrow strong,.statusrow small{display:block}.statusrow small{color:var(--muted)}.statuspill{font-size:12px;font-weight:700;padding:4px 8px;border-radius:5px;white-space:nowrap}.statuspill.ok{color:var(--accent);background:var(--soft)}.statuspill.fail{color:#b45309;background:#fff3df}.statuspill.pending{color:var(--muted);background:var(--bg)}.original-stat.wide{grid-column:1/-1}.studycheck .checkline{display:flex;align-items:flex-start;justify-content:flex-start;font-weight:400;gap:10px;cursor:pointer}.checkline input{accent-color:var(--accent);margin:6px 0 0;width:17px;height:17px;flex-shrink:0}.checkline:has(input:checked) span{color:var(--muted)}.studycheck .simbar{margin-bottom:18px}.privacy-grid,.principle-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.principle-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.principle-grid .flowpanel p{font-size:14px}.architecture{display:grid;gap:8px;text-align:center}.architecture .flowarrow{justify-self:center}.chartlegend{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin-bottom:12px}.chartlegend span{display:flex;align-items:center;gap:6px}.chartlegend i{width:20px;height:3px;background:var(--accent);display:inline-block}.chartlegend .legendnormal{background:var(--muted)}.policy-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(120px,1fr);gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.policy-row small,.policy-row strong{display:block;overflow-wrap:anywhere}.policy-row small{color:var(--muted);font-family:monospace}.policy-row select{width:100%;padding:9px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}.storage-policy .primary{margin-top:16px}.storage-policy .simcaption{margin-top:12px}.simbox details{margin-top:12px}.simbox summary{cursor:pointer;color:var(--muted);font-size:13px}@media(max-width:550px){.principle-grid{grid-template-columns:1fr}.policy-row{gap:8px}.privacy-grid .flowpanel{padding:10px}}.tokenrow{margin:13px 0}.tokenrow small{display:block;color:var(--muted);font-weight:600;margin-bottom:7px}.tokenline{display:flex;gap:6px;flex-wrap:wrap}.tok{padding:9px 10px;border-radius:6px;font-size:12px;font-weight:650;border:1px solid var(--line);overflow-wrap:anywhere}.tok.shared{background:var(--soft);color:var(--accent);border-color:var(--accent)}.tok.fresh{background:var(--bg);color:var(--ink)}.tokenpanel .chartlegend{margin-top:14px}.chartlegend .legendcache{background:var(--accent)}.chartlegend .legendfresh{background:var(--muted)}.cachechosen{border:2px solid var(--accent)!important;background:var(--soft)!important}.attention-equation{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px;font-family:Georgia,serif;font-size:clamp(14px,3.2vw,21px);padding:22px 8px;background:var(--bg);border:1px solid var(--line);border-radius:10px;margin:16px 0}.mathfrac{display:inline-flex;flex-direction:column;align-items:center;text-align:center;min-width:55px}.mathfrac>span:first-child{border-bottom:1px solid currentColor;padding:0 9px 3px}.mathfrac>span:last-child{padding-top:3px}.mathbracket{font-size:2em}.gpu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.gpu-card{padding:13px;min-width:0}.gpu-card h3{font-size:16px;margin-top:0}.metriclabel{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted)}.metriclabel strong{color:var(--ink);white-space:nowrap}.simbar .loadbar{background:var(--muted)}.costcomparison{margin:22px 0}.cache-sim .simbar{margin:8px 0 16px}@media(max-width:650px){.gpu-grid{grid-template-columns:1fr}.gpu-card h3{font-size:17px}.tokenline{gap:5px}.tok{padding:7px 8px}}.large-metric{font-size:clamp(24px,4vw,34px);font-weight:750;line-height:1.3}.simbar .failurebar{background:#b45309}.sequence{display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;margin:12px 0}.sequence>span:nth-child(odd){width:100%;padding:9px 7px;border:1px solid var(--line);background:var(--surface);border-radius:7px;font-size:13px;font-weight:650}.sequence>span:nth-child(even){color:var(--muted);font-size:13px}.partition-line{border-top:1px dashed var(--muted);border-bottom:1px dashed var(--muted);text-align:center;padding:9px;margin:12px 0;font-size:12px;color:var(--muted)}.spaced{margin-top:10px}.sim-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.sim-actions .secondary{padding:9px 12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:7px}.sim-actions button:disabled{opacity:.45;cursor:not-allowed}.leader-sim .gpu-grid{margin-top:12px}.leader-sim .simcaption{margin-top:10px}</style></head><body><header class="top"><div class="wrap"><a class="brand" href="#"><span class="logo">&gt;_</span> DAILY BACKEND INSIGHT</a><button id="theme" aria-label="화면 테마 변경">◐ 테마</button></div></header><div id="hero" class="hero"><div class="wrap"><div><div class="kicker">READ · THINK · BUILD</div><h1>기술 뉴스에서<br>개발자의 사고로.</h1><p>실제 사건을 이해하고, CS 개념을 연결하고, 나만의 시스템 설계를 고민하는 개발자를 위한 학습 아카이브. 매주 월요일 오전 8시 발행.</p></div><div class="hero-meta"><div><b id="total">9</b><small>인사이트</small></div><div><b>20</b><small>분 / 학습 목표</small></div><div><b>3</b><small>실전 질문 / 글</small></div></div></div></div><main class="wrap main" id="main"><div id="listing"><div class="sectionhead"><div><h2>인사이트 아카이브</h2><p>2026.11.25부터 · 최신순</p></div><p id="count" aria-live="polite"></p></div><div class="search"><input id="query" type="search" placeholder="이슈, 기술, CS 개념 검색..." aria-label="인사이트 검색"><button class="smallbtn" id="savedOnly">☆ 북마크</button></div><div id="filters" class="filters"></div><div id="cards" class="grid"></div><p class="notice">사건 배경부터 CS 동작 원리, 실제 설계 문제까지 함께 공부하세요. 사건 정보와 설명용 가상 사례를 구분하며 각 글에 참고 출처를 제공합니다.</p></div><div id="detail" class="article hidden"></div></main><footer class="foot"><div class="wrap">DAILY BACKEND INSIGHT · 실제 사례 기반 CS 학습 · 개인 노트와 북마크는 현재 브라우저에만 저장됩니다.</div><div class="wrap" style="font-size:12px;margin-top:8px">#001~006은 채팅 원문 보존본으로 복원했습니다. #007~009는 상세 개정본입니다. 원문 자료의 검증 한계는 각 글의 안내를 참고하세요. 실전 문제는 가상 시나리오입니다.</div></footer><script id="data" type="application/json">[
+.article{max-width:920px}.article section{padding:30px 34px}.article p{line-height:1.9;font-size:16px;margin:0 0 16px;overflow-wrap:anywhere}.article h2{font-size:23px;margin-bottom:22px}.article h3{font-size:18px;margin:14px 0 8px;line-height:1.5}.article .concept{padding:18px 0}.article .concept p{margin-bottom:12px}.article .concept p:last-child{margin-bottom:0}.sectionnav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}.sectionnav button{font-size:12px;background:var(--surface);color:var(--accent);border:1px solid var(--line);padding:7px 11px;border-radius:7px}.flowpanel{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:16px;margin:18px 0}.flowpanel h3{font-size:13px;margin:0 0 11px;color:var(--muted)}.flowsteps{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap}.flowstep{flex:1;min-width:110px;display:grid;place-items:center;text-align:center;padding:10px 8px;background:var(--surface);border:1px solid var(--line);border-radius:8px;font-size:13px;font-weight:650}.flowarrow{align-self:center;color:var(--accent);font-size:17px}.question label{font-size:16px;line-height:1.8}.article .meta{font-size:13px}.article section{scroll-margin-top:20px}@media(max-width:550px){.article section{padding:20px}.article p{font-size:15px}.flowsteps{flex-direction:column;gap:5px}.flowstep{min-height:42px}.flowarrow{transform:rotate(90deg)}}.original-meta{color:var(--muted);font-size:14px}.original-note{padding:13px 16px;border-left:3px solid var(--muted);background:var(--surface);color:var(--muted);font-size:13px;line-height:1.7;margin:12px 0 20px}.original-block h3{margin-top:25px;font-size:21px;letter-spacing:-.5px}.original-block .noteheading{margin-top:0}.original-block ol,.original-block ul{padding-left:25px;line-height:1.9}.original-block li{margin-bottom:7px}.original-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 24px}.original-stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px}.original-stat small{display:block;color:var(--muted)}.original-stat strong{display:block;font-size:clamp(24px,4vw,35px);line-height:1.3;margin-top:8px}.tablewrap{overflow-x:auto;margin:15px 0 22px}.original-table{border-collapse:collapse;width:100%;font-size:14px;text-align:left;min-width:370px}.original-table th,.original-table td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}.original-table th{background:var(--bg);font-weight:700}.original-block pre{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:16px;overflow-x:auto;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}.original-callout{margin:16px 0;padding:15px 17px;border-left:3px solid var(--accent);background:var(--soft);border-radius:0 8px 8px 0;white-space:pre-line}.original-formula{font-size:20px;text-align:center;padding:20px;font-weight:650;background:var(--bg);border-radius:8px;margin:15px 0}.simbox{border:1px solid var(--line);border-radius:12px;padding:20px;margin:22px 0}.simbox h3{margin-top:0}.simbox label{display:flex;justify-content:space-between;gap:12px;font-weight:650;margin-top:14px}.simbox input[type=range]{width:100%;accent-color:var(--accent);margin:12px 0}.simbox select{padding:8px 12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:7px}.simbar{height:15px;background:var(--line);border-radius:8px;overflow:hidden;margin:10px 0}.simbar>div{height:100%;background:var(--accent);transition:width .1s}.simbox .original-stats{margin:14px 0}.simstatus{font-size:14px;font-weight:700;margin:10px 0}.simcaption{font-size:13px!important;color:var(--muted)}@media(max-width:550px){.original-stat{padding:12px}.original-table th,.original-table td{padding:9px}.simbox{padding:15px}.original-block h3{font-size:19px}}.orig-timeline{list-style:none;padding:0 0 0 12px!important;margin:16px 0 25px;border-left:2px solid var(--line)}.orig-timeline li{position:relative;padding:0 0 18px 15px}.orig-timeline li:before{content:'';position:absolute;left:-18px;top:6px;width:10px;height:10px;background:var(--accent);border-radius:50%}.orig-timeline li small,.orig-timeline li strong{display:block}.orig-timeline li small{font-size:13px;color:var(--muted);margin-bottom:3px}.orig-timeline li p{margin:5px 0 0}.agentchart svg{display:block;width:100%;height:auto}.agentpoints{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;text-align:center;font-variant-numeric:tabular-nums}.agentpoints small,.agentpoints strong{display:block;overflow-wrap:anywhere}.agentpoints small{color:var(--muted)}.agentpoints strong{font-size:13px}.original-intro{margin:18px 0!important}.original-block p code{padding:2px 5px;background:var(--bg);border-radius:4px;font-size:.9em}.original-stat strong{overflow-wrap:anywhere}.poolcells{display:flex;flex-direction:column;gap:5px}.pooldots{display:flex;gap:4px;flex-wrap:wrap;justify-content:center}.pooldots i{width:14px;height:14px;border:1px solid var(--accent);background:var(--soft);border-radius:4px}.pooldots i.busy{background:var(--accent)}.statuslist{border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:16px 0}.statusrow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px;border-bottom:1px solid var(--line)}.statusrow:last-child{border:0}.statusrow strong,.statusrow small{display:block}.statusrow small{color:var(--muted)}.statuspill{font-size:12px;font-weight:700;padding:4px 8px;border-radius:5px;white-space:nowrap}.statuspill.ok{color:var(--accent);background:var(--soft)}.statuspill.fail{color:#b45309;background:#fff3df}.statuspill.pending{color:var(--muted);background:var(--bg)}.original-stat.wide{grid-column:1/-1}.studycheck .checkline{display:flex;align-items:flex-start;justify-content:flex-start;font-weight:400;gap:10px;cursor:pointer}.checkline input{accent-color:var(--accent);margin:6px 0 0;width:17px;height:17px;flex-shrink:0}.checkline:has(input:checked) span{color:var(--muted)}.studycheck .simbar{margin-bottom:18px}.privacy-grid,.principle-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.principle-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.principle-grid .flowpanel p{font-size:14px}.architecture{display:grid;gap:8px;text-align:center}.architecture .flowarrow{justify-self:center}.chartlegend{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin-bottom:12px}.chartlegend span{display:flex;align-items:center;gap:6px}.chartlegend i{width:20px;height:3px;background:var(--accent);display:inline-block}.chartlegend .legendnormal{background:var(--muted)}.policy-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(120px,1fr);gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.policy-row small,.policy-row strong{display:block;overflow-wrap:anywhere}.policy-row small{color:var(--muted);font-family:monospace}.policy-row select{width:100%;padding:9px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}.storage-policy .primary{margin-top:16px}.storage-policy .simcaption{margin-top:12px}.simbox details{margin-top:12px}.simbox summary{cursor:pointer;color:var(--muted);font-size:13px}@media(max-width:550px){.principle-grid{grid-template-columns:1fr}.policy-row{gap:8px}.privacy-grid .flowpanel{padding:10px}}.tokenrow{margin:13px 0}.tokenrow small{display:block;color:var(--muted);font-weight:600;margin-bottom:7px}.tokenline{display:flex;gap:6px;flex-wrap:wrap}.tok{padding:9px 10px;border-radius:6px;font-size:12px;font-weight:650;border:1px solid var(--line);overflow-wrap:anywhere}.tok.shared{background:var(--soft);color:var(--accent);border-color:var(--accent)}.tok.fresh{background:var(--bg);color:var(--ink)}.tokenpanel .chartlegend{margin-top:14px}.chartlegend .legendcache{background:var(--accent)}.chartlegend .legendfresh{background:var(--muted)}.cachechosen{border:2px solid var(--accent)!important;background:var(--soft)!important}.attention-equation{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px;font-family:Georgia,serif;font-size:clamp(14px,3.2vw,21px);padding:22px 8px;background:var(--bg);border:1px solid var(--line);border-radius:10px;margin:16px 0}.mathfrac{display:inline-flex;flex-direction:column;align-items:center;text-align:center;min-width:55px}.mathfrac>span:first-child{border-bottom:1px solid currentColor;padding:0 9px 3px}.mathfrac>span:last-child{padding-top:3px}.mathbracket{font-size:2em}.gpu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.gpu-card{padding:13px;min-width:0}.gpu-card h3{font-size:16px;margin-top:0}.metriclabel{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted)}.metriclabel strong{color:var(--ink);white-space:nowrap}.simbar .loadbar{background:var(--muted)}.costcomparison{margin:22px 0}.cache-sim .simbar{margin:8px 0 16px}@media(max-width:650px){.gpu-grid{grid-template-columns:1fr}.gpu-card h3{font-size:17px}.tokenline{gap:5px}.tok{padding:7px 8px}}.large-metric{font-size:clamp(24px,4vw,34px);font-weight:750;line-height:1.3}.simbar .failurebar{background:#b45309}.sequence{display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;margin:12px 0}.sequence>span:nth-child(odd){width:100%;padding:9px 7px;border:1px solid var(--line);background:var(--surface);border-radius:7px;font-size:13px;font-weight:650}.sequence>span:nth-child(even){color:var(--muted);font-size:13px}.partition-line{border-top:1px dashed var(--muted);border-bottom:1px dashed var(--muted);text-align:center;padding:9px;margin:12px 0;font-size:12px;color:var(--muted)}.spaced{margin-top:10px}.sim-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.sim-actions .secondary{padding:9px 12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:7px}.sim-actions button:disabled{opacity:.45;cursor:not-allowed}.leader-sim .gpu-grid{margin-top:12px}.leader-sim .simcaption{margin-top:10px}.sharebar{height:22px;border-radius:6px;display:flex;overflow:hidden;margin:6px 0 13px;background:var(--muted)}.sharebar span{width:7%;background:var(--accent)}.sharebar i{width:93%;background:var(--muted);opacity:.65}.semverparts .flowpanel{text-align:center}.semverparts .large-metric{font-size:40px}.range-options{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.range-options button{flex:1;min-width:70px;padding:10px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font-family:monospace;cursor:pointer}.range-options button.chosen{border-color:var(--accent);background:var(--soft);color:var(--accent);font-weight:750}.version-transition{font-family:monospace;font-size:15px;margin:13px 0}.version-transition strong{color:var(--accent)}.ci-policy .primary{margin-top:16px}.ci-policy .simcaption{margin-top:12px}.flowpanel>svg{display:block;width:100%;height:auto}</style></head><body><header class="top"><div class="wrap"><a class="brand" href="#"><span class="logo">&gt;_</span> DAILY BACKEND INSIGHT</a><button id="theme" aria-label="화면 테마 변경">◐ 테마</button></div></header><div id="hero" class="hero"><div class="wrap"><div><div class="kicker">READ · THINK · BUILD</div><h1>기술 뉴스에서<br>개발자의 사고로.</h1><p>실제 사건을 이해하고, CS 개념을 연결하고, 나만의 시스템 설계를 고민하는 개발자를 위한 학습 아카이브. 매주 월요일 오전 8시 발행.</p></div><div class="hero-meta"><div><b id="total">9</b><small>인사이트</small></div><div><b>20</b><small>분 / 학습 목표</small></div><div><b>3</b><small>실전 질문 / 글</small></div></div></div></div><main class="wrap main" id="main"><div id="listing"><div class="sectionhead"><div><h2>인사이트 아카이브</h2><p>2026.11.25부터 · 최신순</p></div><p id="count" aria-live="polite"></p></div><div class="search"><input id="query" type="search" placeholder="이슈, 기술, CS 개념 검색..." aria-label="인사이트 검색"><button class="smallbtn" id="savedOnly">☆ 북마크</button></div><div id="filters" class="filters"></div><div id="cards" class="grid"></div><p class="notice">사건 배경부터 CS 동작 원리, 실제 설계 문제까지 함께 공부하세요. 사건 정보와 설명용 가상 사례를 구분하며 각 글에 참고 출처를 제공합니다.</p></div><div id="detail" class="article hidden"></div></main><footer class="foot"><div class="wrap">DAILY BACKEND INSIGHT · 실제 사례 기반 CS 학습 · 개인 노트와 북마크는 현재 브라우저에만 저장됩니다.</div><div class="wrap" style="font-size:12px;margin-top:8px">#001~007은 채팅 원문 보존본으로 복원했습니다. #008~009는 상세 개정본입니다. 원문 자료의 검증 한계는 각 글의 안내를 참고하세요. 실전 문제는 가상 시나리오입니다.</div></footer><script id="data" type="application/json">[
   {
     "id": 1,
     "date": "2026-11-25",
@@ -4896,8 +4896,8 @@
     "id": 7,
     "date": "2026-12-01",
     "category": "개발 / 보안",
-    "title": "신뢰하던 오픈소스 패키지가 공격 경로가 된다면",
-    "description": "직접 작성하지 않은 코드의 실행 권한은 어디까지 허용해야 할까?",
+    "title": "악성 오픈소스 패키지 5,400개를 분석한 Databricks 보안 보고서",
+    "description": "내가 직접 작성하지 않은 코드를 어디까지 신뢰할 수 있을까?",
     "event": "2026.11.23 연구 발표",
     "facts": "【배경】 애플리케이션은 개발자가 직접 작성한 코드만으로 동작하지 않는다. Spring은 Maven, FastAPI는 pip, Vue는 npm을 통해 다른 사람이 만든 라이브러리와 도구를 이용한다. 이러한 외부 코드와 빌드 환경, 배포 시스템의 연결 관계를 소프트웨어 공급망이라고 한다.\n\n【정상적인 개발 흐름】 개발자가 의존성 파일에 필요한 라이브러리를 선언하면 패키지 관리자가 적절한 버전을 다운로드하고 그 라이브러리가 다시 필요로 하는 패키지까지 설치한다. CI 서버도 빌드와 테스트를 위해 동일한 작업을 수행한다. 프로젝트의 코드를 변경하지 않았더라도 외부 패키지의 선택 버전이 달라질 수 있다.\n\n【실제 연구】 Databricks 보안 연구팀은 2026년 11월 23일 공개한 연구에서 2025년 12월부터 2026년 10월 사이에 게시된 악성 npm 패키지 약 5,400개를 분석했다. 검색에서 확인된 공식 연구 내용에는 악성 패키지 중 54%가 lifecycle script를 선언했다는 결과와 AI 개발 도구 설정 및 서비스 인증 정보를 노리는 패키지에 관한 관찰이 있다. 이는 연구 표본에 관한 수치이며 전체 npm 패키지의 54%가 위험하다는 뜻은 아니다.\n\n【왜 설치 과정도 위험할까?】 설명용 상황에서 신뢰하던 라이브러리의 새 버전에 악성 코드가 포함됐다고 가정하자. 설치나 빌드 단계에서 그 코드가 실행될 수 있다면 애플리케이션을 기동하기 전부터 CI Runner의 환경 변수, 파일, 네트워크와 상호작용할 수 있다. CI Runner가 운영 배포 권한까지 가지고 있다면 위험 범위가 넓어진다. 해당 연구가 모든 패키지에서 실제 정보 탈취가 성공했다고 주장하는 것은 아니다.",
     "analysis": "【확인된 사실】 Databricks가 악성 npm 패키지 표본을 분석한 연구 결과가 공개됐다. npm에서 관찰된 비율을 Maven이나 pip에 그대로 적용할 수 없으며 다운로드 수는 실제 감염자 수와 동일하지 않다.\n\n【개발자 관점】 빠른 업데이트는 기능 개선과 보안 패치에 유리하지만 검토되지 않은 코드가 들어올 수 있다. 반대로 모든 업데이트를 막으면 알려진 취약점에 오래 노출될 수 있다. 빌드 속도, 변경 검토 비용, CI 접근 권한 및 사고 발생 시 영향을 받는 서비스의 범위를 함께 검토해야 한다.",
@@ -4958,7 +4958,921 @@
           "운영 서비스 영향 가능"
         ]
       }
-    ]
+    ],
+    "original": {
+      "heading": "데일리 백엔드 인사이트 #007",
+      "subtitle": "2026년 12월 1일 화요일 · 오픈소스 / 소프트웨어 공급망 보안 / CI/CD",
+      "note": "아래는 사용자가 제공한 채팅 원문의 보존본입니다. 연구 결과의 수치와 기사 발행일, 사건 경위 및 출처 링크는 이번 복원 과정에서 독립적으로 재검증하지 않았습니다. 복사 과정에서 누락된 구조도와 상호작용은 설명용으로 재현했습니다. 줄바꿈이 누락된 Python 및 명령어 예제는 읽을 수 있도록 정리했습니다. 실습 답안은 현재 브라우저에만 저장되며 AI 평가 기능은 연결하지 않았습니다.",
+      "intro": "오늘은 애플리케이션 코드 자체에 문제가 없더라도 외부 라이브러리를 설치하는 과정에서 서비스 전체가 위험해질 수 있는 문제를 살펴보자.\n\nSpring 프로젝트에서 사용하는 Maven, FastAPI 프로젝트에서 사용하는 pip, Vue 프로젝트에서 사용하는 npm 모두 관련된 주제야.\n\n**내가 직접 작성하지 않은 코드를 어디까지 신뢰할 수 있을까?**\n\n사건 이해 3분 · CS 학습 7분 · 문제 해결 10분",
+      "sections": [
+        {
+          "title": "1. 오늘의 이슈 — 악성 오픈소스 패키지 5,400개를 분석한 Databricks 보안 보고서",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "2026년 11월 23일 공식 연구 결과 발표"
+            },
+            {
+              "type": "stats",
+              "items": [
+                [
+                  "분석 대상 악성 npm 패키지",
+                  "약 5,400개"
+                ]
+              ]
+            },
+            {
+              "type": "h3",
+              "text": "정상 패키지를 탈취한 사례의 비중"
+            },
+            {
+              "type": "supplyshare"
+            },
+            {
+              "type": "h3",
+              "text": "분석 대상 패키지의 다운로드 비중"
+            },
+            {
+              "type": "stats",
+              "items": [
+                [
+                  "탈취된 기존 정상 패키지가 차지한 다운로드 비중",
+                  "99% 이상"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "탈취된 기존 정상 패키지가 차지한 다운로드 비중. 다운로드 횟수가 실제 감염자 수를 의미하지는 않아."
+            },
+            {
+              "type": "p",
+              "text": "2026년 11월 23일 Databricks의 보안 연구팀은 2025년 12월부터 2026년 10월까지 공개된 약 5,400개의 악성 npm 패키지를 분석한 연구 결과를 발표했어."
+            },
+            {
+              "type": "p",
+              "text": "특히 주목할 만한 사실은 처음부터 악성 목적으로 만들어진 패키지보다 **기존에 개발자들이 신뢰하고 사용하던 정상 패키지가 탈취됐을 때 노출 규모가 훨씬 컸다**는 점이야."
+            },
+            {
+              "type": "p",
+              "text": "또한 공격 대상이 패키지 배포용 인증 토큰에서 CI/CD 환경으로 확대되고 있으며, MCP 서버와 AI 개발 도구도 새로운 공격 대상이 되고 있다고 분석했어."
+            },
+            {
+              "type": "link",
+              "name": "Databricks Blog",
+              "url": "https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026"
+            },
+            {
+              "type": "p",
+              "text": "이번 이슈의 날짜는 개별 해킹 사건의 발생일이 아니라 새로운 보안 연구 결과가 공개된 날짜야."
+            },
+            {
+              "type": "h3",
+              "text": "실제 피해 사례 — Claude Code 확장 프로그램 위조"
+            },
+            {
+              "type": "p",
+              "text": "2026년 10월에는 Cursor의 확장 프로그램 마켓플레이스에 악성 코드가 포함된 Claude Code 확장 프로그램의 위조본이 등록되는 사건도 발생했어."
+            },
+            {
+              "type": "p",
+              "text": "WIRED의 보도에 따르면 해당 확장 프로그램은 약 11시간 동안 배포됐으며 최대 5,000명의 사용자에게 영향을 미쳤을 가능성이 있어. Anthropic의 공식 확장 프로그램 자체가 침해된 것은 아니며, 정확한 감염 규모와 악성 프로그램의 등록 경로는 확인되지 않았어."
+            },
+            {
+              "type": "link",
+              "name": "WIRED",
+              "url": "https://www.wired.com/story/trojan-malware-targets-thousands-of-anthropic-claude-developer-systems"
+            },
+            {
+              "type": "p",
+              "text": "두 자료는 별개의 사건과 연구 결과지만, 공통적으로 개발자가 신뢰하는 외부 소프트웨어가 보안 위험의 출발점이 될 수 있다는 사실을 보여줘."
+            },
+            {
+              "type": "h3",
+              "text": "왜 백엔드 개발자에게 중요한 문제일까?"
+            },
+            {
+              "type": "p",
+              "text": "예를 들어 다음과 같은 명령어는 프로젝트를 개발하면서 흔히 사용하는 명령어야."
+            },
+            {
+              "type": "code",
+              "text": "npm install\npip install -r requirements.txt\n./mvnw clean package"
+            },
+            {
+              "type": "p",
+              "text": "하지만 이 과정에서 외부에서 가져온 코드가 설치되거나 실행될 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "개발 환경에는 DB 접속 정보, Git 인증 정보, LLM API Key, 클라우드 접근 권한 등이 존재할 수 있기 때문에 개발자의 컴퓨터나 빌드 서버가 침해되면 운영 서비스까지 영향을 받을 가능성이 생겨."
+            }
+          ]
+        },
+        {
+          "title": "2. 오늘 알아야 할 CS 배경지식",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "CS ① Software Supply Chain & Transitive Dependency"
+            },
+            {
+              "type": "p",
+              "text": "소프트웨어 공급망(Software Supply Chain)이란 소프트웨어가 개발되고 빌드되어 사용자에게 배포되기까지 관여하는 코드, 라이브러리, 개발 도구, 인프라 등의 전체 연결 관계를 의미해."
+            },
+            {
+              "type": "p",
+              "text": "여기서 중요한 개념이 **전이 의존성(Transitive Dependency)**이야."
+            },
+            {
+              "type": "p",
+              "text": "내가 직접 설치한 라이브러리가 내부적으로 다른 라이브러리를 사용하고, 그 라이브러리가 또 다른 라이브러리를 사용하는 관계를 말해."
+            },
+            {
+              "type": "dependencygraph"
+            },
+            {
+              "type": "p",
+              "text": "내가 직접 설치하지 않은 라이브러리 F도 의존성 관계를 통해 프로젝트에 포함될 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "자료구조 관점에서 보면 라이브러리 간 의존성은 방향 그래프(Directed Graph)로 표현할 수 있어. 하나의 라이브러리를 여러 라이브러리가 공통으로 참조할 수도 있지."
+            },
+            {
+              "type": "p",
+              "text": "Spring Boot 프로젝트에서는 다음 명령어로 Maven이 해석한 의존성 관계를 확인할 수 있어."
+            },
+            {
+              "type": "code",
+              "text": ".\\mvnw dependency:tree"
+            },
+            {
+              "type": "p",
+              "text": "가령 다음과 같은 결과가 출력될 수 있어."
+            },
+            {
+              "type": "code",
+              "text": "my-project\n ├── spring-boot-starter-web\n │    ├── spring-web\n │    └── spring-webmvc\n └── spring-boot-starter-jdbc\n      ├── spring-jdbc\n      └── HikariCP"
+            },
+            {
+              "type": "p",
+              "text": "`pom.xml`에 HikariCP를 직접 작성하지 않았더라도 `spring-boot-starter-jdbc`의 의존성을 통해 포함될 수 있는 거야."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "생태계",
+                "패키지 관리자",
+                "의존성 확인 명령어"
+              ],
+              "rows": [
+                [
+                  "Java / Spring",
+                  "Maven",
+                  "`mvn dependency:tree`"
+                ],
+                [
+                  "Python / FastAPI",
+                  "pip",
+                  "`pip inspect`"
+                ],
+                [
+                  "JavaScript / Vue",
+                  "npm",
+                  "`npm ls --all`"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "**이번 사건과의 연결:** 널리 사용되는 라이브러리 하나가 침해되면 해당 라이브러리에 직간접적으로 의존하는 수많은 프로젝트가 영향을 받을 수 있어."
+            },
+            {
+              "type": "h3",
+              "text": "CS ② Semantic Versioning & Lock File"
+            },
+            {
+              "type": "p",
+              "text": "라이브러리의 버전을 관리하는 방식도 보안에 영향을 줘."
+            },
+            {
+              "type": "p",
+              "text": "Semantic Versioning(SemVer)은 소프트웨어 버전을 일반적으로 세 개의 숫자로 구분하는 규칙이야."
+            },
+            {
+              "type": "semverparts"
+            },
+            {
+              "type": "p",
+              "text": "예를 들어 Vue 프로젝트의 `package.json`에 다음과 같이 작성할 수 있어."
+            },
+            {
+              "type": "code",
+              "text": "{\n  \"dependencies\": {\n    \"example-library\": \"^2.4.1\"\n  }\n}"
+            },
+            {
+              "type": "p",
+              "text": "`^2.4.1`은 일반적인 정식 버전 기준으로 2.4.1 이상, 3.0.0 미만의 버전을 허용한다는 의미야."
+            },
+            {
+              "type": "sim",
+              "kind": "semverRange"
+            },
+            {
+              "type": "p",
+              "text": "버전 범위에 포함된다는 의미이며, 실제 설치 버전은 Lock File과 설치 명령 등에 따라 달라져."
+            },
+            {
+              "type": "p",
+              "text": "정상 라이브러리의 새로운 버전에 악성 코드가 포함된다면 허용된 버전 범위에 의해 해당 버전이 설치될 가능성이 있어."
+            },
+            {
+              "type": "h3",
+              "text": "Lock File이란?"
+            },
+            {
+              "type": "p",
+              "text": "패키지 관리자가 실제로 선택한 라이브러리 버전과 의존성 관계 등을 기록한 파일이야."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "파일",
+                "역할"
+              ],
+              "rows": [
+                [
+                  "`package.json`",
+                  "필요한 라이브러리와 허용 버전 선언"
+                ],
+                [
+                  "`package-lock.json`",
+                  "실제 해석된 의존성 버전 기록"
+                ],
+                [
+                  "`requirements.txt`",
+                  "Python 패키지 설치 요구사항 선언"
+                ],
+                [
+                  "`uv.lock`",
+                  "Python 의존성 해석 결과 고정"
+                ],
+                [
+                  "`pom.xml`",
+                  "Maven 의존성 및 빌드 설정 선언"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "`requirements.txt`와 `pom.xml`은 그 자체로 완전한 Lock File과 동일한 것은 아니야."
+            },
+            {
+              "type": "p",
+              "text": "Lock File을 사용하면 여러 개발자와 CI 서버가 동일한 의존성을 설치하는 재현 가능한 빌드(Reproducible Build)에 가까워질 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "다만 버전을 고정하더라도 해당 버전 자체에 악성 코드나 취약점이 있다면 안전하다고 할 수는 없어."
+            },
+            {
+              "type": "p",
+              "text": "**이번 사건과의 연결:** 신뢰하던 패키지가 업데이트되는 순간 새로운 보안 위험이 유입될 수 있기 때문에 버전 변경도 코드 변경과 마찬가지로 관리해야 해."
+            },
+            {
+              "type": "h3",
+              "text": "CS ③ CI/CD & Build-time Execution"
+            },
+            {
+              "type": "p",
+              "text": "CI/CD는 개발자가 작성한 코드를 자동으로 검증하고 빌드하고 배포하는 일련의 개발 프로세스야."
+            },
+            {
+              "type": "bullets",
+              "items": [
+                "CI(Continuous Integration): 코드 변경을 통합하고 자동으로 빌드 및 테스트하는 과정.",
+                "Continuous Delivery: 검증된 코드를 언제든 배포할 수 있는 상태로 유지하는 과정.",
+                "Continuous Deployment: 검증을 통과한 변경 사항을 자동으로 운영 환경에 배포하는 과정."
+              ]
+            },
+            {
+              "type": "flow",
+              "label": "CI/CD 과정 (설명용 재현)",
+              "items": [
+                "코드 변경",
+                "의존성 설치",
+                "빌드 및 테스트",
+                "배포"
+              ]
+            },
+            {
+              "type": "p",
+              "text": "외부 라이브러리를 설치하는 단계에서 침해가 발생하면 이후 빌드와 배포에도 영향을 줄 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "많은 초보 개발자가 라이브러리는 자신의 코드에서 해당 라이브러리의 함수를 호출해야만 실행된다고 생각해."
+            },
+            {
+              "type": "p",
+              "text": "하지만 패키지 관리자와 빌드 도구에 따라 설치 스크립트, 빌드 백엔드, 빌드 플러그인 등의 코드가 설치 및 빌드 과정에서 실행될 수 있어."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "개발 환경",
+                "코드 실행이 가능한 지점의 예"
+              ],
+              "rows": [
+                [
+                  "npm",
+                  "Lifecycle Script"
+                ],
+                [
+                  "Python",
+                  "소스 배포본의 빌드 백엔드"
+                ],
+                [
+                  "Maven",
+                  "Maven Plugin, Annotation Processor"
+                ],
+                [
+                  "Docker",
+                  "Dockerfile의 RUN 명령"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "모든 라이브러리가 설치 시 코드를 실행한다는 의미는 아니야. 패키지 형식과 빌드 설정에 따라 달라져."
+            },
+            {
+              "type": "h3",
+              "text": "환경 변수는 안전할까?"
+            },
+            {
+              "type": "p",
+              "text": "Spring이나 FastAPI에서 API Key를 환경 변수로 관리하는 것은 소스 코드에 직접 작성하는 것보다 안전한 관리 방식이야."
+            },
+            {
+              "type": "code",
+              "text": "import os\napi_key = os.getenv(\"OPENAI_API_KEY\")"
+            },
+            {
+              "type": "p",
+              "text": "그러나 환경 변수는 암호화 저장소나 실행 권한 격리 장치가 아니야. 해당 환경 변수를 전달받은 프로세스에서 실행되는 코드라면 접근할 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "**이번 사건과의 연결:** Databricks는 분석 대상 중 공격자들이 패키지 배포용 인증 정보뿐 아니라 CI 환경을 노리는 사례도 발견했어. 빌드 환경에 어떤 권한과 비밀 정보가 제공되는지가 중요한 이유야."
+            },
+            {
+              "type": "link",
+              "name": "Databricks Blog",
+              "url": "https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026"
+            },
+            {
+              "type": "h3",
+              "text": "CS ④ Integrity, Digital Signature & Provenance"
+            },
+            {
+              "type": "p",
+              "text": "외부에서 다운로드한 파일이 신뢰할 수 있는 파일인지 확인하려면 세 가지 개념을 구분해야 해."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "개념",
+                "확인하려는 내용"
+              ],
+              "rows": [
+                [
+                  "Integrity (무결성)",
+                  "파일이 예상한 내용과 동일한가?"
+                ],
+                [
+                  "Digital Signature (전자서명)",
+                  "해당 파일이 신뢰하는 서명자의 키로 서명됐는가?"
+                ],
+                [
+                  "Provenance (출처 증명)",
+                  "어떤 소스와 빌드 환경을 통해 생성됐는가?"
+                ]
+              ]
+            },
+            {
+              "type": "h3",
+              "text": "해시를 이용한 무결성 검증"
+            },
+            {
+              "type": "hashcompare"
+            },
+            {
+              "type": "p",
+              "text": "해시값은 설명을 위한 가상의 값이야. 비교 기준이 되는 해시값도 신뢰할 수 있는 경로에서 얻어야 해."
+            },
+            {
+              "type": "p",
+              "text": "하지만 해시값이 일치한다고 해서 해당 파일에 악성 코드가 없다는 의미는 아니야."
+            },
+            {
+              "type": "p",
+              "text": "전자서명도 마찬가지야. 공격자가 정상적인 배포 환경을 침해해서 악성 파일이 정식 서명 절차를 거치도록 만들었다면 유효한 서명이 존재할 수도 있어."
+            },
+            {
+              "type": "p",
+              "text": "Provenance는 소프트웨어가 어떤 저장소, 커밋, 빌드 환경을 통해 생성됐는지 검증하는 데 도움을 주는 개념이야. 대표적인 관련 보안 표준으로 SLSA가 있어."
+            },
+            {
+              "type": "p",
+              "text": "**무결성, 전자서명, 출처 증명은 모두 중요한 보안 요소지만 코드의 안전성 자체를 보장하는 것은 아니야.**"
+            }
+          ]
+        },
+        {
+          "title": "3. 백엔드 개발자 관점에서 사건 분석",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "다운로드 수가 많은 라이브러리는 안전할까?"
+            },
+            {
+              "type": "p",
+              "text": "Databricks의 연구 결과를 보면 오히려 기존에 신뢰받던 패키지가 탈취됐을 때 잠재적인 피해 규모가 커질 수 있다는 점을 알 수 있어."
+            },
+            {
+              "type": "h3",
+              "text": "소프트웨어 공급망의 잠재적 침해 확산 경로"
+            },
+            {
+              "type": "flow",
+              "label": "일반적인 위협 모델 (설명용 재현)",
+              "items": [
+                "정상 패키지 침해",
+                "의존성 설치 및 빌드",
+                "CI 환경의 권한 노출 가능성",
+                "운영 환경에 영향 가능성"
+              ]
+            },
+            {
+              "type": "p",
+              "text": "연구 결과를 바탕으로 구성한 일반적인 위협 모델이며, 모든 피해 사례가 이러한 경로를 따랐다는 의미는 아니야."
+            },
+            {
+              "type": "h3",
+              "text": "확인된 사실과 기술적 추론 구분"
+            },
+            {
+              "type": "table",
+              "headers": [
+                "확인된 사실",
+                "개발자로서 고려할 설계 문제"
+              ],
+              "rows": [
+                [
+                  "약 5,400개의 악성 npm 패키지 분석",
+                  "외부 의존성 관리"
+                ],
+                [
+                  "정상 패키지 탈취 사례가 다운로드 대부분을 차지",
+                  "라이브러리 인지도와 실제 안전성의 차이"
+                ],
+                [
+                  "CI 환경을 노리는 공격 사례 발견",
+                  "빌드 서버의 권한 및 비밀 정보 관리"
+                ],
+                [
+                  "악성 MCP 서버 등 AI 관련 패키지 발견",
+                  "AI 도구의 신뢰 경계"
+                ],
+                [
+                  "위조 개발 도구 확장 프로그램 배포 사건 발생",
+                  "개발자 PC와 운영 환경의 권한 분리"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "이번 npm 연구 결과를 Maven이나 pip의 악성 패키지 발생 비율로 그대로 적용할 수는 없어. 다만 외부 코드를 가져오고 실행한다는 공통적인 특성 때문에 유사한 설계 문제를 검토할 가치가 있어."
+            },
+            {
+              "type": "h3",
+              "text": "실무에서 충돌하는 요구사항"
+            },
+            {
+              "type": "table",
+              "headers": [
+                "개발팀의 요구",
+                "보안팀의 요구"
+              ],
+              "rows": [
+                [
+                  "새로운 라이브러리를 빠르게 도입",
+                  "외부 코드의 안전성 검증"
+                ],
+                [
+                  "자동 업데이트로 유지보수 편의성 확보",
+                  "예상하지 못한 변경 제한"
+                ],
+                [
+                  "빠른 CI/CD 배포",
+                  "빌드 및 배포 과정 검증"
+                ],
+                [
+                  "다양한 AI 도구 활용",
+                  "실행 권한과 데이터 접근 통제"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "보안을 강화하는 과정에서 개발 생산성이 낮아질 수도 있고, 개발 편의성만 추구하다 보면 보안 위험이 증가할 수도 있어. 이러한 상충 관계를 Trade-off라고 해."
+            }
+          ]
+        },
+        {
+          "title": "4. 나라면 어떻게 해결할까?",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "가상 시나리오 — AI 교통편 자동 예약 서비스의 공급망 침해"
+            },
+            {
+              "type": "p",
+              "text": "네가 기획했던 AI Agent 기반 교통편 추천 및 자동 예약 서비스를 실제로 운영하고 있다고 가정해 보자."
+            },
+            {
+              "type": "p",
+              "text": "Spring Boot는 회원과 예약 정보를 관리하고, FastAPI는 AI Agent를 실행하며, Vue는 사용자 인터페이스를 담당하는 구조야."
+            },
+            {
+              "type": "supplyarch"
+            },
+            {
+              "type": "h3",
+              "text": "서비스 운영 조건"
+            },
+            {
+              "type": "p",
+              "text": "아래 조건은 모두 사고력 훈련을 위한 가상의 설정이야."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "항목",
+                "조건"
+              ],
+              "rows": [
+                [
+                  "전체 회원",
+                  "50만 명"
+                ],
+                [
+                  "일일 예약 요청",
+                  "20,000건"
+                ],
+                [
+                  "개발팀 인원",
+                  "6명"
+                ],
+                [
+                  "외부 의존성",
+                  "직간접 포함 약 400개"
+                ],
+                [
+                  "배포 횟수",
+                  "하루 평균 5회"
+                ],
+                [
+                  "CI 환경",
+                  "세 프로젝트가 공용 Runner 사용"
+                ],
+                [
+                  "현재 빌드 시간",
+                  "평균 5분"
+                ],
+                [
+                  "허용 빌드 시간",
+                  "최대 8분"
+                ],
+                [
+                  "운영 환경 인증 정보",
+                  "CI Runner에서 접근 가능"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "어느 날 평소 사용하던 정상 라이브러리의 새로운 버전에 악성 코드가 포함됐다는 보안 공지가 발표됐어."
+            },
+            {
+              "type": "p",
+              "text": "해당 버전은 이미 오늘 오전 프로젝트의 자동 빌드 과정에서 설치됐고, 생성된 Docker Image는 운영 서버에 배포된 상태야."
+            },
+            {
+              "type": "h3",
+              "text": "Q1. 라이브러리 업데이트 정책 설계"
+            },
+            {
+              "type": "p",
+              "text": "현재 사용 중인 라이브러리의 상태는 다음과 같아."
+            },
+            {
+              "type": "libraryupdates",
+              "items": [
+                [
+                  "라이브러리 A",
+                  "1.2.3",
+                  "1.2.4",
+                  "최신 버전에서 악성 코드 발견"
+                ],
+                [
+                  "라이브러리 B",
+                  "3.1.0",
+                  "3.1.1",
+                  "기존 버전의 심각한 보안 취약점 수정"
+                ],
+                [
+                  "라이브러리 C",
+                  "2.0.0",
+                  "2.1.0",
+                  "일반적인 신규 기능 추가"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "라이브러리 버전을 항상 고정하면 새로운 악성 업데이트를 피할 수 있는 경우도 있지만, 기존 버전의 보안 취약점이 수정됐을 때 업데이트가 늦어질 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "너라면 라이브러리 업데이트 정책을 어떻게 설계할 거야?"
+            },
+            {
+              "type": "p",
+              "text": "모든 업데이트를 자동으로 적용할지, 개발자가 직접 승인할지, 보안 업데이트와 일반 기능 업데이트를 다르게 처리할지 고민해 봐. 전이 의존성의 변경까지 어떻게 관리할지도 고려해야 해."
+            },
+            {
+              "type": "h3",
+              "text": "Q2. CI/CD 실행 권한 설계"
+            },
+            {
+              "type": "p",
+              "text": "현재 CI Runner에는 다음과 같은 정보와 권한이 존재해."
+            },
+            {
+              "type": "cipermissions",
+              "heading": "의존성 설치 및 빌드 단계의 권한 설계",
+              "intro": "빌드와 배포를 분리할 수 있다고 가정하고, 의존성 설치 및 빌드 단계에서 허용할 권한을 선택해 봐.",
+              "fields": [
+                [
+                  "Git 저장소 읽기 권한",
+                  "소스 코드 다운로드"
+                ],
+                [
+                  "Git 저장소 쓰기 권한",
+                  "저장소 변경"
+                ],
+                [
+                  "운영 DB 접속 정보",
+                  "회원 및 예약 데이터 접근"
+                ],
+                [
+                  "LLM API Key",
+                  "AI 모델 호출"
+                ],
+                [
+                  "테스트 DB 접속 정보",
+                  "통합 테스트 실행"
+                ],
+                [
+                  "Docker Registry 쓰기 권한",
+                  "이미지 업로드"
+                ],
+                [
+                  "운영 서버 배포 권한",
+                  "실제 서비스 배포"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "추가로 의존성 설치 과정에서 인터넷 연결이 필요한데, 악성 라이브러리도 인터넷을 통해 외부 서버와 통신할 가능성이 있어."
+            },
+            {
+              "type": "p",
+              "text": "정상적인 라이브러리 다운로드는 허용하면서 불필요한 외부 통신을 제한하려면 어떤 구조가 필요할까?"
+            },
+            {
+              "type": "h3",
+              "text": "Q3. 이미 악성 라이브러리가 운영 서버에 배포됐다면?"
+            },
+            {
+              "type": "p",
+              "text": "오전 10시에 보안 사고를 인지했고 다음과 같은 상황이 확인됐어."
+            },
+            {
+              "type": "h3",
+              "text": "가상의 사고 대응 대시보드"
+            },
+            {
+              "type": "stats",
+              "items": [
+                [
+                  "악성 버전 설치 후 경과",
+                  "4시간"
+                ],
+                [
+                  "영향 가능 서버",
+                  "6대"
+                ],
+                [
+                  "처리 중인 예약",
+                  "320건"
+                ],
+                [
+                  "실제 정보 유출 여부",
+                  "미확인"
+                ]
+              ]
+            },
+            {
+              "type": "h3",
+              "text": "현재 확인된 로그"
+            },
+            {
+              "type": "timeline",
+              "items": [
+                [
+                  "06:00",
+                  "의존성 설치 완료",
+                  ""
+                ],
+                [
+                  "06:05",
+                  "Docker Image 생성",
+                  ""
+                ],
+                [
+                  "06:10",
+                  "운영 환경 배포",
+                  ""
+                ],
+                [
+                  "06:15",
+                  "알 수 없는 외부 통신 발견",
+                  ""
+                ],
+                [
+                  "10:00",
+                  "악성 패키지 관련 공지 확인",
+                  ""
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "악성 라이브러리를 제거하고 이전 버전으로 되돌리면 사고 대응이 끝난 걸까?"
+            },
+            {
+              "type": "p",
+              "text": "이미 노출됐을 가능성이 있는 인증 정보와 배포 이미지, 개발자 PC, CI 서버를 어떻게 처리할지 생각해 봐."
+            },
+            {
+              "type": "p",
+              "text": "특히 현재 예약 및 결제가 진행 중인 고객 320명이 있다는 조건에서 서비스 중단 여부와 대응 작업의 우선순위를 결정해 봐."
+            },
+            {
+              "type": "notes",
+              "heading": "오늘의 문제 해결 노트",
+              "intro": "기술 이름을 정확히 모르더라도 해결 방법과 판단 근거를 중심으로 작성해 봐.",
+              "labels": [
+                "Q1. 라이브러리 업데이트 정책",
+                "Q3. 보안 사고 대응 및 복구"
+              ],
+              "indices": [
+                0,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "title": "5. 출처 및 추가 학습 자료",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "실제 사건 및 연구 자료"
+            },
+            {
+              "type": "linktable",
+              "headers": [
+                "출처",
+                "날짜 및 내용"
+              ],
+              "rows": [
+                [
+                  "Databricks 공식 보안 연구 보고서",
+                  "https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026",
+                  "2026.11.23 · 악성 npm 패키지 약 5,400개 분석"
+                ],
+                [
+                  "WIRED — Claude 개발 도구 공급망 침해",
+                  "https://www.wired.com/story/trojan-malware-targets-thousands-of-anthropic-claude-developer-systems",
+                  "2026년 10월 보도 · 위조 확장 프로그램 사건"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Databricks 보고서의 발행일은 확인했지만 WIRED 기사의 정확한 발행 일자와 개별 사건의 발생 일자는 이번 검색 결과에서 확인하지 못했어. 따라서 날짜를 임의로 특정하지 않았어."
+            },
+            {
+              "type": "h3",
+              "text": "CS 공식 기술 문서"
+            },
+            {
+              "type": "linktable",
+              "headers": [
+                "자료",
+                "학습 내용"
+              ],
+              "rows": [
+                [
+                  "Apache Maven — Dependency Mechanism",
+                  "https://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html",
+                  "전이 의존성 및 의존성 관리"
+                ],
+                [
+                  "Semantic Versioning",
+                  "https://semver.org/",
+                  "라이브러리 버전 관리 규칙"
+                ],
+                [
+                  "npm — package-lock.json",
+                  "https://docs.npmjs.com/cli/v11/configuring-npm/package-lock-json",
+                  "Lock File의 역할"
+                ],
+                [
+                  "pip — Secure Installs",
+                  "https://pip.pypa.io/en/stable/topics/secure-installs/",
+                  "Python 패키지 설치 보안"
+                ],
+                [
+                  "SLSA 공식 문서",
+                  "https://slsa.dev/",
+                  "소프트웨어 공급망 및 빌드 출처 검증"
+                ],
+                [
+                  "OWASP Dependency-Check",
+                  "https://owasp.org/www-project-dependency-check/",
+                  "외부 라이브러리의 알려진 취약점 검사"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "참고로 알려진 취약점을 검사하는 도구가 새롭게 등장한 악성 패키지까지 반드시 탐지할 수 있는 것은 아니야."
+            }
+          ]
+        },
+        {
+          "title": "6. 오늘의 CS 복습 체크리스트",
+          "blocks": [
+            {
+              "type": "checklist",
+              "heading": "오늘의 학습 달성도",
+              "items": [
+                "직접 의존성과 전이 의존성의 차이를 설명할 수 있다.",
+                "Semantic Versioning과 Lock File의 역할을 이해했다.",
+                "CI/CD 과정에서도 외부 코드가 실행될 수 있다는 것을 이해했다.",
+                "환경 변수 관리와 실행 권한 격리의 차이를 이해했다.",
+                "무결성, 전자서명, 출처 증명의 차이를 설명할 수 있다.",
+                "라이브러리 버전 고정과 보안 업데이트 사이의 트레이드오프를 이해했다."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "오늘의 핵심 사고 주제",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**백엔드 개발자가 책임져야 하는 코드의 범위는 자신이 직접 작성한 코드에만 국한되지 않는다.**"
+            },
+            {
+              "type": "p",
+              "text": "특히 AI Application Backend Developer는 일반적인 백엔드 라이브러리뿐만 아니라 LangChain, LangGraph, MCP 서버, AI Agent 도구, 외부 모델 등 다양한 구성 요소를 활용하기 때문에 소프트웨어 공급망을 이해하는 것이 중요해."
+            },
+            {
+              "type": "p",
+              "text": "오늘 배운 개념을 실제 프로젝트와 연결하기 위해 기존 Spring 프로젝트에서 `.\\mvnw dependency:tree` 명령어를 한 번 실행해 봐. 직접 선언하지 않았는데도 얼마나 많은 라이브러리가 프로젝트에 포함되어 있는지 확인하는 것부터 시작하면 좋아."
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "id": 8,
@@ -5138,7 +6052,7 @@ function renderOriginalBlock(b,x){
  case 'formula':return '<div class="original-formula">'+E(b.text)+'</div>';
  case 'timeline':return '<ol class="orig-timeline">'+b.items.map(i=>'<li><small>'+E(i[0])+'</small><strong>'+E(i[1])+'</strong><p>'+E(i[2])+'</p></li>').join('')+'</ol>';
  case 'quote':return '<blockquote class="original-callout">'+F(b.text)+'</blockquote>';
- case 'sim':if(b.kind==='leaderElection')return leaderElectionHtml();if(b.kind==='replicationLag')return lagSimHtml();if(b.kind==='promptCache')return promptCacheHtml();if(b.kind==='poolDrain')return poolSimHtml();if(b.kind==='agentCalls')return agentSimHtml();return b.kind==='threads'?'<div class="simbox"><h3>스레드 풀 부하 시뮬레이션</h3><p class="simcaption">슬라이더를 움직이면서 외부 서버의 응답 지연이 미치는 영향을 확인해 봐.</p><label for="simRps">초당 요청 수 <strong id="simRpsValue">500 RPS</strong></label><input id="simRps" type="range" min="50" max="1000" step="10" value="500"><label for="simMs">요청당 스레드 점유 시간 <strong id="simMsValue">700ms</strong></label><input id="simMs" type="range" min="10" max="5000" step="10" value="700"><label for="simPool">최대 스레드 수 <select id="simPool"><option>100</option><option>200</option><option selected>500</option></select></label><div class="original-stats"><div class="original-stat"><small>필요한 동시 처리 스레드</small><strong id="simNeed">350개</strong></div><div class="original-stat"><small>최대 이론적 처리량</small><strong id="simCap">714 RPS</strong></div></div><label>스레드 수요 / 최대 용량 <strong id="simRatio">70%</strong></label><div class="simbar"><div id="simFill" style="width:70%"></div></div><div id="simStatus" class="simstatus" aria-live="polite">이론상 현재 요청량 처리 가능</div></div>':'';
+ case 'sim':if(b.kind==='semverRange')return semverRangeHtml();if(b.kind==='leaderElection')return leaderElectionHtml();if(b.kind==='replicationLag')return lagSimHtml();if(b.kind==='promptCache')return promptCacheHtml();if(b.kind==='poolDrain')return poolSimHtml();if(b.kind==='agentCalls')return agentSimHtml();return b.kind==='threads'?'<div class="simbox"><h3>스레드 풀 부하 시뮬레이션</h3><p class="simcaption">슬라이더를 움직이면서 외부 서버의 응답 지연이 미치는 영향을 확인해 봐.</p><label for="simRps">초당 요청 수 <strong id="simRpsValue">500 RPS</strong></label><input id="simRps" type="range" min="50" max="1000" step="10" value="500"><label for="simMs">요청당 스레드 점유 시간 <strong id="simMsValue">700ms</strong></label><input id="simMs" type="range" min="10" max="5000" step="10" value="700"><label for="simPool">최대 스레드 수 <select id="simPool"><option>100</option><option>200</option><option selected>500</option></select></label><div class="original-stats"><div class="original-stat"><small>필요한 동시 처리 스레드</small><strong id="simNeed">350개</strong></div><div class="original-stat"><small>최대 이론적 처리량</small><strong id="simCap">714 RPS</strong></div></div><label>스레드 수요 / 최대 용량 <strong id="simRatio">70%</strong></label><div class="simbar"><div id="simFill" style="width:70%"></div></div><div id="simStatus" class="simstatus" aria-live="polite">이론상 현재 요청량 처리 가능</div></div>':'';
 
  case 'pooldiagram':return '<div class="flowpanel"><h3>'+E(b.label)+'</h3><div class="flowsteps"><div class="flowstep">애플리케이션<br>Connection 요청</div><span class="flowarrow">→</span><div class="flowstep poolcells"><span>사용 중</span><div class="pooldots">'+Array.from({length:6},()=>'<i class="busy"></i>').join('')+'</div><span>사용 가능</span><div class="pooldots">'+Array.from({length:4},()=>'<i></i>').join('')+'</div></div><span class="flowarrow">→</span><div class="flowstep">Database</div></div></div>';
  case 'stateflow':return '<div class="flowpanel"><h3>'+E(b.label)+'</h3><div class="flowsteps"><div class="flowstep">PENDING</div><span class="flowarrow">→</span><div class="flowstep">RUNNING</div><span class="flowarrow">→</span><div class="flowstep">COMPLETED<br>FAILED<br>CANCELLED</div></div></div>';
@@ -5169,6 +6083,14 @@ function renderOriginalBlock(b,x){
  case 'dbfailarch':return '<div class="flowpanel"><h3>사고력 훈련을 위한 가상의 서비스 아키텍처 (웹용 재현)</h3><div class="architecture"><div class="flowstep">사용자 / Vue</div><div class="flowarrow">↓</div><div class="privacy-grid"><div class="flowstep">Spring Boot × 4<br>회원 · 예약 · 결제</div><div class="flowstep">FastAPI<br>AI Agent</div></div><div class="flowarrow">↓ 쓰기 / 조회</div><div class="privacy-grid"><div class="flowstep">DB Router<br>요청 전달</div><div class="flowstep">DB 관리 서버 × 3<br>라우팅 설정 / 장애 전환</div></div><div class="flowarrow">↓</div><div class="principle-grid"><div class="flowstep cachechosen">DB-A<br>Primary</div><div class="flowstep">DB-B<br>Replica</div><div class="flowstep">DB-C<br>Replica</div></div><p class="simcaption">Primary에서 Replica로 비동기 복제하는 가상 구조</p></div></div>';
  case 'managerconfigs':return '<div class="gpu-grid">'+b.servers.map(s=>'<div class="flowpanel gpu-card"><h3>'+E(s.name)+'</h3><span class="statuspill '+(s.state==='최신 설정'?'ok':'fail')+'">'+E(s.state)+'</span><div class="metriclabel spaced"><span>설정 버전</span><strong>'+E(s.version)+'</strong></div><div class="metriclabel spaced"><span>쓰기 대상</span><strong>'+E(s.target)+'</strong></div></div>').join('')+'</div>';
  case 'managerpause':return '<div class="gpu-grid">'+b.servers.map(s=>'<div class="flowpanel gpu-card"><h3>'+E(s[0])+'</h3><p class="simcaption">'+E(s[1])+'</p><span class="statuspill '+(s[2]==='PAUSED'?'ok':'fail')+'">'+E(s[2])+'</span></div>').join('')+'</div>';
+
+ case 'supplyshare':return '<div class="flowpanel"><div class="sharebar" role="img" aria-label="기존 정상 패키지 탈취 7%, 나머지 93%"><span></span><i></i></div><div class="chartlegend"><span><i class="legendcurrent"></i>기존 정상 패키지 탈취 7%</span><span><i class="legendnormal"></i>나머지 93%</span></div></div>';
+ case 'dependencygraph':return '<div class="flowpanel"><h3>직접 의존성과 전이 의존성 (설명용 재현)</h3><svg viewBox="0 0 340 190" role="img" aria-label="프로젝트는 A와 B에 직접 의존하고, A와 B가 C, D, E를 거쳐 공통 라이브러리 F에 의존하는 방향 그래프"><defs><marker id="depArrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="var(--muted)"/></marker></defs><g fill="none" stroke="var(--muted)" stroke-width="1.4" marker-end="url(#depArrow)"><path d="M170 36 L85 55"/><path d="M170 36 L255 55"/><path d="M85 81 L49 104"/><path d="M85 81 L170 104"/><path d="M255 81 L170 104"/><path d="M255 81 L291 104"/><path d="M49 130 L170 153"/><path d="M170 130 V153"/><path d="M291 130 L170 153"/></g>'+[[170,8,"프로젝트"],[85,55,"A"],[255,55,"B"],[49,104,"C"],[170,104,"D"],[291,104,"E"],[170,153,"F"]].map((n,i)=>'<rect x="'+(n[0]-39)+'" y="'+n[1]+'" width="78" height="26" rx="5" fill="'+(i===6?'var(--soft)':'var(--surface)')+'" stroke="'+(i===6?'var(--accent)':'var(--line)')+'"/><text x="'+n[0]+'" y="'+(n[1]+17)+'" font-size="11" fill="currentColor" text-anchor="middle">'+E(n[2])+'</text>').join('')+'</svg></div>';
+ case 'semverparts':return '<div class="principle-grid semverparts">'+[["2","MAJOR","호환성이 깨지는 변경"],["4","MINOR","호환되는 기능 추가"],["1","PATCH","호환되는 오류 수정"]].map(i=>'<div class="flowpanel"><div class="large-metric">'+i[0]+'</div><strong>'+i[1]+'</strong><p class="simcaption">'+i[2]+'</p></div>').join('')+'</div>';
+ case 'hashcompare':return '<div class="flowpanel"><div class="privacy-grid"><div class="flowstep">신뢰할 수 있는 경로에서 받은 예상 해시<br><code>abc123…</code></div><div class="flowstep">다운로드한 파일의 해시 계산<br><code>abc123…</code></div></div><div class="flowarrow" style="text-align:center">↓ 비교 ↓</div><div class="flowstep">일치 → 예상한 내용과 동일<br>불일치 → 무결성 확인 실패</div></div>';
+ case 'supplyarch':return '<div class="flowpanel"><h3>보안 개선 이전의 가상 CI/CD 아키텍처 (웹용 재현)</h3><div class="architecture"><div class="principle-grid"><div class="flowstep">Vue · npm</div><div class="flowstep">Spring Boot · Maven</div><div class="flowstep">FastAPI · pip</div></div><div class="flowarrow">↓</div><div class="flowstep">공용 CI Runner<br>의존성 설치 · 빌드 · 테스트<br>운영 인증 정보 접근 가능</div><div class="flowarrow">↓</div><div class="flowstep">Docker Registry</div><div class="flowarrow">↓</div><div class="flowstep">운영 서버</div></div></div>';
+ case 'libraryupdates':return '<div class="gpu-grid">'+b.items.map((i,j)=>'<div class="flowpanel gpu-card"><h3>'+E(i[0])+'</h3><div class="version-transition">'+E(i[1])+' → <strong>'+E(i[2])+'</strong></div><p class="simcaption">'+E(i[3])+'</p></div>').join('')+'</div>';
+ case 'cipermissions':return '<div class="simbox ci-policy" data-ci="'+x.id+'"><h3>'+E(b.heading)+'</h3><p>'+F(b.intro)+'</p>'+b.fields.map(i=>'<div class="policy-row"><div><strong>'+E(i[0])+'</strong><small>'+E(i[1])+'</small></div><select data-permission="'+E(i[0])+'" aria-label="'+E(i[0])+'"><option value="">선택</option><option>허용</option><option>제한적으로 허용</option><option>차단</option></select></div>').join('')+'<button class="primary" id="copyCiPolicy">권한 설계 평가 요청 복사</button><p class="simcaption">선택 내용은 현재 브라우저에만 저장됩니다. 복사한 요청을 ChatGPT에 붙여넣어 평가받을 수 있어요.</p><div class="status" id="ciPolicyStatus" aria-live="polite"></div></div>';
  case 'notes':return '<div class="simbox"><h3 class="noteheading">'+E(b.heading)+'</h3><p>'+F(b.intro)+'</p>'+b.labels.map((q,i)=>{const j=b.indices?.[i]??i;return '<div class="question"><label for="q'+j+'">'+E(q)+'</label><textarea id="q'+j+'" data-q="'+j+'" placeholder="동작 원리와 판단 근거를 적어보세요.">'+E(notes[x.id]?.[j]||'')+'</textarea></div>'}).join('')+'<p class="meta">답안은 현재 브라우저에만 자동 저장됩니다. LLM 연동 전에는 답안을 복사하여 ChatGPT에 붙여넣으면 피드백을 받을 수 있어요.</p><button class="primary" id="copyNotes">내 해결 방안 및 피드백 요청 복사</button><div class="status" id="status" aria-live="polite"></div></div>';
  default:return '';
  }
@@ -5192,7 +6114,11 @@ function leaderElectionHtml(){return '<div class="simbox leader-sim"><h3>리더 
 function wireLeaderElection(){if(!$('.leader-sim'))return;let term=1,leader=0,alive=[true,true,true];const draw=msg=>{$('#leaderTerm').textContent=term;$('#leaderNodes').innerHTML=alive.map((a,i)=>'<div class="flowpanel gpu-card '+(i===leader?'cachechosen':'')+'"><h3>서버 '+(i+1)+'</h3><span class="statuspill '+(!a?'fail':i===leader?'ok':'pending')+'">'+(!a?'장애':i===leader?'LEADER':'FOLLOWER')+'</span></div>').join('');$('#leaderFail').disabled=leader<0;$('#leaderRecover').disabled=alive.every(Boolean);$('#leaderStatus').textContent=msg};function elect(){if(alive.filter(Boolean).length>=2){leader=alive.findIndex(Boolean);term++;return '과반수 조건 충족 → 새 리더 서버 '+(leader+1)+' 선출 (Term '+term+')'}leader=-1;return '정상 노드가 과반수에 미달해 새 리더를 선출할 수 없어. 관리 작업 일시 중단.'}$('#leaderFail').onclick=()=>{if(leader<0)return;const old=leader;alive[old]=false;draw('서버 '+(old+1)+' 장애. '+elect())};$('#leaderRecover').onclick=()=>{alive=[true,true,true];draw(leader<0?'노드 복구. '+elect():'장애 노드 복구. 현재 리더와 임기 유지.')};$('#leaderReset').onclick=()=>{term=1;leader=0;alive=[true,true,true];draw('초기 상태: 서버 1이 리더야.')};draw('초기 상태: 서버 1이 리더야.')}
 function lagSimHtml(){return '<div class="simbox lag-sim"><h3>복제 지연에 따른 데이터 손실 위험 계산</h3><p class="simcaption">일정한 쓰기 처리량과 복제 지연을 가정한 단순 모델</p><label for="lagWrites">초당 성공한 쓰기 요청 <strong id="lagWritesVal">200건</strong></label><input id="lagWrites" type="range" min="0" max="1000" step="10" value="200"><label for="lagSeconds">복제 지연 시간 <strong id="lagSecondsVal">3.0초</strong></label><input id="lagSeconds" type="range" min="0" max="15" step="0.1" value="3"><div class="original-stat"><small>복제되지 않았을 수 있는 쓰기 요청</small><strong id="lagRisk" aria-live="polite">600건</strong></div></div>'}
 function wireLagSim(){if(!$('.lag-sim'))return;const w=$('#lagWrites'),s=$('#lagSeconds');function calc(){const writes=+w.value,seconds=+s.value;$('#lagWritesVal').textContent=writes.toLocaleString('ko-KR')+'건';$('#lagSecondsVal').textContent=seconds.toFixed(1)+'초';$('#lagRisk').textContent=Math.round(writes*seconds).toLocaleString('ko-KR')+'건'}w.oninput=s.oninput=calc;calc()}
-function wireOriginalSim(){wireAgentSim();wirePoolSim();wireStudyCheck();wireStoragePolicy();wirePromptCache();wireLeaderElection();wireLagSim();const r=$('#simRps'),m=$('#simMs'),p=$('#simPool');if(!r||!m||!p)return;function calc(){let rate=+r.value,ms=+m.value,pool=+p.value,need=rate*ms/1000,cap=pool*1000/ms,ratio=100*need/pool;$('#simRpsValue').textContent=rate+' RPS';$('#simMsValue').textContent=ms+'ms';$('#simNeed').textContent=Math.round(need)+'개';$('#simCap').textContent=Math.floor(cap)+' RPS';$('#simRatio').textContent=Math.round(ratio)+'%';$('#simFill').style.width=Math.min(100,ratio)+'%';$('#simFill').style.background=ratio>100?'#b45309':'var(--accent)';$('#simStatus').textContent=ratio>100?'이론상 최대 용량 초과: 대기 또는 실패 가능':ratio===100?'이론상 최대 용량 도달':'이론상 현재 요청량 처리 가능'}r.oninput=m.oninput=p.onchange=calc;calc()}
+
+function semverRangeHtml(){return '<div class="simbox semver-sim"><h3>버전 범위 직접 확인하기</h3><div class="range-options" role="group" aria-label="버전 범위">'+['2.4.1','~2.4.1','^2.4.1'].map(v=>'<button class="secondary range-btn" data-range="'+v+'" aria-pressed="'+(v==='^2.4.1')+'">'+v+'</button>').join('')+'</div><div class="statuslist" id="versionRows"></div><p class="simcaption">정식 버전만 고려한 예시야. 2.4.2는 가상의 악성 업데이트이며 실제 라이브러리 사건을 의미하지 않아.</p></div>'}
+function wireSemverRange(){const root=$('.semver-sim');if(!root)return;const versions=['2.3.9','2.4.1','2.4.2','2.5.0','2.9.0','3.0.0'],buttons=[...root.querySelectorAll('[data-range]')];function draw(range){buttons.forEach(v=>{v.setAttribute('aria-pressed',String(v.dataset.range===range));v.classList.toggle('chosen',v.dataset.range===range)});$('#versionRows').innerHTML=versions.map((v,i)=>{let [a,b,c]=v.split('.').map(Number),ok=range==='2.4.1'?v==='2.4.1':range==='~2.4.1'?a===2&&b===4&&c>=1:a===2&&(b>4||b===4&&c>=1);return '<div class="statusrow"><div><strong>'+v+'</strong>'+(v==='2.4.2'?'<small>가상의 악성 업데이트</small>':'')+'</div><span class="statuspill '+(ok?'ok':'pending')+'">'+(ok?'허용':'제외')+'</span></div>'}).join('')}buttons.forEach(v=>v.onclick=()=>draw(v.dataset.range));draw('^2.4.1')}
+function wireCiPolicy(){const root=$('.ci-policy');if(!root)return;const id=root.dataset.ci,key='dbi-ci-policy-'+id,stored=load(key,{}),sels=[...root.querySelectorAll('select[data-permission]')];sels.forEach(s=>{if(stored[s.dataset.permission])s.value=stored[s.dataset.permission];s.onchange=()=>save(key,Object.fromEntries(sels.map(v=>[v.dataset.permission,v.value])))});$('#copyCiPolicy').onclick=()=>{const txt='데일리 백엔드 인사이트 #007 Q2의 CI/CD 권한 설계야. 빌드와 배포를 분리하는 전제에서 각 권한 선택의 적절성, 최소 권한, 개발 편의성과 보안의 트레이드오프를 평가해 줘.\n\n'+sels.map(s=>s.dataset.permission+': '+(s.value||'미선택')).join('\n');copy(txt,'권한 설계 평가 요청을 복사했어요.');$('#ciPolicyStatus').textContent='복사한 요청을 ChatGPT에 붙여넣어 주세요.'}}
+function wireOriginalSim(){wireAgentSim();wirePoolSim();wireStudyCheck();wireStoragePolicy();wirePromptCache();wireLeaderElection();wireLagSim();wireSemverRange();wireCiPolicy();const r=$('#simRps'),m=$('#simMs'),p=$('#simPool');if(!r||!m||!p)return;function calc(){let rate=+r.value,ms=+m.value,pool=+p.value,need=rate*ms/1000,cap=pool*1000/ms,ratio=100*need/pool;$('#simRpsValue').textContent=rate+' RPS';$('#simMsValue').textContent=ms+'ms';$('#simNeed').textContent=Math.round(need)+'개';$('#simCap').textContent=Math.floor(cap)+' RPS';$('#simRatio').textContent=Math.round(ratio)+'%';$('#simFill').style.width=Math.min(100,ratio)+'%';$('#simFill').style.background=ratio>100?'#b45309':'var(--accent)';$('#simStatus').textContent=ratio>100?'이론상 최대 용량 초과: 대기 또는 실패 가능':ratio===100?'이론상 최대 용량 도달':'이론상 현재 요청량 처리 가능'}r.oninput=m.oninput=p.onchange=calc;calc()}
 function renderArticle(id,scroll=true){let x=data.find(x=>x.id===id);if(!x){location.hash='';return}$('#listing').classList.add('hidden');$('#hero').classList.add('hidden');$('#detail').classList.remove('hidden');$('#detail').innerHTML=`<a class="back" href="#">← 전체 인사이트</a><div class="article-head"><span class="tag">${esc(x.category)}</span> <span class="num">#${String(x.id).padStart(3,'0')}</span><h1>${esc(x.original?.heading||x.title)}</h1><p class="lead">${esc(x.original?.subtitle||x.description)}</p>${x.original?'':`<div class="meta">학습일 ${x.date} · 15–20분 · 사건: ${esc(x.event)}</div>`}<div class="article-actions"><button class="smallbtn ${bookmarks.has(id)?'active':''}" id="detailStar">${bookmarks.has(id)?'★ 저장됨':'☆ 북마크'}</button><button class="smallbtn" id="share">링크 복사</button></div></div>${x.original?originalBody(x):`<nav class="sectionnav" aria-label="본문 목차">${["사건 이해","CS 배경지식","기술적 분석","실전 설계","출처"].map((s,i)=>`<button type="button" data-section="part-${i+1}">${String(i+1).padStart(2,"0")} · ${s}</button>`).join("")}</nav><section id="part-1"><h2>01 · 사건 이해: 배경부터 문제까지</h2>${prose(x.facts)}${flows(x)}</section><section id="part-2"><h2>02 · CS 배경지식</h2>${x.cs.map((c,i)=>`<div class="concept"><h3>${i+1}. ${esc(c.name)}</h3>${prose(c.body)}</div>`).join('')}</section><section id="part-3"><h2>03 · 백엔드 개발자의 시선</h2>${prose(x.analysis)}</section><section id="part-4"><h2>04 · 나라면 어떻게 해결할까?</h2>${prose(x.scenario)}${x.questions.map((q,i)=>`<div class="question"><label for="q${i}">Q${i+1}. ${esc(q)}</label><textarea id="q${i}" data-q="${i}" placeholder="설계 방식과 판단 근거를 적어보세요.">${esc(notes[id]?.[i]||'')}</textarea></div>`).join('')}<p class="meta">답안은 현재 브라우저에 자동 저장됩니다. 공유되거나 서버에 전송되지 않습니다.</p><div class="article-actions"><button class="primary" id="copyNotes">내 답안 복사</button></div><div class="status" id="status" aria-live="polite"></div></section><section id="part-5"><h2>05 · 원문 및 학습 자료</h2>${x.sources.map(s=>`<a class="source" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name)} ↗</a>`).join('')}</section>`}<div class="article-actions">${data.some(a=>a.id===id-1)?`<a class="back" href="#issue-${id-1}">← 이전 글</a>`:''}${data.some(a=>a.id===id+1)?`<a class="back" href="#issue-${id+1}">다음 글 →</a>`:''}</div>`;$('#detail').querySelectorAll('[data-section]').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.section)?.scrollIntoView({behavior:'smooth'}));$('#detailStar').onclick=()=>toggle(id);$('#share').onclick=()=>copy(location.href,'글 링크를 복사했어요. 공개 배포 주소에서 사용하면 다른 사람도 열 수 있어요.');$('#detail').querySelectorAll('textarea').forEach(t=>t.oninput=()=>{notes[id]??={};notes[id][t.dataset.q]=t.value;save('dbi-notes',notes)});if($('#copyNotes'))$('#copyNotes').onclick=()=>copy(`${x.title}\n\n`+x.questions.map((q,i)=>`Q${i+1}. ${q}\n${notes[id]?.[i]||''}`).join('\n\n'),'답안을 복사했어요.');wireOriginalSim();if(scroll)window.scrollTo(0,0)}
 async function copy(t,msg){try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();let ok=document.execCommand('copy');a.remove();if(!ok){prompt('직접 복사하세요.',t);return}}const s=$('#status');if(s)s.textContent=msg;else alert(msg)}
 function route(){let m=location.hash.match(/^#issue-(\d+)$/);if(m)renderArticle(+m[1]);else{$('#hero').classList.remove('hidden');$('#listing').classList.remove('hidden');$('#detail').classList.add('hidden');renderList();window.scrollTo(0,0)}}window.addEventListener('hashchange',route);document.body.classList.toggle('dark',load('dbi-dark',false));$('#theme').onclick=()=>{document.body.classList.toggle('dark');save('dbi-dark',document.body.classList.contains('dark'))};route();
