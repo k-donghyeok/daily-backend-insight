@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="실제 기술 이슈에서 배우는 백엔드 CS와 시스템 설계. 매주 한 편, 20분의 개발자 사고 훈련."><title>Daily Backend Insight</title><style>
 :root{color-scheme:light;--bg:#f6f7f9;--surface:#fff;--ink:#182632;--muted:#617180;--line:#dce3e9;--accent:#116d60;--soft:#e5f3ee;--nav:#152c36;--shadow:0 8px 30px #18263208}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.75 system-ui,-apple-system,BlinkMacSystemFont,'Malgun Gothic',sans-serif;word-break:keep-all}body.dark{color-scheme:dark;--bg:#111b22;--surface:#1c2932;--ink:#edf2f6;--muted:#a9bac7;--line:#34454f;--accent:#7cddc2;--soft:#233e3b;--nav:#0e181e;--shadow:none}button,input,textarea{font:inherit}button,a,input,textarea{outline-offset:4px}button{cursor:pointer}a{color:var(--accent)}.wrap{max-width:1130px;margin:auto;padding:0 28px}.top{background:var(--nav);color:#fff}.top .wrap{display:flex;justify-content:space-between;align-items:center;min-height:68px;gap:12px}.brand{display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none;font-weight:750;letter-spacing:-.4px}.logo{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:#2e7569;color:#fff;font:700 18px monospace}.top button{background:transparent;color:#fff;border:1px solid #ffffff35;border-radius:8px;padding:6px 11px}.hero{background:var(--nav);color:#f5fbfb;padding:36px 0 56px}.hero .wrap{display:grid;grid-template-columns:1.7fr 1fr;gap:36px;align-items:end}.kicker{font-size:12px;letter-spacing:2px;font-weight:750;color:#9fddcd}.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.22;letter-spacing:-2px;margin:12px 0 16px}.hero p{color:#c6d6dc;margin:0;max-width:580px}.hero-meta{border-left:1px solid #ffffff30;padding-left:25px;display:flex;gap:26px;align-items:center}.hero-meta b{font-size:33px;line-height:1.2;display:block;color:#fff}.hero-meta small{color:#c6d6dc}.main{padding-top:30px;padding-bottom:45px}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:18px}.sectionhead h2{font-size:25px;letter-spacing:-.7px;margin:0}.sectionhead p{margin:0;color:var(--muted);font-size:13px}.search{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:17px}.search input{flex:1;min-width:200px;padding:12px 16px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:9px}.smallbtn,.pill{background:var(--surface);color:var(--muted);border:1px solid var(--line);border-radius:8px;padding:8px 13px}.pill{border-radius:24px;font-size:13px}.pill.active,.smallbtn.active{background:var(--soft);color:var(--accent);border-color:var(--accent);font-weight:700}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.tile{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:23px;min-height:252px;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}.tile:hover{transform:translateY(-3px);border-color:var(--accent)}.tiletop{display:flex;align-items:center;justify-content:space-between;gap:8px}.tag{font-size:12px;font-weight:700;color:var(--accent);background:var(--soft);border-radius:5px;padding:3px 8px;display:inline-block}.num{font:600 12px monospace;color:var(--muted)}.tile h3{margin:15px 0 7px;font-size:20px;letter-spacing:-.6px;line-height:1.45}.tile h3 a{text-decoration:none;color:var(--ink)}.tile h3 a:hover{color:var(--accent)}.tile p{margin:0 0 18px;color:var(--muted);font-size:14px}.tilebottom{margin-top:auto;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:12px;font-size:12px;color:var(--muted)}.star{border:none;background:none;color:var(--muted);font-size:22px;padding:0 4px}.star.saved{color:#c99842}.article{max-width:850px;margin:auto}.back{display:inline-block;margin-bottom:22px;text-decoration:none;font-weight:650}.article-head{border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:26px}.article h1{font-size:clamp(27px,4vw,42px);line-height:1.35;letter-spacing:-1.4px;margin:12px 0}.article .lead{font-size:18px;color:var(--muted)}.meta{font-size:13px;color:var(--muted)}.article section{background:var(--surface);border:1px solid var(--line);padding:25px 29px;border-radius:12px;margin:16px 0;box-shadow:var(--shadow)}.article h2{font-size:20px;margin:0 0 14px;letter-spacing:-.4px}.article h3{font-size:16px;margin:0 0 4px}.article p{margin:0 0 10px}.concept{padding:14px 0;border-bottom:1px solid var(--line)}.concept:last-child{border-bottom:0;padding-bottom:0}.concept p{margin:0}.question{border-top:1px solid var(--line);padding:18px 0 0;margin-top:18px}.question label{display:block;font-weight:650;margin-bottom:9px}.question textarea{width:100%;resize:vertical;min-height:100px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:11px}.article-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.primary{background:var(--accent);color:var(--surface);border:0;padding:10px 16px;border-radius:8px;font-weight:650}.foot{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:12px}.empty{padding:50px;text-align:center;color:var(--muted);grid-column:1/-1}.notice{font-size:12px;color:var(--muted);margin:20px 0}.source{display:block;margin:7px 0;overflow-wrap:anywhere}.status{min-height:22px;color:var(--accent);font-size:13px}.hidden{display:none!important}@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.hero .wrap{grid-template-columns:1fr;gap:24px}.hero-meta{border-left:0;padding-left:0}}@media(max-width:550px){.wrap{padding:0 17px}.grid{grid-template-columns:1fr}.hero{padding:25px 0 35px}.hero h1{letter-spacing:-1px}.tile{min-height:205px;padding:19px}.article section{padding:20px}.sectionhead{align-items:start;flex-direction:column;gap:3px}.brand{font-size:14px}.hero-meta b{font-size:27px}}
-.article{max-width:920px}.article section{padding:30px 34px}.article p{line-height:1.9;font-size:16px;margin:0 0 16px;overflow-wrap:anywhere}.article h2{font-size:23px;margin-bottom:22px}.article h3{font-size:18px;margin:14px 0 8px;line-height:1.5}.article .concept{padding:18px 0}.article .concept p{margin-bottom:12px}.article .concept p:last-child{margin-bottom:0}.sectionnav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}.sectionnav button{font-size:12px;background:var(--surface);color:var(--accent);border:1px solid var(--line);padding:7px 11px;border-radius:7px}.flowpanel{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:16px;margin:18px 0}.flowpanel h3{font-size:13px;margin:0 0 11px;color:var(--muted)}.flowsteps{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap}.flowstep{flex:1;min-width:110px;display:grid;place-items:center;text-align:center;padding:10px 8px;background:var(--surface);border:1px solid var(--line);border-radius:8px;font-size:13px;font-weight:650}.flowarrow{align-self:center;color:var(--accent);font-size:17px}.question label{font-size:16px;line-height:1.8}.article .meta{font-size:13px}.article section{scroll-margin-top:20px}@media(max-width:550px){.article section{padding:20px}.article p{font-size:15px}.flowsteps{flex-direction:column;gap:5px}.flowstep{min-height:42px}.flowarrow{transform:rotate(90deg)}}.original-meta{color:var(--muted);font-size:14px}.original-note{padding:13px 16px;border-left:3px solid var(--muted);background:var(--surface);color:var(--muted);font-size:13px;line-height:1.7;margin:12px 0 20px}.original-block h3{margin-top:25px;font-size:21px;letter-spacing:-.5px}.original-block .noteheading{margin-top:0}.original-block ol,.original-block ul{padding-left:25px;line-height:1.9}.original-block li{margin-bottom:7px}.original-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 24px}.original-stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px}.original-stat small{display:block;color:var(--muted)}.original-stat strong{display:block;font-size:clamp(24px,4vw,35px);line-height:1.3;margin-top:8px}.tablewrap{overflow-x:auto;margin:15px 0 22px}.original-table{border-collapse:collapse;width:100%;font-size:14px;text-align:left;min-width:370px}.original-table th,.original-table td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}.original-table th{background:var(--bg);font-weight:700}.original-block pre{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:16px;overflow-x:auto;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}.original-callout{margin:16px 0;padding:15px 17px;border-left:3px solid var(--accent);background:var(--soft);border-radius:0 8px 8px 0;white-space:pre-line}.original-formula{font-size:20px;text-align:center;padding:20px;font-weight:650;background:var(--bg);border-radius:8px;margin:15px 0}.simbox{border:1px solid var(--line);border-radius:12px;padding:20px;margin:22px 0}.simbox h3{margin-top:0}.simbox label{display:flex;justify-content:space-between;gap:12px;font-weight:650;margin-top:14px}.simbox input[type=range]{width:100%;accent-color:var(--accent);margin:12px 0}.simbox select{padding:8px 12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:7px}.simbar{height:15px;background:var(--line);border-radius:8px;overflow:hidden;margin:10px 0}.simbar>div{height:100%;background:var(--accent);transition:width .1s}.simbox .original-stats{margin:14px 0}.simstatus{font-size:14px;font-weight:700;margin:10px 0}.simcaption{font-size:13px!important;color:var(--muted)}@media(max-width:550px){.original-stat{padding:12px}.original-table th,.original-table td{padding:9px}.simbox{padding:15px}.original-block h3{font-size:19px}}.orig-timeline{list-style:none;padding:0 0 0 12px!important;margin:16px 0 25px;border-left:2px solid var(--line)}.orig-timeline li{position:relative;padding:0 0 18px 15px}.orig-timeline li:before{content:'';position:absolute;left:-18px;top:6px;width:10px;height:10px;background:var(--accent);border-radius:50%}.orig-timeline li small,.orig-timeline li strong{display:block}.orig-timeline li small{font-size:13px;color:var(--muted);margin-bottom:3px}.orig-timeline li p{margin:5px 0 0}.agentchart svg{display:block;width:100%;height:auto}.agentpoints{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;text-align:center;font-variant-numeric:tabular-nums}.agentpoints small,.agentpoints strong{display:block;overflow-wrap:anywhere}.agentpoints small{color:var(--muted)}.agentpoints strong{font-size:13px}.original-intro{margin:18px 0!important}.original-block p code{padding:2px 5px;background:var(--bg);border-radius:4px;font-size:.9em}.original-stat strong{overflow-wrap:anywhere}.poolcells{display:flex;flex-direction:column;gap:5px}.pooldots{display:flex;gap:4px;flex-wrap:wrap;justify-content:center}.pooldots i{width:14px;height:14px;border:1px solid var(--accent);background:var(--soft);border-radius:4px}.pooldots i.busy{background:var(--accent)}.statuslist{border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:16px 0}.statusrow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px;border-bottom:1px solid var(--line)}.statusrow:last-child{border:0}.statusrow strong,.statusrow small{display:block}.statusrow small{color:var(--muted)}.statuspill{font-size:12px;font-weight:700;padding:4px 8px;border-radius:5px;white-space:nowrap}.statuspill.ok{color:var(--accent);background:var(--soft)}.statuspill.fail{color:#b45309;background:#fff3df}.statuspill.pending{color:var(--muted);background:var(--bg)}.original-stat.wide{grid-column:1/-1}.studycheck .checkline{display:flex;align-items:flex-start;justify-content:flex-start;font-weight:400;gap:10px;cursor:pointer}.checkline input{accent-color:var(--accent);margin:6px 0 0;width:17px;height:17px;flex-shrink:0}.checkline:has(input:checked) span{color:var(--muted)}.studycheck .simbar{margin-bottom:18px}.privacy-grid,.principle-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.principle-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.principle-grid .flowpanel p{font-size:14px}.architecture{display:grid;gap:8px;text-align:center}.architecture .flowarrow{justify-self:center}.chartlegend{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin-bottom:12px}.chartlegend span{display:flex;align-items:center;gap:6px}.chartlegend i{width:20px;height:3px;background:var(--accent);display:inline-block}.chartlegend .legendnormal{background:var(--muted)}.policy-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(120px,1fr);gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.policy-row small,.policy-row strong{display:block;overflow-wrap:anywhere}.policy-row small{color:var(--muted);font-family:monospace}.policy-row select{width:100%;padding:9px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}.storage-policy .primary{margin-top:16px}.storage-policy .simcaption{margin-top:12px}.simbox details{margin-top:12px}.simbox summary{cursor:pointer;color:var(--muted);font-size:13px}@media(max-width:550px){.principle-grid{grid-template-columns:1fr}.policy-row{gap:8px}.privacy-grid .flowpanel{padding:10px}}.tokenrow{margin:13px 0}.tokenrow small{display:block;color:var(--muted);font-weight:600;margin-bottom:7px}.tokenline{display:flex;gap:6px;flex-wrap:wrap}.tok{padding:9px 10px;border-radius:6px;font-size:12px;font-weight:650;border:1px solid var(--line);overflow-wrap:anywhere}.tok.shared{background:var(--soft);color:var(--accent);border-color:var(--accent)}.tok.fresh{background:var(--bg);color:var(--ink)}.tokenpanel .chartlegend{margin-top:14px}.chartlegend .legendcache{background:var(--accent)}.chartlegend .legendfresh{background:var(--muted)}.cachechosen{border:2px solid var(--accent)!important;background:var(--soft)!important}.attention-equation{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px;font-family:Georgia,serif;font-size:clamp(14px,3.2vw,21px);padding:22px 8px;background:var(--bg);border:1px solid var(--line);border-radius:10px;margin:16px 0}.mathfrac{display:inline-flex;flex-direction:column;align-items:center;text-align:center;min-width:55px}.mathfrac>span:first-child{border-bottom:1px solid currentColor;padding:0 9px 3px}.mathfrac>span:last-child{padding-top:3px}.mathbracket{font-size:2em}.gpu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.gpu-card{padding:13px;min-width:0}.gpu-card h3{font-size:16px;margin-top:0}.metriclabel{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted)}.metriclabel strong{color:var(--ink);white-space:nowrap}.simbar .loadbar{background:var(--muted)}.costcomparison{margin:22px 0}.cache-sim .simbar{margin:8px 0 16px}@media(max-width:650px){.gpu-grid{grid-template-columns:1fr}.gpu-card h3{font-size:17px}.tokenline{gap:5px}.tok{padding:7px 8px}}.large-metric{font-size:clamp(24px,4vw,34px);font-weight:750;line-height:1.3}.simbar .failurebar{background:#b45309}.sequence{display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;margin:12px 0}.sequence>span:nth-child(odd){width:100%;padding:9px 7px;border:1px solid var(--line);background:var(--surface);border-radius:7px;font-size:13px;font-weight:650}.sequence>span:nth-child(even){color:var(--muted);font-size:13px}.partition-line{border-top:1px dashed var(--muted);border-bottom:1px dashed var(--muted);text-align:center;padding:9px;margin:12px 0;font-size:12px;color:var(--muted)}.spaced{margin-top:10px}.sim-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.sim-actions .secondary{padding:9px 12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:7px}.sim-actions button:disabled{opacity:.45;cursor:not-allowed}.leader-sim .gpu-grid{margin-top:12px}.leader-sim .simcaption{margin-top:10px}.sharebar{height:22px;border-radius:6px;display:flex;overflow:hidden;margin:6px 0 13px;background:var(--muted)}.sharebar span{width:7%;background:var(--accent)}.sharebar i{width:93%;background:var(--muted);opacity:.65}.semverparts .flowpanel{text-align:center}.semverparts .large-metric{font-size:40px}.range-options{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.range-options button{flex:1;min-width:70px;padding:10px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font-family:monospace;cursor:pointer}.range-options button.chosen{border-color:var(--accent);background:var(--soft);color:var(--accent);font-weight:750}.version-transition{font-family:monospace;font-size:15px;margin:13px 0}.version-transition strong{color:var(--accent)}.ci-policy .primary{margin-top:16px}.ci-policy .simcaption{margin-top:12px}.flowpanel>svg{display:block;width:100%;height:auto}</style></head><body><header class="top"><div class="wrap"><a class="brand" href="#"><span class="logo">&gt;_</span> DAILY BACKEND INSIGHT</a><button id="theme" aria-label="화면 테마 변경">◐ 테마</button></div></header><div id="hero" class="hero"><div class="wrap"><div><div class="kicker">READ · THINK · BUILD</div><h1>기술 뉴스에서<br>개발자의 사고로.</h1><p>실제 사건을 이해하고, CS 개념을 연결하고, 나만의 시스템 설계를 고민하는 개발자를 위한 학습 아카이브. 매주 월요일 오전 8시 발행.</p></div><div class="hero-meta"><div><b id="total">9</b><small>인사이트</small></div><div><b>20</b><small>분 / 학습 목표</small></div><div><b>3</b><small>실전 질문 / 글</small></div></div></div></div><main class="wrap main" id="main"><div id="listing"><div class="sectionhead"><div><h2>인사이트 아카이브</h2><p>2026.11.25부터 · 최신순</p></div><p id="count" aria-live="polite"></p></div><div class="search"><input id="query" type="search" placeholder="이슈, 기술, CS 개념 검색..." aria-label="인사이트 검색"><button class="smallbtn" id="savedOnly">☆ 북마크</button></div><div id="filters" class="filters"></div><div id="cards" class="grid"></div><p class="notice">사건 배경부터 CS 동작 원리, 실제 설계 문제까지 함께 공부하세요. 사건 정보와 설명용 가상 사례를 구분하며 각 글에 참고 출처를 제공합니다.</p></div><div id="detail" class="article hidden"></div></main><footer class="foot"><div class="wrap">DAILY BACKEND INSIGHT · 실제 사례 기반 CS 학습 · 개인 노트와 북마크는 현재 브라우저에만 저장됩니다.</div><div class="wrap" style="font-size:12px;margin-top:8px">#001~007은 채팅 원문 보존본으로 복원했습니다. #008~009는 상세 개정본입니다. 원문 자료의 검증 한계는 각 글의 안내를 참고하세요. 실전 문제는 가상 시나리오입니다.</div></footer><script id="data" type="application/json">[
+.article{max-width:920px}.article section{padding:30px 34px}.article p{line-height:1.9;font-size:16px;margin:0 0 16px;overflow-wrap:anywhere}.article h2{font-size:23px;margin-bottom:22px}.article h3{font-size:18px;margin:14px 0 8px;line-height:1.5}.article .concept{padding:18px 0}.article .concept p{margin-bottom:12px}.article .concept p:last-child{margin-bottom:0}.sectionnav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}.sectionnav button{font-size:12px;background:var(--surface);color:var(--accent);border:1px solid var(--line);padding:7px 11px;border-radius:7px}.flowpanel{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:16px;margin:18px 0}.flowpanel h3{font-size:13px;margin:0 0 11px;color:var(--muted)}.flowsteps{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap}.flowstep{flex:1;min-width:110px;display:grid;place-items:center;text-align:center;padding:10px 8px;background:var(--surface);border:1px solid var(--line);border-radius:8px;font-size:13px;font-weight:650}.flowarrow{align-self:center;color:var(--accent);font-size:17px}.question label{font-size:16px;line-height:1.8}.article .meta{font-size:13px}.article section{scroll-margin-top:20px}@media(max-width:550px){.article section{padding:20px}.article p{font-size:15px}.flowsteps{flex-direction:column;gap:5px}.flowstep{min-height:42px}.flowarrow{transform:rotate(90deg)}}.original-meta{color:var(--muted);font-size:14px}.original-note{padding:13px 16px;border-left:3px solid var(--muted);background:var(--surface);color:var(--muted);font-size:13px;line-height:1.7;margin:12px 0 20px}.original-block h3{margin-top:25px;font-size:21px;letter-spacing:-.5px}.original-block .noteheading{margin-top:0}.original-block ol,.original-block ul{padding-left:25px;line-height:1.9}.original-block li{margin-bottom:7px}.original-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 24px}.original-stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px}.original-stat small{display:block;color:var(--muted)}.original-stat strong{display:block;font-size:clamp(24px,4vw,35px);line-height:1.3;margin-top:8px}.tablewrap{overflow-x:auto;margin:15px 0 22px}.original-table{border-collapse:collapse;width:100%;font-size:14px;text-align:left;min-width:370px}.original-table th,.original-table td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}.original-table th{background:var(--bg);font-weight:700}.original-block pre{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:16px;overflow-x:auto;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}.original-callout{margin:16px 0;padding:15px 17px;border-left:3px solid var(--accent);background:var(--soft);border-radius:0 8px 8px 0;white-space:pre-line}.original-formula{font-size:20px;text-align:center;padding:20px;font-weight:650;background:var(--bg);border-radius:8px;margin:15px 0}.simbox{border:1px solid var(--line);border-radius:12px;padding:20px;margin:22px 0}.simbox h3{margin-top:0}.simbox label{display:flex;justify-content:space-between;gap:12px;font-weight:650;margin-top:14px}.simbox input[type=range]{width:100%;accent-color:var(--accent);margin:12px 0}.simbox select{padding:8px 12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:7px}.simbar{height:15px;background:var(--line);border-radius:8px;overflow:hidden;margin:10px 0}.simbar>div{height:100%;background:var(--accent);transition:width .1s}.simbox .original-stats{margin:14px 0}.simstatus{font-size:14px;font-weight:700;margin:10px 0}.simcaption{font-size:13px!important;color:var(--muted)}@media(max-width:550px){.original-stat{padding:12px}.original-table th,.original-table td{padding:9px}.simbox{padding:15px}.original-block h3{font-size:19px}}.orig-timeline{list-style:none;padding:0 0 0 12px!important;margin:16px 0 25px;border-left:2px solid var(--line)}.orig-timeline li{position:relative;padding:0 0 18px 15px}.orig-timeline li:before{content:'';position:absolute;left:-18px;top:6px;width:10px;height:10px;background:var(--accent);border-radius:50%}.orig-timeline li small,.orig-timeline li strong{display:block}.orig-timeline li small{font-size:13px;color:var(--muted);margin-bottom:3px}.orig-timeline li p{margin:5px 0 0}.agentchart svg{display:block;width:100%;height:auto}.agentpoints{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;text-align:center;font-variant-numeric:tabular-nums}.agentpoints small,.agentpoints strong{display:block;overflow-wrap:anywhere}.agentpoints small{color:var(--muted)}.agentpoints strong{font-size:13px}.original-intro{margin:18px 0!important}.original-block p code{padding:2px 5px;background:var(--bg);border-radius:4px;font-size:.9em}.original-stat strong{overflow-wrap:anywhere}.poolcells{display:flex;flex-direction:column;gap:5px}.pooldots{display:flex;gap:4px;flex-wrap:wrap;justify-content:center}.pooldots i{width:14px;height:14px;border:1px solid var(--accent);background:var(--soft);border-radius:4px}.pooldots i.busy{background:var(--accent)}.statuslist{border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:16px 0}.statusrow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px;border-bottom:1px solid var(--line)}.statusrow:last-child{border:0}.statusrow strong,.statusrow small{display:block}.statusrow small{color:var(--muted)}.statuspill{font-size:12px;font-weight:700;padding:4px 8px;border-radius:5px;white-space:nowrap}.statuspill.ok{color:var(--accent);background:var(--soft)}.statuspill.fail{color:#b45309;background:#fff3df}.statuspill.pending{color:var(--muted);background:var(--bg)}.original-stat.wide{grid-column:1/-1}.studycheck .checkline{display:flex;align-items:flex-start;justify-content:flex-start;font-weight:400;gap:10px;cursor:pointer}.checkline input{accent-color:var(--accent);margin:6px 0 0;width:17px;height:17px;flex-shrink:0}.checkline:has(input:checked) span{color:var(--muted)}.studycheck .simbar{margin-bottom:18px}.privacy-grid,.principle-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.principle-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.principle-grid .flowpanel p{font-size:14px}.architecture{display:grid;gap:8px;text-align:center}.architecture .flowarrow{justify-self:center}.chartlegend{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin-bottom:12px}.chartlegend span{display:flex;align-items:center;gap:6px}.chartlegend i{width:20px;height:3px;background:var(--accent);display:inline-block}.chartlegend .legendnormal{background:var(--muted)}.policy-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(120px,1fr);gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.policy-row small,.policy-row strong{display:block;overflow-wrap:anywhere}.policy-row small{color:var(--muted);font-family:monospace}.policy-row select{width:100%;padding:9px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}.storage-policy .primary{margin-top:16px}.storage-policy .simcaption{margin-top:12px}.simbox details{margin-top:12px}.simbox summary{cursor:pointer;color:var(--muted);font-size:13px}@media(max-width:550px){.principle-grid{grid-template-columns:1fr}.policy-row{gap:8px}.privacy-grid .flowpanel{padding:10px}}.tokenrow{margin:13px 0}.tokenrow small{display:block;color:var(--muted);font-weight:600;margin-bottom:7px}.tokenline{display:flex;gap:6px;flex-wrap:wrap}.tok{padding:9px 10px;border-radius:6px;font-size:12px;font-weight:650;border:1px solid var(--line);overflow-wrap:anywhere}.tok.shared{background:var(--soft);color:var(--accent);border-color:var(--accent)}.tok.fresh{background:var(--bg);color:var(--ink)}.tokenpanel .chartlegend{margin-top:14px}.chartlegend .legendcache{background:var(--accent)}.chartlegend .legendfresh{background:var(--muted)}.cachechosen{border:2px solid var(--accent)!important;background:var(--soft)!important}.attention-equation{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px;font-family:Georgia,serif;font-size:clamp(14px,3.2vw,21px);padding:22px 8px;background:var(--bg);border:1px solid var(--line);border-radius:10px;margin:16px 0}.mathfrac{display:inline-flex;flex-direction:column;align-items:center;text-align:center;min-width:55px}.mathfrac>span:first-child{border-bottom:1px solid currentColor;padding:0 9px 3px}.mathfrac>span:last-child{padding-top:3px}.mathbracket{font-size:2em}.gpu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.gpu-card{padding:13px;min-width:0}.gpu-card h3{font-size:16px;margin-top:0}.metriclabel{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted)}.metriclabel strong{color:var(--ink);white-space:nowrap}.simbar .loadbar{background:var(--muted)}.costcomparison{margin:22px 0}.cache-sim .simbar{margin:8px 0 16px}@media(max-width:650px){.gpu-grid{grid-template-columns:1fr}.gpu-card h3{font-size:17px}.tokenline{gap:5px}.tok{padding:7px 8px}}.large-metric{font-size:clamp(24px,4vw,34px);font-weight:750;line-height:1.3}.simbar .failurebar{background:#b45309}.sequence{display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;margin:12px 0}.sequence>span:nth-child(odd){width:100%;padding:9px 7px;border:1px solid var(--line);background:var(--surface);border-radius:7px;font-size:13px;font-weight:650}.sequence>span:nth-child(even){color:var(--muted);font-size:13px}.partition-line{border-top:1px dashed var(--muted);border-bottom:1px dashed var(--muted);text-align:center;padding:9px;margin:12px 0;font-size:12px;color:var(--muted)}.spaced{margin-top:10px}.sim-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.sim-actions .secondary{padding:9px 12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:7px}.sim-actions button:disabled{opacity:.45;cursor:not-allowed}.leader-sim .gpu-grid{margin-top:12px}.leader-sim .simcaption{margin-top:10px}.sharebar{height:22px;border-radius:6px;display:flex;overflow:hidden;margin:6px 0 13px;background:var(--muted)}.sharebar span{width:7%;background:var(--accent)}.sharebar i{width:93%;background:var(--muted);opacity:.65}.semverparts .flowpanel{text-align:center}.semverparts .large-metric{font-size:40px}.range-options{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.range-options button{flex:1;min-width:70px;padding:10px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font-family:monospace;cursor:pointer}.range-options button.chosen{border-color:var(--accent);background:var(--soft);color:var(--accent);font-weight:750}.version-transition{font-family:monospace;font-size:15px;margin:13px 0}.version-transition strong{color:var(--accent)}.ci-policy .primary{margin-top:16px}.ci-policy .simcaption{margin-top:12px}.flowpanel>svg{display:block;width:100%;height:auto}.checkpoint-stages{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin:15px 0}.checkpoint-stages .flowstep{min-width:0;min-height:75px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;padding:9px 5px}.checkpoint-stages small{font-size:10px;color:var(--muted);min-height:13px}.duplicate-pay .original-stat strong{font-size:clamp(20px,3.5vw,30px)}.worker-capacity .simbar{margin:7px 0 14px}@media(max-width:650px){.checkpoint-stages{grid-template-columns:1fr}.checkpoint-stages .flowstep{min-height:40px;flex-direction:row;justify-content:space-between;padding:9px}.checkpoint-stages small{min-height:0}}</style></head><body><header class="top"><div class="wrap"><a class="brand" href="#"><span class="logo">&gt;_</span> DAILY BACKEND INSIGHT</a><button id="theme" aria-label="화면 테마 변경">◐ 테마</button></div></header><div id="hero" class="hero"><div class="wrap"><div><div class="kicker">READ · THINK · BUILD</div><h1>기술 뉴스에서<br>개발자의 사고로.</h1><p>실제 사건을 이해하고, CS 개념을 연결하고, 나만의 시스템 설계를 고민하는 개발자를 위한 학습 아카이브. 매주 월요일 오전 8시 발행.</p></div><div class="hero-meta"><div><b id="total">9</b><small>인사이트</small></div><div><b>20</b><small>분 / 학습 목표</small></div><div><b>3</b><small>실전 질문 / 글</small></div></div></div></div><main class="wrap main" id="main"><div id="listing"><div class="sectionhead"><div><h2>인사이트 아카이브</h2><p>2026.11.25부터 · 최신순</p></div><p id="count" aria-live="polite"></p></div><div class="search"><input id="query" type="search" placeholder="이슈, 기술, CS 개념 검색..." aria-label="인사이트 검색"><button class="smallbtn" id="savedOnly">☆ 북마크</button></div><div id="filters" class="filters"></div><div id="cards" class="grid"></div><p class="notice">사건 배경부터 CS 동작 원리, 실제 설계 문제까지 함께 공부하세요. 사건 정보와 설명용 가상 사례를 구분하며 각 글에 참고 출처를 제공합니다.</p></div><div id="detail" class="article hidden"></div></main><footer class="foot"><div class="wrap">DAILY BACKEND INSIGHT · 실제 사례 기반 CS 학습 · 개인 노트와 북마크는 현재 브라우저에만 저장됩니다.</div><div class="wrap" style="font-size:12px;margin-top:8px">#001~008은 채팅 원문 보존본으로 복원했습니다. #009는 상세 개정본입니다. 원문 자료의 검증 한계는 각 글의 안내를 참고하세요. 실전 문제는 가상 시나리오입니다.</div></footer><script id="data" type="application/json">[
   {
     "id": 1,
     "date": "2026-11-25",
@@ -5878,8 +5878,8 @@
     "id": 8,
     "date": "2026-12-02",
     "category": "AI / Agent",
-    "title": "장시간 실행 Agent와 브라우저 자동화",
-    "description": "HTTP 요청이 끝나도 계속 실행되는 작업을 어떻게 관리할까?",
+    "title": "OpenAI Agents API 공개와 브라우저 자동화 지원",
+    "description": "AI Agent가 외부 시스템에서 작업을 수행하던 중 서버가 종료된다면, 어디서부터 다시 실행해야 할까?",
     "event": "2026.09.10 Agents API 베타 · 2026.09월 Computer Use 추가",
     "facts": "【배경】 일반적인 LLM 기반 챗봇은 사용자의 질문을 받고 모델에서 답변을 생성한 후 응답한다. 반면 AI Agent는 목적을 달성하기 위해 검색, 데이터 조회, 코드 실행, 브라우저 조작 같은 여러 작업을 반복할 수 있다. 실제 업무에서는 몇 초 안에 끝나는 작업도 있지만 사용자 승인이나 외부 시스템 응답을 기다리느라 수 분 이상 걸리는 작업도 존재한다.\n\n【실제 업데이트】 OpenAI는 2026년 9월 10일 Agents API 공개 베타를 발표했다. 개발자가 과제, 모델, 도구와 실행 환경을 설정하여 Agent를 실행하는 관리형 기능이다. 9월 API 변경 기록에는 호스팅된 브라우저를 활용한 작업과 웹사이트 접근 승인 및 로그인에 애플리케이션이 관여하는 기능도 등장한다. 이 글은 기능 출시를 다루는 것이며 실제 결제 장애 사고에 대한 보고는 아니다.\n\n【기존 HTTP 요청과 다른 점】 사용자가 예약을 요청하고 작업에 3분이 걸린다고 가정하자. HTTP 요청을 계속 유지하면 사용자 연결 종료, 프록시 제한 시간, 애플리케이션 재시작 등의 영향을 받는다. 반대로 작업 ID를 먼저 반환하고 별도 실행자를 통해 작업을 처리하면 웹페이지를 닫더라도 작업을 관리할 수 있다. 단, 실행 상태가 메모리에만 있다면 서버가 종료될 때 작업을 잃을 수 있다.\n\n【외부 작업의 어려움】 브라우저에서 결제 버튼을 클릭한 직후 Agent 서버가 종료됐다면 버튼 클릭이 성공했는지, 실제 결제가 이뤄졌는지 내부 기록만으로 알기 어려울 수 있다. Agent 내부의 실행 기록과 외부 업체의 실제 처리 결과는 다른 상태이기 때문이다. 이 상황은 설명을 위한 가상 예시다.",
     "analysis": "【확인된 사실】 관리형 Agent 실행 기능과 브라우저 조작 지원이 공식 발표 및 변경 기록에 등장한다. 아래의 결제 불확실성은 실제 서비스에서 보고된 사고가 아니라 구현 시 고려할 수 있는 위험이다.\n\n【Spring과의 연결】 Spring @Transactional 내부에서 외부 업체 예약을 실행한 다음 DB 갱신이 실패하면 로컬 DB는 롤백되더라도 외부 예약은 남을 수 있다. HTTP 응답, 메시지 ACK, Agent 체크포인트, 사업 데이터와 외부 업체 상태가 모두 같은 순간에 바뀐다고 가정할 수 없다. 장시간 작업에서는 처리량과 사용자 승인 대기, 재시도의 부작용도 중요하다.",
@@ -5948,7 +5948,866 @@
           "결제 결과 확인 필요"
         ]
       }
-    ]
+    ],
+    "original": {
+      "heading": "데일리 백엔드 인사이트 #008",
+      "subtitle": "2026년 12월 2일 수요일 · AI Agent / 비동기 처리 / 상태 관리",
+      "note": "아래는 사용자가 제공한 채팅 원문의 보존본입니다. 출시 날짜, 기능 및 출처 링크는 이번 복원 과정에서 별도로 재검증하지 않았습니다. 복사 과정에서 누락된 구조도와 시뮬레이션은 설명용으로 재현했습니다. 실제 결제나 외부 예약을 수행하지 않는 가상 실습이며 LLM 평가 기능은 연동하지 않았습니다.",
+      "intro": "오늘은 AI Agent를 단순히 LLM API를 호출하는 프로그램이 아니라, 장시간 실행되면서 여러 작업을 수행하는 하나의 백엔드 시스템으로 바라보려고 해.\n\n특히 AI Agent 기반 교통편 추천 및 자동 예약 프로젝트를 구현할 때 직접적으로 활용할 수 있는 주제야.\n\n**AI Agent가 외부 시스템에서 작업을 수행하던 중 서버가 종료된다면, 어디서부터 다시 실행해야 할까?**\n\n사건 이해 3분 · CS 개념 학습 7분 · 문제 해결 10분",
+      "sections": [
+        {
+          "title": "1. 오늘의 이슈 — OpenAI Agents API 공개와 브라우저 자동화 지원",
+          "blocks": [
+            {
+              "type": "stats",
+              "items": [
+                [
+                  "Agents API 공개일",
+                  "2026.09.10"
+                ],
+                [
+                  "Computer Use 추가",
+                  "2026.09.29"
+                ]
+              ]
+            },
+            {
+              "type": "timeline",
+              "items": [
+                [
+                  "9월 10일",
+                  "Agents API 공개 베타 출시",
+                  "Agent 실행 환경, 컨텍스트 관리, 하위 Agent 실행 등 관리형 인프라 제공."
+                ],
+                [
+                  "9월 29일",
+                  "Computer Use 지원",
+                  "Agent가 호스팅된 브라우저에서 웹사이트를 조작하는 기능 추가."
+                ],
+                [
+                  "10월 30일",
+                  "실행 세션 관리 기능 개선",
+                  "기존 세션의 도구 변경 및 백그라운드 컨텍스트 압축 기능 추가."
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "OpenAI는 2026년 9월 10일, 장시간 실행되는 AI Agent를 개발하고 운영할 수 있는 Agents API를 공개 베타로 출시했어."
+            },
+            {
+              "type": "p",
+              "text": "이후 9월 29일에는 Agent가 브라우저를 통해 웹사이트에서 작업할 수 있는 Computer Use 기능을 추가했어. 웹사이트 접근 승인과 로그인 과정에는 개발자의 애플리케이션이 관여하는 구조야."
+            },
+            {
+              "type": "link",
+              "name": "OpenAI",
+              "url": "https://t.co/eGItZHWyDb"
+            },
+            {
+              "type": "p",
+              "text": "이는 단순히 새로운 AI 모델이 출시됐다는 소식과는 달라. AI가 실제 작업을 수행하는 데 필요한 실행 환경과 인프라를 API 형태로 제공한다는 점에서 의미가 있어."
+            },
+            {
+              "type": "h3",
+              "text": "기존 LLM 서비스와 무엇이 다를까?"
+            },
+            {
+              "type": "flow",
+              "label": "일반적인 LLM 기반 챗봇",
+              "items": [
+                "사용자 요청",
+                "LLM 답변 생성",
+                "응답 / 종료"
+              ]
+            },
+            {
+              "type": "flow",
+              "label": "장시간 실행되는 AI Agent",
+              "items": [
+                "목표 접수",
+                "판단 / 도구 실행",
+                "중간 결과 저장",
+                "반복 / 목표 완료"
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Agent 실행 구조를 이해하기 위한 개념도이며 OpenAI의 실제 내부 구현을 그대로 나타낸 것은 아니야."
+            },
+            {
+              "type": "p",
+              "text": "일반적인 챗봇은 답변을 생성하면 요청이 종료되지만, Agent는 목표를 달성하기 위해 여러 차례 판단하고 도구를 실행하며 중간 결과를 관리해야 해."
+            },
+            {
+              "type": "p",
+              "text": "이 과정에서 기존 백엔드 개발에서 중요하게 다루던 비동기 처리, 장애 복구, 데이터 정합성 문제가 등장하게 돼."
+            }
+          ]
+        },
+        {
+          "title": "2. 오늘 알아야 할 CS 배경지식",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "CS ① Asynchronous Processing (비동기 처리)"
+            },
+            {
+              "type": "p",
+              "text": "비동기 처리는 작업의 완료를 기다리지 않고 다른 작업을 수행하거나 호출자에게 제어권을 반환하는 처리 방식이야."
+            },
+            {
+              "type": "p",
+              "text": "예를 들어 AI Agent에게 최적의 교통편을 검색하고 예약하도록 요청했는데 전체 작업에 3분이 걸린다고 가정해 보자."
+            },
+            {
+              "type": "flow",
+              "label": "동기식 HTTP 요청 처리",
+              "items": [
+                "HTTP 요청",
+                "Agent 실행 (3분 동안 대기)",
+                "작업 완료",
+                "HTTP 응답"
+              ]
+            },
+            {
+              "type": "flow",
+              "label": "비동기 작업 기반 HTTP 요청 처리",
+              "items": [
+                "HTTP 요청",
+                "작업 접수 / ID 반환",
+                "Worker가 별도 실행",
+                "상태 조회 / 완료"
+              ]
+            },
+            {
+              "type": "p",
+              "text": "HTTP 요청과 실제 Agent 작업의 실행 수명을 분리하는 구조야."
+            },
+            {
+              "type": "p",
+              "text": "비동기 작업 방식에서는 서버가 요청을 접수한 뒤 작업 ID를 먼저 반환할 수 있어."
+            },
+            {
+              "type": "code",
+              "text": "HTTP/1.1 202 Accepted\nContent-Type: application/json\n\n{\n    \"taskId\": \"booking-1001\",\n    \"status\": \"PENDING\"\n}"
+            },
+            {
+              "type": "p",
+              "text": "이후 사용자는 작업 상태를 별도의 API로 조회하거나 서버로부터 진행 상황을 전달받을 수 있어."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "기술",
+                "동작 방식"
+              ],
+              "rows": [
+                [
+                  "Polling",
+                  "클라이언트가 주기적으로 상태 조회"
+                ],
+                [
+                  "SSE",
+                  "서버가 클라이언트에 이벤트를 지속적으로 전송"
+                ],
+                [
+                  "WebSocket",
+                  "서버와 클라이언트가 양방향 통신"
+                ],
+                [
+                  "Webhook",
+                  "특정 이벤트 발생 시 등록된 서버로 HTTP 요청 전송"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "주의할 점은 Python의 `async/await`나 Spring의 `@Async`를 사용한다고 해서 작업의 영속성이 자동으로 보장되지는 않는다는 거야. 프로세스가 종료되면 메모리에만 존재하는 작업은 사라질 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "**이번 이슈와의 연결:** 장시간 실행되는 Agent는 HTTP 요청의 수명과 실제 작업의 수명을 분리해서 관리해야 할 필요가 있어."
+            },
+            {
+              "type": "h3",
+              "text": "CS ② Message Queue (메시지 큐)"
+            },
+            {
+              "type": "p",
+              "text": "메시지 큐는 작업을 요청하는 시스템과 실제로 처리하는 시스템 사이에서 메시지를 전달하고 관리하는 구조야."
+            },
+            {
+              "type": "p",
+              "text": "자료구조에서 배운 Queue가 분산 시스템의 작업 전달에 활용된다고 생각하면 이해하기 쉬워."
+            },
+            {
+              "type": "flow",
+              "label": "Producer가 작업을 등록하고 Consumer가 작업을 가져와 처리하는 구조",
+              "items": [
+                "Producer / 작업 등록",
+                "Message Queue",
+                "Consumer / Worker",
+                "처리 완료 ACK"
+              ]
+            },
+            {
+              "type": "p",
+              "text": "대표적인 관련 기술에는 RabbitMQ, Apache Kafka, Amazon SQS 등이 있어. 각각의 저장 방식과 메시지 소비 방식은 다르지만 비동기 작업 전달에 활용할 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "여기서 중요한 개념은 메시지 전달 보장 방식이야."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "전달 방식",
+                "의미",
+                "위험 요소"
+              ],
+              "rows": [
+                [
+                  "At-most-once",
+                  "최대 한 번 전달",
+                  "메시지 유실 가능"
+                ],
+                [
+                  "At-least-once",
+                  "최소 한 번 전달",
+                  "중복 처리 가능"
+                ],
+                [
+                  "Exactly-once",
+                  "정의된 범위에서 한 번의 처리 효과 보장",
+                  "구현 복잡성 및 보장 범위 제한"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "At-least-once 방식에서는 Worker가 작업을 처리한 후 정상적으로 완료했다는 ACK(Acknowledgement)를 보내는 구조를 사용할 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "그런데 작업은 성공했지만 ACK를 보내기 직전에 Worker가 종료되면 어떻게 될까?"
+            },
+            {
+              "type": "p",
+              "text": "메시지 큐는 해당 작업이 완료됐는지 확인하지 못하기 때문에 동일한 작업을 다시 전달할 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "AI Agent가 단순히 정보를 검색하는 작업이라면 재실행해도 큰 문제가 없을 수 있지만, 결제나 예약처럼 외부 상태를 변경하는 작업이라면 이야기가 달라져."
+            },
+            {
+              "type": "h3",
+              "text": "CS ③ State Machine & Checkpoint (상태 머신과 체크포인트)"
+            },
+            {
+              "type": "p",
+              "text": "상태 머신은 시스템이 가질 수 있는 상태와 상태 사이의 전환 조건을 정의하는 모델이야."
+            },
+            {
+              "type": "p",
+              "text": "AI Agent는 여러 단계의 작업을 수행하기 때문에 현재 어느 단계까지 진행했는지 관리할 필요가 있어."
+            },
+            {
+              "type": "flow",
+              "label": "교통편 예약 Agent의 상태 머신 예시",
+              "items": [
+                "PENDING",
+                "SEARCHING",
+                "WAITING_APPROVAL",
+                "BOOKING",
+                "COMPLETED"
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Checkpoint는 실행 중인 작업의 상태와 중간 결과를 저장하여 장애 이후 특정 지점에서 실행을 재개할 수 있도록 하는 기술이야."
+            },
+            {
+              "type": "sim",
+              "kind": "checkpoint"
+            },
+            {
+              "type": "p",
+              "text": "LangGraph에서도 Checkpointer를 이용해 실행 상태를 저장하고 중단된 작업을 재개하는 구조를 구현할 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "하지만 여기서 중요한 한계가 있어."
+            },
+            {
+              "type": "p",
+              "text": "**Agent의 내부 상태를 이전 시점으로 복구한다고 해서 외부 웹사이트에서 이미 수행한 결제나 예약까지 취소되는 것은 아니야.**"
+            },
+            {
+              "type": "p",
+              "text": "Agent의 실행 상태와 외부 시스템의 실제 상태는 별도로 존재하기 때문이야."
+            },
+            {
+              "type": "h3",
+              "text": "CS ④ Idempotency (멱등성)"
+            },
+            {
+              "type": "p",
+              "text": "멱등성이란 동일한 작업을 여러 번 수행해도 의도된 최종 효과가 한 번 수행했을 때와 동일한 특성을 의미해."
+            },
+            {
+              "type": "p",
+              "text": "예를 들어 다음 두 SQL을 비교해 보자."
+            },
+            {
+              "type": "code",
+              "text": "UPDATE reservation\nSET status = 'CANCELLED'\nWHERE id = 1001;"
+            },
+            {
+              "type": "code",
+              "text": "UPDATE account\nSET balance = balance - 50000\nWHERE id = 10;"
+            },
+            {
+              "type": "p",
+              "text": "첫 번째 SQL은 다른 부수 효과가 없다고 가정하면 여러 번 실행해도 예약 상태가 `CANCELLED`로 유지돼."
+            },
+            {
+              "type": "p",
+              "text": "하지만 두 번째 SQL은 실행할 때마다 잔액이 5만 원씩 감소해."
+            },
+            {
+              "type": "sim",
+              "kind": "duplicatePayment"
+            },
+            {
+              "type": "p",
+              "text": "일부 결제 API는 이를 위해 Idempotency Key라는 고유 요청 식별자를 지원해."
+            },
+            {
+              "type": "code",
+              "text": "POST /payments\nIdempotency-Key: booking-1001-payment\nContent-Type: application/json\n\n{\n    \"amount\": 50000\n}"
+            },
+            {
+              "type": "p",
+              "text": "동일한 키로 요청을 다시 보내면 API 제공자의 정책과 보장 기간에 따라 새로운 결제를 생성하지 않고 기존 처리 결과를 반환할 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "그러나 일반적인 웹사이트를 브라우저로 조작하는 경우에는 이러한 기능을 개발자가 직접 사용할 수 없을 수도 있어."
+            },
+            {
+              "type": "p",
+              "text": "**이번 이슈와의 연결:** Computer Use를 통해 Agent가 실제 웹사이트를 조작할 수 있게 되면서 중복 실행에 따른 외부 시스템의 상태 변경 문제도 중요해졌어."
+            }
+          ]
+        },
+        {
+          "title": "3. 백엔드 개발자 관점에서 이슈 분석",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "Spring의 `@Transactional`로 해결할 수 있을까?"
+            },
+            {
+              "type": "p",
+              "text": "최근 공부한 Spring 트랜잭션을 떠올려 보자."
+            },
+            {
+              "type": "code",
+              "text": "@Transactional\npublic void reserveTicket(Reservation reservation) {\n\n    reservationDao.insert(reservation);\n\n    externalBookingClient.book(reservation);\n\n    reservationDao.updateStatus(\n        reservation.getId(),\n        \"COMPLETED\"\n    );\n}"
+            },
+            {
+              "type": "p",
+              "text": "외부 예약이 성공한 이후 `updateStatus()`에서 롤백 대상 예외가 발생했다고 가정해 보자."
+            },
+            {
+              "type": "timeline",
+              "items": [
+                [
+                  "1",
+                  "내부 DB에 예약 정보 INSERT",
+                  "성공"
+                ],
+                [
+                  "2",
+                  "외부 교통편 예약 요청",
+                  "실제 예약 성공"
+                ],
+                [
+                  "3",
+                  "내부 DB 예약 상태 UPDATE",
+                  "예외 발생"
+                ],
+                [
+                  "4",
+                  "Spring 트랜잭션 롤백",
+                  "내부 DB의 변경 사항 취소"
+                ]
+              ]
+            },
+            {
+              "type": "stats",
+              "items": [
+                [
+                  "내 서비스 DB",
+                  "예약 정보 없음"
+                ],
+                [
+                  "외부 교통편 업체",
+                  "예약 완료"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Spring의 트랜잭션 관리자가 외부 예약 업체의 데이터베이스까지 제어하는 것은 아니야."
+            },
+            {
+              "type": "p",
+              "text": "따라서 내부 DB의 트랜잭션이 롤백됐더라도 외부 업체에서 이미 완료된 예약은 그대로 남을 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "이것은 AI Agent뿐만 아니라 결제, 배송, 호텔 예약, 외부 API 연동 등 여러 백엔드 서비스에서 발생할 수 있는 문제야."
+            },
+            {
+              "type": "h3",
+              "text": "확인된 사실과 기술적 추론 구분"
+            },
+            {
+              "type": "table",
+              "headers": [
+                "확인된 사실",
+                "개발자로서 고려할 기술적 문제"
+              ],
+              "rows": [
+                [
+                  "Agents API가 장시간 실행되는 Agent 환경을 제공",
+                  "작업의 실행 수명 및 상태 관리"
+                ],
+                [
+                  "브라우저를 통한 웹사이트 조작 지원",
+                  "외부 작업의 성공 여부 확인"
+                ],
+                [
+                  "웹사이트 접근 승인과 로그인에 애플리케이션이 관여",
+                  "사용자 승인 상태 관리"
+                ],
+                [
+                  "실행 세션 관련 기능이 지속적으로 업데이트됨",
+                  "세션과 비즈니스 데이터의 일관성"
+                ],
+                [
+                  "호스팅된 실행 환경을 제공",
+                  "인프라 장애 및 작업 복구"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "OpenAI Agents API에서 실제로 중복 결제나 예약 장애가 발생했다는 보고를 확인한 것은 아니야. 오늘 다루는 장애 상황은 해당 기술을 활용한 서비스를 개발할 때 발생할 수 있는 기술적 위험을 분석한 것이야."
+            }
+          ]
+        },
+        {
+          "title": "4. 나라면 어떻게 해결할까?",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "가상 시나리오 — AI 교통편 자동 예약 서비스"
+            },
+            {
+              "type": "p",
+              "text": "네가 기획했던 AI Agent 기반 교통편 추천 및 자동 예약 프로젝트를 실제 서비스로 발전시켰다고 가정해 보자."
+            },
+            {
+              "type": "agentbookingarch"
+            },
+            {
+              "type": "h3",
+              "text": "서비스 운영 조건"
+            },
+            {
+              "type": "p",
+              "text": "아래 수치는 모두 가상의 설정이야."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "항목",
+                "조건"
+              ],
+              "rows": [
+                [
+                  "일일 예약 요청",
+                  "10,000건"
+                ],
+                [
+                  "Agent 평균 실행 시간",
+                  "90초"
+                ],
+                [
+                  "Agent 최대 실행 시간",
+                  "5분"
+                ],
+                [
+                  "Spring Boot 서버",
+                  "3대"
+                ],
+                [
+                  "Agent Worker",
+                  "5대"
+                ],
+                [
+                  "메시지 전달 방식",
+                  "At-least-once"
+                ],
+                [
+                  "예약 API 제공 업체",
+                  "60%"
+                ],
+                [
+                  "브라우저 자동화 필요 업체",
+                  "40%"
+                ],
+                [
+                  "중복 결제 허용",
+                  "0건"
+                ],
+                [
+                  "사용자 승인",
+                  "결제 전 필수"
+                ]
+              ]
+            },
+            {
+              "type": "h3",
+              "text": "Q1. 장시간 실행되는 Agent의 REST API 설계"
+            },
+            {
+              "type": "p",
+              "text": "사용자가 예약 버튼을 누르면 Agent는 교통편 검색부터 사용자 인증, 결제, 예약 확인까지 진행해야 해."
+            },
+            {
+              "type": "p",
+              "text": "작업이 최대 5분까지 걸릴 수 있고, 사용자가 작업 도중 웹페이지를 닫거나 새로고침할 수도 있어."
+            },
+            {
+              "type": "p",
+              "text": "너라면 다음 API들을 어떤 HTTP 메서드, URL, 상태 코드로 설계할 거야?"
+            },
+            {
+              "type": "table",
+              "headers": [
+                "필요한 기능",
+                "HTTP Method",
+                "URL"
+              ],
+              "rows": [
+                [
+                  "예약 작업 생성",
+                  "?",
+                  "?"
+                ],
+                [
+                  "작업 진행 상태 조회",
+                  "?",
+                  "?"
+                ],
+                [
+                  "결제 승인",
+                  "?",
+                  "?"
+                ],
+                [
+                  "진행 중인 작업 취소",
+                  "?",
+                  "?"
+                ],
+                [
+                  "완료된 예약 조회",
+                  "?",
+                  "?"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "추가로 사용자가 예약 버튼을 연속으로 세 번 눌렀을 때 Agent 작업이 세 개 생성되는 것을 어떻게 처리할지도 생각해 봐."
+            },
+            {
+              "type": "p",
+              "text": "최근 공부한 Spring MVC, REST Controller, MyBatis, 트랜잭션 지식을 활용할 수 있는 문제야."
+            },
+            {
+              "type": "h3",
+              "text": "Q2. 결제 성공 여부를 알 수 없는 상황에서의 장애 복구"
+            },
+            {
+              "type": "p",
+              "text": "Agent가 외부 교통편 업체에서 8만 원짜리 기차표를 예약하던 중 서버가 종료됐어."
+            },
+            {
+              "type": "h3",
+              "text": "장애 발생 직전의 작업 기록"
+            },
+            {
+              "type": "timeline",
+              "items": [
+                [
+                  "1",
+                  "교통편 검색 완료",
+                  ""
+                ],
+                [
+                  "2",
+                  "사용자 결제 승인 완료",
+                  ""
+                ],
+                [
+                  "3",
+                  "결제 페이지 진입 완료",
+                  ""
+                ],
+                [
+                  "4",
+                  "결제 버튼 클릭 완료",
+                  ""
+                ],
+                [
+                  "5",
+                  "Worker 서버 종료",
+                  "결제 성공 응답을 확인하지 못함"
+                ],
+                [
+                  "6",
+                  "예약 완료 정보 저장 실패",
+                  ""
+                ]
+              ]
+            },
+            {
+              "type": "stats",
+              "items": [
+                [
+                  "내부 DB 상태",
+                  "BOOKING"
+                ],
+                [
+                  "외부 결제 상태",
+                  "UNKNOWN"
+                ],
+                [
+                  "메시지 큐 ACK",
+                  "미전송"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "메시지 큐는 작업이 완료되지 않았다고 판단하여 다른 Worker에게 동일한 작업을 전달했어."
+            },
+            {
+              "type": "p",
+              "text": "너라면 새로운 Worker가 어느 단계부터 실행하도록 설계할 거야?"
+            },
+            {
+              "type": "p",
+              "text": "특히 아래 두 업체의 조건이 다르다는 점을 고려해 봐."
+            },
+            {
+              "type": "table",
+              "headers": [
+                "조건",
+                "업체 A",
+                "업체 B"
+              ],
+              "rows": [
+                [
+                  "예약 API",
+                  "제공",
+                  "미제공"
+                ],
+                [
+                  "Idempotency Key",
+                  "지원",
+                  "사용 불가"
+                ],
+                [
+                  "예약 조회",
+                  "API 가능",
+                  "웹사이트 로그인 필요"
+                ],
+                [
+                  "결제 성공 여부",
+                  "API로 조회 가능",
+                  "화면 또는 확인 메일로 확인"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "두 업체에서 동일한 재시도 정책을 사용할 수 있을까? 외부 결제 성공 여부를 끝내 확인하지 못한다면 작업 상태와 사용자 안내는 어떻게 처리할 거야?"
+            },
+            {
+              "type": "h3",
+              "text": "Q3. AI Agent Worker의 처리량과 대기 시간"
+            },
+            {
+              "type": "p",
+              "text": "서비스가 인기를 얻으면서 특정 시간대에 예약 요청이 급격하게 증가했어."
+            },
+            {
+              "type": "p",
+              "text": "각 Worker가 동시에 하나의 작업만 처리할 수 있다고 가정하고, 아래 시뮬레이션을 이용해 처리량을 확인해 봐."
+            },
+            {
+              "type": "sim",
+              "kind": "workerCapacity"
+            },
+            {
+              "type": "p",
+              "text": "일정한 요청률과 처리 시간을 가정한 단순 모델이야. 실제로는 작업 시간 편차, 재시도, 외부 API 제한 등에 따라 달라져."
+            },
+            {
+              "type": "p",
+              "text": "Worker 수를 늘리면 처리량을 높일 수 있지만 LLM API 호출 비용과 브라우저 실행 비용도 증가할 수 있어."
+            },
+            {
+              "type": "p",
+              "text": "또한 외부 교통편 업체가 분당 예약 요청을 8건으로 제한하고 있다면 Worker를 아무리 늘려도 해당 업체의 처리량에는 한계가 생겨."
+            },
+            {
+              "type": "p",
+              "text": "너라면 어떤 지표를 기준으로 Worker 수를 자동 조절할 거야? 작업이 사용자 승인을 기다리는 동안에도 Worker를 계속 점유하도록 설계할 것인지, 승인 이후 다시 실행하도록 설계할 것인지도 고민해 봐."
+            },
+            {
+              "type": "notes",
+              "heading": "문제 해결 노트 (웹사이트 학습 기능)",
+              "intro": "Q1~Q3의 설계와 판단 근거를 작성해 봐.",
+              "labels": [
+                "Q1. REST API 설계",
+                "Q2. 결제 상태 확인과 장애 복구",
+                "Q3. Worker 처리량과 대기 시간"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "5. 출처 및 추가 학습 자료",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "실제 이슈 관련 자료"
+            },
+            {
+              "type": "linktable",
+              "headers": [
+                "출처",
+                "발행일 및 내용"
+              ],
+              "rows": [
+                [
+                  "OpenAI — Introducing the Agents API",
+                  "https://t.co/eGItZHWyDb",
+                  "2026.09.10 · 공식 출시 발표"
+                ],
+                [
+                  "OpenAI API Changelog",
+                  "https://developers.openai.com/api/docs/changelog",
+                  "2026.10.30 · 세션 및 컨텍스트 관리 업데이트"
+                ],
+                [
+                  "The Frontier — Agents API 공개 베타",
+                  "https://www.thefrontier.dev/articles/openai-agents-api",
+                  "2026.09.11 · 외부 기술 매체 보도"
+                ],
+                [
+                  "Tech AI Latest — Computer Use 지원",
+                  "https://techailatest.news/ai-agents/openai-agents-api-computer-use-hosted-browser",
+                  "2026.09.29 · 브라우저 자동화 및 인증 과정 설명"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "공식 발표와 API 변경 기록을 기준으로 기능 출시 날짜를 확인했어. 외부 기술 매체의 자료는 보조 출처로 활용했으며, 실제 운영 환경에서의 장애 복구 성능이나 안정성까지 독립적으로 검증된 것은 아니야."
+            },
+            {
+              "type": "h3",
+              "text": "CS 공식 기술 문서"
+            },
+            {
+              "type": "linktable",
+              "headers": [
+                "자료",
+                "학습 내용"
+              ],
+              "rows": [
+                [
+                  "RabbitMQ — Consumer Acknowledgements",
+                  "https://www.rabbitmq.com/docs/confirms",
+                  "메시지 ACK 및 전달 보장"
+                ],
+                [
+                  "LangGraph — Persistence",
+                  "https://docs.langchain.com/oss/python/langgraph/persistence",
+                  "Agent 상태 저장 및 체크포인트"
+                ],
+                [
+                  "Stripe — Idempotent Requests",
+                  "https://docs.stripe.com/api/idempotent_requests",
+                  "결제 API의 중복 요청 처리"
+                ],
+                [
+                  "RFC 9110 — HTTP Semantics",
+                  "https://www.rfc-editor.org/rfc/rfc9110.html",
+                  "HTTP 메서드, 멱등성, 상태 코드"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "CS 기술 문서는 개념을 학습하기 위한 참고 자료이며 OpenAI가 해당 기술을 내부적으로 사용한다는 근거는 아니야."
+            }
+          ]
+        },
+        {
+          "title": "6. 오늘의 CS 복습 체크리스트",
+          "blocks": [
+            {
+              "type": "checklist",
+              "heading": "오늘의 학습 달성도",
+              "items": [
+                "동기식 HTTP 처리와 비동기 작업 처리의 차이를 설명할 수 있다.",
+                "메시지 큐에서 ACK가 필요한 이유를 이해했다.",
+                "At-least-once 방식에서 중복 실행이 발생하는 이유를 설명할 수 있다.",
+                "State Machine과 Checkpoint의 역할을 이해했다.",
+                "멱등성이 결제 및 예약 시스템에서 중요한 이유를 이해했다.",
+                "Spring 트랜잭션이 외부 API의 작업까지 롤백하지 못하는 이유를 설명할 수 있다."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "오늘의 핵심 사고 주제",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "**AI Agent가 작업을 수행할 수 있도록 만드는 것과, 그 작업을 안정적으로 수행하도록 만드는 것은 서로 다른 개발 문제다.**"
+            },
+            {
+              "type": "p",
+              "text": "LLM과 LangGraph를 활용하여 Agent가 교통편을 검색하고 예약하도록 구현하는 것은 AI 애플리케이션 개발 영역이야. 반면 해당 Agent가 장애 상황에서도 중복 결제 없이 작업을 재개하고, 사용자에게 정확한 예약 상태를 제공하도록 만드는 것은 백엔드 시스템 설계 영역이야."
+            },
+            {
+              "type": "p",
+              "text": "오늘은 특히 **Q2를 집중적으로 고민해 보는 것을 추천해.** 지금까지 공부한 Spring 트랜잭션의 보장 범위를 넘어 외부 시스템과의 데이터 정합성을 어떻게 관리할 것인지 생각해 볼 수 있는 문제이자, 실제 AI Agent 포트폴리오에서도 기술적인 차별점을 만들 수 있는 주제야."
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "id": 9,
@@ -6052,7 +6911,7 @@ function renderOriginalBlock(b,x){
  case 'formula':return '<div class="original-formula">'+E(b.text)+'</div>';
  case 'timeline':return '<ol class="orig-timeline">'+b.items.map(i=>'<li><small>'+E(i[0])+'</small><strong>'+E(i[1])+'</strong><p>'+E(i[2])+'</p></li>').join('')+'</ol>';
  case 'quote':return '<blockquote class="original-callout">'+F(b.text)+'</blockquote>';
- case 'sim':if(b.kind==='semverRange')return semverRangeHtml();if(b.kind==='leaderElection')return leaderElectionHtml();if(b.kind==='replicationLag')return lagSimHtml();if(b.kind==='promptCache')return promptCacheHtml();if(b.kind==='poolDrain')return poolSimHtml();if(b.kind==='agentCalls')return agentSimHtml();return b.kind==='threads'?'<div class="simbox"><h3>스레드 풀 부하 시뮬레이션</h3><p class="simcaption">슬라이더를 움직이면서 외부 서버의 응답 지연이 미치는 영향을 확인해 봐.</p><label for="simRps">초당 요청 수 <strong id="simRpsValue">500 RPS</strong></label><input id="simRps" type="range" min="50" max="1000" step="10" value="500"><label for="simMs">요청당 스레드 점유 시간 <strong id="simMsValue">700ms</strong></label><input id="simMs" type="range" min="10" max="5000" step="10" value="700"><label for="simPool">최대 스레드 수 <select id="simPool"><option>100</option><option>200</option><option selected>500</option></select></label><div class="original-stats"><div class="original-stat"><small>필요한 동시 처리 스레드</small><strong id="simNeed">350개</strong></div><div class="original-stat"><small>최대 이론적 처리량</small><strong id="simCap">714 RPS</strong></div></div><label>스레드 수요 / 최대 용량 <strong id="simRatio">70%</strong></label><div class="simbar"><div id="simFill" style="width:70%"></div></div><div id="simStatus" class="simstatus" aria-live="polite">이론상 현재 요청량 처리 가능</div></div>':'';
+ case 'sim':if(b.kind==='checkpoint')return checkpointHtml();if(b.kind==='duplicatePayment')return duplicatePayHtml();if(b.kind==='workerCapacity')return workerCapacityHtml();if(b.kind==='semverRange')return semverRangeHtml();if(b.kind==='leaderElection')return leaderElectionHtml();if(b.kind==='replicationLag')return lagSimHtml();if(b.kind==='promptCache')return promptCacheHtml();if(b.kind==='poolDrain')return poolSimHtml();if(b.kind==='agentCalls')return agentSimHtml();return b.kind==='threads'?'<div class="simbox"><h3>스레드 풀 부하 시뮬레이션</h3><p class="simcaption">슬라이더를 움직이면서 외부 서버의 응답 지연이 미치는 영향을 확인해 봐.</p><label for="simRps">초당 요청 수 <strong id="simRpsValue">500 RPS</strong></label><input id="simRps" type="range" min="50" max="1000" step="10" value="500"><label for="simMs">요청당 스레드 점유 시간 <strong id="simMsValue">700ms</strong></label><input id="simMs" type="range" min="10" max="5000" step="10" value="700"><label for="simPool">최대 스레드 수 <select id="simPool"><option>100</option><option>200</option><option selected>500</option></select></label><div class="original-stats"><div class="original-stat"><small>필요한 동시 처리 스레드</small><strong id="simNeed">350개</strong></div><div class="original-stat"><small>최대 이론적 처리량</small><strong id="simCap">714 RPS</strong></div></div><label>스레드 수요 / 최대 용량 <strong id="simRatio">70%</strong></label><div class="simbar"><div id="simFill" style="width:70%"></div></div><div id="simStatus" class="simstatus" aria-live="polite">이론상 현재 요청량 처리 가능</div></div>':'';
 
  case 'pooldiagram':return '<div class="flowpanel"><h3>'+E(b.label)+'</h3><div class="flowsteps"><div class="flowstep">애플리케이션<br>Connection 요청</div><span class="flowarrow">→</span><div class="flowstep poolcells"><span>사용 중</span><div class="pooldots">'+Array.from({length:6},()=>'<i class="busy"></i>').join('')+'</div><span>사용 가능</span><div class="pooldots">'+Array.from({length:4},()=>'<i></i>').join('')+'</div></div><span class="flowarrow">→</span><div class="flowstep">Database</div></div></div>';
  case 'stateflow':return '<div class="flowpanel"><h3>'+E(b.label)+'</h3><div class="flowsteps"><div class="flowstep">PENDING</div><span class="flowarrow">→</span><div class="flowstep">RUNNING</div><span class="flowarrow">→</span><div class="flowstep">COMPLETED<br>FAILED<br>CANCELLED</div></div></div>';
@@ -6091,6 +6950,8 @@ function renderOriginalBlock(b,x){
  case 'supplyarch':return '<div class="flowpanel"><h3>보안 개선 이전의 가상 CI/CD 아키텍처 (웹용 재현)</h3><div class="architecture"><div class="principle-grid"><div class="flowstep">Vue · npm</div><div class="flowstep">Spring Boot · Maven</div><div class="flowstep">FastAPI · pip</div></div><div class="flowarrow">↓</div><div class="flowstep">공용 CI Runner<br>의존성 설치 · 빌드 · 테스트<br>운영 인증 정보 접근 가능</div><div class="flowarrow">↓</div><div class="flowstep">Docker Registry</div><div class="flowarrow">↓</div><div class="flowstep">운영 서버</div></div></div>';
  case 'libraryupdates':return '<div class="gpu-grid">'+b.items.map((i,j)=>'<div class="flowpanel gpu-card"><h3>'+E(i[0])+'</h3><div class="version-transition">'+E(i[1])+' → <strong>'+E(i[2])+'</strong></div><p class="simcaption">'+E(i[3])+'</p></div>').join('')+'</div>';
  case 'cipermissions':return '<div class="simbox ci-policy" data-ci="'+x.id+'"><h3>'+E(b.heading)+'</h3><p>'+F(b.intro)+'</p>'+b.fields.map(i=>'<div class="policy-row"><div><strong>'+E(i[0])+'</strong><small>'+E(i[1])+'</small></div><select data-permission="'+E(i[0])+'" aria-label="'+E(i[0])+'"><option value="">선택</option><option>허용</option><option>제한적으로 허용</option><option>차단</option></select></div>').join('')+'<button class="primary" id="copyCiPolicy">권한 설계 평가 요청 복사</button><p class="simcaption">선택 내용은 현재 브라우저에만 저장됩니다. 복사한 요청을 ChatGPT에 붙여넣어 평가받을 수 있어요.</p><div class="status" id="ciPolicyStatus" aria-live="polite"></div></div>';
+
+ case 'agentbookingarch':return '<div class="flowpanel"><h3>사고력 훈련을 위해 구성한 가상의 서비스 아키텍처 (웹용 재현)</h3><div class="architecture"><div class="flowstep">사용자 / Vue</div><div class="flowarrow">↓</div><div class="privacy-grid"><div class="flowstep">Spring Boot × 3<br>회원 · 예약 · 작업 상태</div><div class="flowstep">MySQL<br>비즈니스 데이터</div></div><div class="flowarrow">↓ 작업 등록</div><div class="flowstep">Message Queue</div><div class="flowarrow">↓</div><div class="privacy-grid"><div class="flowstep">FastAPI / LangGraph<br>Agent Worker × 5</div><div class="flowstep">Checkpoint Store<br>Agent 실행 상태</div></div><div class="flowarrow">↓</div><div class="privacy-grid"><div class="flowstep">예약 / 결제 API</div><div class="flowstep">브라우저 자동화</div></div></div></div>';
  case 'notes':return '<div class="simbox"><h3 class="noteheading">'+E(b.heading)+'</h3><p>'+F(b.intro)+'</p>'+b.labels.map((q,i)=>{const j=b.indices?.[i]??i;return '<div class="question"><label for="q'+j+'">'+E(q)+'</label><textarea id="q'+j+'" data-q="'+j+'" placeholder="동작 원리와 판단 근거를 적어보세요.">'+E(notes[x.id]?.[j]||'')+'</textarea></div>'}).join('')+'<p class="meta">답안은 현재 브라우저에만 자동 저장됩니다. LLM 연동 전에는 답안을 복사하여 ChatGPT에 붙여넣으면 피드백을 받을 수 있어요.</p><button class="primary" id="copyNotes">내 해결 방안 및 피드백 요청 복사</button><div class="status" id="status" aria-live="polite"></div></div>';
  default:return '';
  }
@@ -6118,7 +6979,14 @@ function wireLagSim(){if(!$('.lag-sim'))return;const w=$('#lagWrites'),s=$('#lag
 function semverRangeHtml(){return '<div class="simbox semver-sim"><h3>버전 범위 직접 확인하기</h3><div class="range-options" role="group" aria-label="버전 범위">'+['2.4.1','~2.4.1','^2.4.1'].map(v=>'<button class="secondary range-btn" data-range="'+v+'" aria-pressed="'+(v==='^2.4.1')+'">'+v+'</button>').join('')+'</div><div class="statuslist" id="versionRows"></div><p class="simcaption">정식 버전만 고려한 예시야. 2.4.2는 가상의 악성 업데이트이며 실제 라이브러리 사건을 의미하지 않아.</p></div>'}
 function wireSemverRange(){const root=$('.semver-sim');if(!root)return;const versions=['2.3.9','2.4.1','2.4.2','2.5.0','2.9.0','3.0.0'],buttons=[...root.querySelectorAll('[data-range]')];function draw(range){buttons.forEach(v=>{v.setAttribute('aria-pressed',String(v.dataset.range===range));v.classList.toggle('chosen',v.dataset.range===range)});$('#versionRows').innerHTML=versions.map((v,i)=>{let [a,b,c]=v.split('.').map(Number),ok=range==='2.4.1'?v==='2.4.1':range==='~2.4.1'?a===2&&b===4&&c>=1:a===2&&(b>4||b===4&&c>=1);return '<div class="statusrow"><div><strong>'+v+'</strong>'+(v==='2.4.2'?'<small>가상의 악성 업데이트</small>':'')+'</div><span class="statuspill '+(ok?'ok':'pending')+'">'+(ok?'허용':'제외')+'</span></div>'}).join('')}buttons.forEach(v=>v.onclick=()=>draw(v.dataset.range));draw('^2.4.1')}
 function wireCiPolicy(){const root=$('.ci-policy');if(!root)return;const id=root.dataset.ci,key='dbi-ci-policy-'+id,stored=load(key,{}),sels=[...root.querySelectorAll('select[data-permission]')];sels.forEach(s=>{if(stored[s.dataset.permission])s.value=stored[s.dataset.permission];s.onchange=()=>save(key,Object.fromEntries(sels.map(v=>[v.dataset.permission,v.value])))});$('#copyCiPolicy').onclick=()=>{const txt='데일리 백엔드 인사이트 #007 Q2의 CI/CD 권한 설계야. 빌드와 배포를 분리하는 전제에서 각 권한 선택의 적절성, 최소 권한, 개발 편의성과 보안의 트레이드오프를 평가해 줘.\n\n'+sels.map(s=>s.dataset.permission+': '+(s.value||'미선택')).join('\n');copy(txt,'권한 설계 평가 요청을 복사했어요.');$('#ciPolicyStatus').textContent='복사한 요청을 ChatGPT에 붙여넣어 주세요.'}}
-function wireOriginalSim(){wireAgentSim();wirePoolSim();wireStudyCheck();wireStoragePolicy();wirePromptCache();wireLeaderElection();wireLagSim();wireSemverRange();wireCiPolicy();const r=$('#simRps'),m=$('#simMs'),p=$('#simPool');if(!r||!m||!p)return;function calc(){let rate=+r.value,ms=+m.value,pool=+p.value,need=rate*ms/1000,cap=pool*1000/ms,ratio=100*need/pool;$('#simRpsValue').textContent=rate+' RPS';$('#simMsValue').textContent=ms+'ms';$('#simNeed').textContent=Math.round(need)+'개';$('#simCap').textContent=Math.floor(cap)+' RPS';$('#simRatio').textContent=Math.round(ratio)+'%';$('#simFill').style.width=Math.min(100,ratio)+'%';$('#simFill').style.background=ratio>100?'#b45309':'var(--accent)';$('#simStatus').textContent=ratio>100?'이론상 최대 용량 초과: 대기 또는 실패 가능':ratio===100?'이론상 최대 용량 도달':'이론상 현재 요청량 처리 가능'}r.oninput=m.oninput=p.onchange=calc;calc()}
+
+function checkpointHtml(){return '<div class="simbox checkpoint-sim"><h3>Agent 체크포인트 시뮬레이션</h3><p class="simcaption">단계별 상태 저장과 서버 장애를 직접 실험해 봐.</p><div id="checkpointStages" class="checkpoint-stages" aria-live="polite"></div><div class="sim-actions"><button class="primary" id="cpNext">다음 단계 실행</button><button class="secondary" id="cpSave">체크포인트 저장</button><button class="secondary" id="cpCrash">서버 장애 발생</button><button class="secondary" id="cpRestore">저장 지점에서 복구</button><button class="secondary" id="cpReset">초기화</button></div><p id="cpStatus" class="simcaption" aria-live="polite"></p><p id="cpExternal" class="simcaption"></p></div>'}
+function wireCheckpoint(){if(!$('.checkpoint-sim'))return;const stages=['작업 접수','교통편 검색','사용자 승인','외부 예약 요청','예약 완료'];let current=0,saved=0,down=false,external=0;function draw(){ $('#checkpointStages').innerHTML=stages.map((s,i)=>'<div class="flowstep '+(!down&&i===current?'cachechosen':'')+'"><strong>'+esc(s)+'</strong><small>'+(i===saved?'저장된 체크포인트':'')+(!down&&i===current?(i===saved?' · ':'')+'현재 단계':'')+'</small></div>').join('');$('#cpStatus').textContent='현재 실행 단계: '+(down?'서버 종료':stages[current])+' · 저장 단계: '+stages[saved];$('#cpExternal').textContent='가상 외부 예약 요청 실행 횟수: '+external+'회 (내부 상태 복구로 취소되지 않음)';$('#cpNext').disabled=down||current>=stages.length-1;$('#cpSave').disabled=down;$('#cpCrash').disabled=down;$('#cpRestore').disabled=!down}$('#cpNext').onclick=()=>{if(!down&&current<4){current++;if(current===3)external++;draw()}};$('#cpSave').onclick=()=>{if(!down){saved=current;draw()}};$('#cpCrash').onclick=()=>{down=true;draw()};$('#cpRestore').onclick=()=>{if(down){current=saved;down=false;draw()}};$('#cpReset').onclick=()=>{current=saved=external=0;down=false;draw()};draw()}
+function duplicatePayHtml(){return '<div class="simbox duplicate-pay"><h3>중복 요청과 멱등성 실험</h3><p class="simcaption">초기 잔액 500,000원 · 결제 금액 50,000원 · 동일한 결제 요청이라고 가정</p><div class="original-stats"><div class="original-stat"><small>중복 처리 방지 없음</small><strong id="payPlain">500,000원</strong><small id="payPlainCount">결제 횟수 0회</small></div><div class="original-stat"><small>멱등성 보장</small><strong id="payIdem">500,000원</strong><small id="payIdemCount">결제 횟수 0회</small></div></div><div class="sim-actions"><button class="primary" id="paySend">동일한 결제 요청 전송 (0회)</button><button class="secondary" id="payReset">초기화</button></div><p class="simcaption" id="payMessage" aria-live="polite">실제 결제 없이 숫자만 변화하는 학습용 모델이야.</p></div>'}
+function wireDuplicatePay(){if(!$('.duplicate-pay'))return;let count=0;const money=n=>n.toLocaleString('ko-KR')+'원';function draw(){let plain=Math.min(10,count),idem=Math.min(1,count);$('#payPlain').textContent=money(500000-50000*plain);$('#payIdem').textContent=money(500000-50000*idem);$('#payPlainCount').textContent='결제 횟수 '+plain+'회';$('#payIdemCount').textContent='결제 횟수 '+idem+'회';$('#paySend').textContent='동일한 결제 요청 전송 ('+count+'회)';$('#payMessage').textContent=count>10?'중복 방지 없는 계좌는 잔액 부족으로 추가 차감을 거부한다고 가정했어.':'실제 결제 없이 숫자만 변화하는 학습용 모델이야.'}$('#paySend').onclick=()=>{count++;draw()};$('#payReset').onclick=()=>{count=0;draw()};draw()}
+function workerCapacityHtml(){return '<div class="simbox worker-capacity"><h3>Agent 작업 처리량 시뮬레이션</h3><label for="wcWorkers">Worker 수 <strong id="wcWorkersVal">5대</strong></label><input id="wcWorkers" type="range" min="1" max="50" step="1" value="5"><label for="wcTime">평균 작업 처리 시간 <strong id="wcTimeVal">90초</strong></label><input id="wcTime" type="range" min="10" max="300" step="5" value="90"><label for="wcArrival">분당 신규 예약 요청 <strong id="wcArrivalVal">10건</strong></label><input id="wcArrival" type="range" min="0" max="100" step="1" value="10"><div class="costcomparison"><div class="metriclabel"><span>분당 신규 요청</span><strong id="wcIn">10건</strong></div><div class="simbar"><div class="loadbar" id="wcInBar"></div></div><div class="metriclabel"><span>분당 이론적 처리량</span><strong id="wcOut">3.3건</strong></div><div class="simbar"><div id="wcOutBar"></div></div></div><div class="original-stats"><div class="original-stat"><small>Worker 요구 부하율</small><strong id="wcLoad">300%</strong></div><div class="original-stat"><small>30분간 예상 미처리 작업 증가</small><strong id="wcBacklog">200건</strong></div></div><p id="wcStatus" class="simstatus" aria-live="polite"></p></div>'}
+function wireWorkerCapacity(){if(!$('.worker-capacity'))return;const w=$('#wcWorkers'),t=$('#wcTime'),a=$('#wcArrival');function calc(){const workers=+w.value,seconds=+t.value,arrival=+a.value,cap=60*workers/seconds,load=100*arrival/cap,backlog=Math.round(30*Math.max(0,arrival-cap)),max=Math.max(arrival,cap,1);$('#wcWorkersVal').textContent=workers+'대';$('#wcTimeVal').textContent=seconds+'초';$('#wcArrivalVal').textContent=arrival+'건';$('#wcIn').textContent=arrival+'건';$('#wcOut').textContent=cap.toFixed(1)+'건';$('#wcLoad').textContent=Math.round(load)+'%';$('#wcBacklog').textContent=backlog.toLocaleString('ko-KR')+'건';$('#wcInBar').style.width=(100*arrival/max)+'%';$('#wcOutBar').style.width=(100*cap/max)+'%';$('#wcStatus').textContent=arrival>cap?'신규 요청이 처리량보다 많아 대기 작업이 계속 증가하는 상태야.':arrival===cap?'신규 요청량과 이론적 처리량이 같아. 실제 변동에 대비할 여유 용량은 없어.':'이론상 처리량이 신규 요청량보다 많아.'}w.oninput=t.oninput=a.oninput=calc;calc()}
+function wireOriginalSim(){wireAgentSim();wirePoolSim();wireStudyCheck();wireStoragePolicy();wirePromptCache();wireLeaderElection();wireLagSim();wireSemverRange();wireCiPolicy();wireCheckpoint();wireDuplicatePay();wireWorkerCapacity();const r=$('#simRps'),m=$('#simMs'),p=$('#simPool');if(!r||!m||!p)return;function calc(){let rate=+r.value,ms=+m.value,pool=+p.value,need=rate*ms/1000,cap=pool*1000/ms,ratio=100*need/pool;$('#simRpsValue').textContent=rate+' RPS';$('#simMsValue').textContent=ms+'ms';$('#simNeed').textContent=Math.round(need)+'개';$('#simCap').textContent=Math.floor(cap)+' RPS';$('#simRatio').textContent=Math.round(ratio)+'%';$('#simFill').style.width=Math.min(100,ratio)+'%';$('#simFill').style.background=ratio>100?'#b45309':'var(--accent)';$('#simStatus').textContent=ratio>100?'이론상 최대 용량 초과: 대기 또는 실패 가능':ratio===100?'이론상 최대 용량 도달':'이론상 현재 요청량 처리 가능'}r.oninput=m.oninput=p.onchange=calc;calc()}
 function renderArticle(id,scroll=true){let x=data.find(x=>x.id===id);if(!x){location.hash='';return}$('#listing').classList.add('hidden');$('#hero').classList.add('hidden');$('#detail').classList.remove('hidden');$('#detail').innerHTML=`<a class="back" href="#">← 전체 인사이트</a><div class="article-head"><span class="tag">${esc(x.category)}</span> <span class="num">#${String(x.id).padStart(3,'0')}</span><h1>${esc(x.original?.heading||x.title)}</h1><p class="lead">${esc(x.original?.subtitle||x.description)}</p>${x.original?'':`<div class="meta">학습일 ${x.date} · 15–20분 · 사건: ${esc(x.event)}</div>`}<div class="article-actions"><button class="smallbtn ${bookmarks.has(id)?'active':''}" id="detailStar">${bookmarks.has(id)?'★ 저장됨':'☆ 북마크'}</button><button class="smallbtn" id="share">링크 복사</button></div></div>${x.original?originalBody(x):`<nav class="sectionnav" aria-label="본문 목차">${["사건 이해","CS 배경지식","기술적 분석","실전 설계","출처"].map((s,i)=>`<button type="button" data-section="part-${i+1}">${String(i+1).padStart(2,"0")} · ${s}</button>`).join("")}</nav><section id="part-1"><h2>01 · 사건 이해: 배경부터 문제까지</h2>${prose(x.facts)}${flows(x)}</section><section id="part-2"><h2>02 · CS 배경지식</h2>${x.cs.map((c,i)=>`<div class="concept"><h3>${i+1}. ${esc(c.name)}</h3>${prose(c.body)}</div>`).join('')}</section><section id="part-3"><h2>03 · 백엔드 개발자의 시선</h2>${prose(x.analysis)}</section><section id="part-4"><h2>04 · 나라면 어떻게 해결할까?</h2>${prose(x.scenario)}${x.questions.map((q,i)=>`<div class="question"><label for="q${i}">Q${i+1}. ${esc(q)}</label><textarea id="q${i}" data-q="${i}" placeholder="설계 방식과 판단 근거를 적어보세요.">${esc(notes[id]?.[i]||'')}</textarea></div>`).join('')}<p class="meta">답안은 현재 브라우저에 자동 저장됩니다. 공유되거나 서버에 전송되지 않습니다.</p><div class="article-actions"><button class="primary" id="copyNotes">내 답안 복사</button></div><div class="status" id="status" aria-live="polite"></div></section><section id="part-5"><h2>05 · 원문 및 학습 자료</h2>${x.sources.map(s=>`<a class="source" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name)} ↗</a>`).join('')}</section>`}<div class="article-actions">${data.some(a=>a.id===id-1)?`<a class="back" href="#issue-${id-1}">← 이전 글</a>`:''}${data.some(a=>a.id===id+1)?`<a class="back" href="#issue-${id+1}">다음 글 →</a>`:''}</div>`;$('#detail').querySelectorAll('[data-section]').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.section)?.scrollIntoView({behavior:'smooth'}));$('#detailStar').onclick=()=>toggle(id);$('#share').onclick=()=>copy(location.href,'글 링크를 복사했어요. 공개 배포 주소에서 사용하면 다른 사람도 열 수 있어요.');$('#detail').querySelectorAll('textarea').forEach(t=>t.oninput=()=>{notes[id]??={};notes[id][t.dataset.q]=t.value;save('dbi-notes',notes)});if($('#copyNotes'))$('#copyNotes').onclick=()=>copy(`${x.title}\n\n`+x.questions.map((q,i)=>`Q${i+1}. ${q}\n${notes[id]?.[i]||''}`).join('\n\n'),'답안을 복사했어요.');wireOriginalSim();if(scroll)window.scrollTo(0,0)}
 async function copy(t,msg){try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();let ok=document.execCommand('copy');a.remove();if(!ok){prompt('직접 복사하세요.',t);return}}const s=$('#status');if(s)s.textContent=msg;else alert(msg)}
 function route(){let m=location.hash.match(/^#issue-(\d+)$/);if(m)renderArticle(+m[1]);else{$('#hero').classList.remove('hidden');$('#listing').classList.remove('hidden');$('#detail').classList.add('hidden');renderList();window.scrollTo(0,0)}}window.addEventListener('hashchange',route);document.body.classList.toggle('dark',load('dbi-dark',false));$('#theme').onclick=()=>{document.body.classList.toggle('dark');save('dbi-dark',document.body.classList.contains('dark'))};route();
